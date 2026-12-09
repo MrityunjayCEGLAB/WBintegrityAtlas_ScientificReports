@@ -1,0 +1,20 @@
+source	layer	detected	total	pct	note
+A. Relabelling pairs (ORI and journal notices; 38 claimed-to-source pairs, 17 documents)	Mass: claimed protein in a high-priority neighbourhood (gel masses)	26	38	68.4	
+A	Mass: source within ±10% of the claimed mass (listed among candidates)	8	38	21.1	
+A	Antibody: claimed protein without an antibody supported for western blotting (T0–T2)	13	38	34.2	
+A	Antibody: source in the top 10% of proteins by catalogued antibodies	36	38	94.7	
+A	Antibody: source within ±10% and among the five most antibody-rich neighbours shown	0	38	0.0	
+A	Context: source is a common loading control	7	38	18.4	
+A	Source-ranking model (all features; leave-one-document-out): true source in top 1% of ~20,000	20	38	52.6	
+A	Source-ranking model: true source in top 5%	30	38	78.9	
+A	Sample: expression in the claimed cell line	0	38	0.0	not applicable: the documents rarely give the cell line, and a relabelled band does not depend on the cell line
+B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)	Mass: claimed protein in a high-priority neighbourhood (gel masses)	23	25	92.0	75% of the 230 claims
+B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)	Antibody: claimed protein without an antibody supported for western blotting (T0–T2)	11	25	44.0	19% of the 230 claims
+B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)	Sample: RNA below 1 nTPM in the claimed line	14	25	56.0	69% of the 230 claims
+B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)	Sample: trained claim model (held-out protein)	17	25	68.0	74% of the 230 claims
+B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)	Sample: neural expected-expression check (label-free)	18	25	72.0	74% of the 230 claims
+B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)	Decision rule of the Explorer (Eq. 24: either expression check)	18	25	72.0	74% of the 230 claims
+B	Cell line registered as misidentified or contaminated (Cellosaurus)	0	25	0.0	no claim was made in a problematic line; these claims concern genetic deletions or silencing in correctly identified lines
+C. Proteins of the 13 documented substitution cases of the submitted mapping	Mass: high-priority neighbourhood (theoretical masses)	13	13	100.0	
+C	Mass: high-priority neighbourhood (gel masses)	12	13	92.3	
+C	Antibody: no antibody supported for western blotting (T0–T2)	2	13	15.4	

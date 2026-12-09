@@ -1,0 +1,32 @@
+{
+ "n_without_antibodypedia": 1712,
+ "n_with_any_other_source": 594,
+ "n_registry": 479,
+ "registry_records_total": 6464,
+ "n_hpa": 159,
+ "hpa_antibodies_total": 191,
+ "n_cptc": 2,
+ "n_abcd": 10,
+ "n_still_none": 1118,
+ "n_still_none_ig_tcr_segments": 296,
+ "registry_vendors_top": {
+  "Thermo Fisher Scientific": 261,
+  "Creative Diagnostics": 191,
+  "Novus": 129,
+  "Santa Cruz Biotechnology": 54,
+  "Atlas Antibodies": 49,
+  "Creative Biomart": 43,
+  "Abcam": 40,
+  "Abnova": 36,
+  "Affinity Biosciences": 33,
+  "Primm Biotech": 30
+ },
+ "note": "Proteins without an Antibodypedia entry; Registry counts from the API search (step 51a) or, where larger, the full export (step 57). Step 47 tiers include the Registry export.",
+ "still_none_by_pe": {
+  "PE1": 403,
+  "PE2": 76,
+  "PE3": 194,
+  "PE4": 173,
+  "PE5": 272
+ }
+}

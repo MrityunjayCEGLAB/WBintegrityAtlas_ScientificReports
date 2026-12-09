@@ -1,0 +1,7 @@
+score	kind	AUC	AUC_claim_weighted	sensitivity_at_10pct	claim_weighted_sensitivity_at_10pct	flag_rate_reference
+low RNA level (log2 nTPM, lower = more suspicious)	label-free rule	0.8682060656418779	0.7966801538989542	0.56	0.6869565217391305	
+low within-protein percentile	label-free rule	0.8460689655172415	0.910511551453189	0.44	0.6	
+neural residual (observed - expected)	label-free neural	0.8542883257166597	0.9292357435739962	0.72	0.7434782608695653	
+neural residual z	label-free neural	0.8119651017864561	0.9281230469102799	0.48	0.6304347826086957	
+neural residual z + percentile (rank average)	label-free neural	0.8441778147071043	0.9337139863803039	0.56	0.6434782608695652	
+RNA < 1 nTPM (rule; own flag rate)	label-free rule			0.4	0.4	0.07195679268799335

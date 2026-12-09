@@ -1,0 +1,22 @@
+benchmark	key	n	n_clusters	layer	col	pct	ci_lo	ci_hi
+Documented relabelling pairs	relabel	38	17	Theoretical-mass neighbourhood of high priority	L_th	73.7	62.0	91.7
+Documented relabelling pairs	relabel	38	17	Gel-mass neighbourhood of high priority	L_gel	68.4	57.3	89.5
+Documented relabelling pairs	relabel	38	17	Band outside the expected position	L_band	65.8	53.3	86.2
+Documented relabelling pairs	relabel	38	17	Expression check of the sample (Eq. 24)	L_sample			
+Documented relabelling pairs	relabel	38	17	No supported antibody or protein-level evidence	L_weak	34.2	13.8	50.0
+Documented relabelling pairs	relabel	38	17	Contradicted (band position or expression)	L_contra	65.8	53.8	85.7
+Documented relabelling pairs	relabel	38	17	Contradicted or in a high-priority gel-mass neighbourhood	L_contra_or_hi	89.5	81.8	96.4
+Claims in cell lines that cannot express the protein	impossible	230	10	Theoretical-mass neighbourhood of high priority	L_th	75.2	35.5	100.0
+Claims in cell lines that cannot express the protein	impossible	230	10	Gel-mass neighbourhood of high priority	L_gel	75.2	32.9	100.0
+Claims in cell lines that cannot express the protein	impossible	230	10	Band outside the expected position	L_band	0.0	0.0	0.0
+Claims in cell lines that cannot express the protein	impossible	230	10	Expression check of the sample (Eq. 24)	L_sample	74.3	37.1	98.0
+Claims in cell lines that cannot express the protein	impossible	230	10	No supported antibody or protein-level evidence	L_weak	18.7	0.3	57.7
+Claims in cell lines that cannot express the protein	impossible	230	10	Contradicted (band position or expression)	L_contra	74.3	36.6	98.0
+Claims in cell lines that cannot express the protein	impossible	230	10	Contradicted or in a high-priority gel-mass neighbourhood	L_contra_or_hi	100.0	100.0	100.0
+Literature-weighted unselected claims	unselected	400	369	Theoretical-mass neighbourhood of high priority	L_th	65.2	60.2	70.2
+Literature-weighted unselected claims	unselected	400	369	Gel-mass neighbourhood of high priority	L_gel	50.5	45.2	55.7
+Literature-weighted unselected claims	unselected	400	369	Band outside the expected position	L_band	0.0	0.0	0.0
+Literature-weighted unselected claims	unselected	400	369	Expression check of the sample (Eq. 24)	L_sample	15.2	11.9	18.7
+Literature-weighted unselected claims	unselected	400	369	No supported antibody or protein-level evidence	L_weak	52.0	46.6	57.4
+Literature-weighted unselected claims	unselected	400	369	Contradicted (band position or expression)	L_contra	15.2	11.9	18.8
+Literature-weighted unselected claims	unselected	400	369	Contradicted or in a high-priority gel-mass neighbourhood	L_contra_or_hi	57.5	52.4	62.5

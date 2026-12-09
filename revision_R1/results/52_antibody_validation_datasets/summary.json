@@ -1,0 +1,1073 @@
+{
+ "step52c_categories": {
+  "n_proteins": 20652,
+  "category_matrix": {
+   "0": {
+    "0": 1672,
+    "1": 37,
+    "2-4": 2,
+    ">=5": 1
+   },
+   "1-9": {
+    "0": 529,
+    "1": 42,
+    "2-4": 2,
+    ">=5": 0
+   },
+   "10-99": {
+    "0": 4093,
+    "1": 882,
+    "2-4": 128,
+    ">=5": 1
+   },
+   "100-999": {
+    "0": 7691,
+    "1": 3263,
+    "2-4": 1238,
+    ">=5": 125
+   },
+   ">=1000": {
+    "0": 520,
+    "1": 188,
+    "2-4": 190,
+    ">=5": 48
+   }
+  },
+  "availability_bins": {
+   "100-999": 12317,
+   "10-99": 5104,
+   "0": 1712,
+   ">=1000": 946,
+   "1-9": 573
+  },
+  "wb_bins": {
+   "0": 14505,
+   "1": 4412,
+   "2-4": 1560,
+   ">=5": 175
+  },
+  "proteins_with_wb_validated": {
+   "hpa": 5570,
+   "ycharos": 163,
+   "encode": 713,
+   "pcrp": 349
+  },
+  "antibodies_counted": {
+   "hpa": 6960,
+   "ycharos": 985,
+   "encode": 1028,
+   "pcrp": 598
+  },
+  "proteins_any_wb_validated": 6147,
+  "proteins_wb_validated_hpa_or_ycharos_only_sources": 5638,
+  "proteins_added_by_encode_or_pcrp": 509,
+  "proteins_added_by_encode": 301,
+  "proteins_added_by_pcrp": 178,
+  "distinct_vs_sum": {
+   "sum_all_sources": 9571,
+   "distinct": 9546,
+   "cross_source_merges": {
+    "encode+hpa": 15,
+    "encode+ycharos": 3,
+    "encode+pcrp": 4
+   }
+  },
+  "cptc_catalogued_proteins": 403,
+  "abminer_single_band_proteins": 247,
+  "by_audit_priority": {
+   "elevated": {
+    "n": 5139,
+    "pct_any_wb": 35.2,
+    "pct_no_catalogued": 4.6
+   },
+   "high": {
+    "n": 13903,
+    "pct_any_wb": 28.5,
+    "pct_no_catalogued": 9.2
+   },
+   "routine": {
+    "n": 1610,
+    "pct_any_wb": 23.1,
+    "pct_no_catalogued": 12.6
+   }
+  },
+  "crosstab_tier_vs_wbbin": {
+   "T0": {
+    "0": 1652,
+    "1": 8,
+    "2-4": 0,
+    ">=5": 1
+   },
+   "T1": {
+    "0": 9693,
+    "1": 251,
+    "2-4": 114,
+    ">=5": 6
+   },
+   "T2": {
+    "0": 3160,
+    "1": 108,
+    "2-4": 52,
+    ">=5": 4
+   },
+   "T3": {
+    "0": 0,
+    "1": 3931,
+    "2-4": 1251,
+    ">=5": 50
+   },
+   "T4": {
+    "0": 0,
+    "1": 114,
+    "2-4": 143,
+    ">=5": 114
+   }
+  },
+  "explorer_suggestion": "Show one line per protein under the MW panel, e.g. 'Antibodies: 10498 catalogued (Antibodypedia); 28 distinct WB-validated (HPA 2, YCharOS 24, PCRP 2).' and colour the 2-D category badge; in candidate lists, sort/flag neighbours by WB-validated count so editors see which alternatives could actually be detected by a validated antibody.",
+  "dedup_rule": "Same antibody if it shares an RRID, an HPA/CAB ID, a PCRP/CDI clone ID, or (vendor, catalogue no.) across sources; union-find per protein."
+ },
+ "encode": {
+  "source": "ENCODE portal, AntibodyCharacterization objects, Homo sapiens target (search API, frame=embedded), fetched 2026-12-01",
+  "guideline_quote": "Current acceptable parameters are that the major band is within 20% of the size predicted by the size of the coding region and corresponds to >50% of all bands on the gel (excluding the antibody bands in the case of an immunoprecipitation).",
+  "guideline_documents": [
+   "https://www.encodeproject.org/documents/c7cb0632-7e5f-455e-9119-46a54f160711/@@download/attachment/ENCODE_Approved_May_2016_TF_Antibody%20Characterization_Guidelines.pdf",
+   "https://www.encodeproject.org/documents/fb70e2e7-8a2d-425b-b2a0-9c39fa296816/@@download/attachment/ENCODE_Approved_Nov_2016_RBP_Antibody_Characterization_Guidelines.pdf",
+   "https://www.encodeproject.org/documents/88dc12f7-c72d-4b43-a6cd-c6f3a9d08821/@@download/attachment/Antibody_Characterization_ENCODE3_February2014.pdf"
+  ],
+  "n_characterisations_all_methods": 5714,
+  "by_method": {
+   "immunoprecipitation": 3341,
+   "knockdown or knockout": 810,
+   "immunoblot": 773,
+   "immunoprecipitation followed by mass spectrometry": 399,
+   "ChIP-seq comparison": 169,
+   "dot blot assay": 98,
+   "motif enrichment": 94,
+   "ChIP-string comparison": 26,
+   "peptide ELISA assay": 3,
+   "peptide competition assay": 1
+  },
+  "status_by_method": {
+   "ChIP-seq comparison": {
+    "pending": 117,
+    "compliant": 33,
+    "exempt": 11,
+    "not compliant": 8
+   },
+   "ChIP-string comparison": {
+    "pending": 25,
+    "exempt": 1
+   },
+   "dot blot assay": {
+    "compliant": 80,
+    "exempt": 7,
+    "not compliant": 6,
+    "pending": 5
+   },
+   "immunoblot": {
+    "pending": 362,
+    "compliant": 267,
+    "exempt": 75,
+    "not compliant": 69
+   },
+   "immunoprecipitation": {
+    "compliant": 1535,
+    "pending": 1435,
+    "not compliant": 231,
+    "exempt": 140
+   },
+   "immunoprecipitation followed by mass spectrometry": {
+    "compliant": 246,
+    "pending": 86,
+    "exempt": 36,
+    "not compliant": 31
+   },
+   "knockdown or knockout": {
+    "compliant": 784,
+    "pending": 12,
+    "not compliant": 7,
+    "exempt": 7
+   },
+   "motif enrichment": {
+    "compliant": 77,
+    "pending": 17
+   },
+   "peptide ELISA assay": {
+    "pending": 3
+   },
+   "peptide competition assay": {
+    "pending": 1
+   }
+  },
+  "target_kind": {
+   "protein": 1348,
+   "histone_mark": 13,
+   "modification_specific": 9,
+   "epitope_tag": 3
+  },
+  "immunoblot": {
+   "characterisations": 773,
+   "antibodies_lots": 674,
+   "products": 609,
+   "target_labels": 384,
+   "mapped_proteins": 369,
+   "status": {
+    "pending": 362,
+    "compliant": 267,
+    "exempt": 75,
+    "not compliant": 69
+   },
+   "pct_not_compliant_of_reviewed": 20.5,
+   "compliant_antibodies": 235,
+   "compliant_proteins": 115,
+   "not_compliant_proteins": 58,
+   "failure_reasons": {
+    "n_not_compliant": 69,
+    "n_with_reviewer_or_submitter_text": 67,
+    "from_notes_only": {
+     "extra_bands": 50,
+     "band_size": 11,
+     "control_missing_or_igg": 1,
+     "no_or_weak_signal": 2
+    },
+    "from_notes_or_caption": {
+     "extra_bands": 50,
+     "band_size": 11,
+     "control_missing_or_igg": 1,
+     "no_or_weak_signal": 2
+    },
+    "size_or_extra_bands_notes": 54,
+    "size_or_extra_bands_any": 54
+   }
+  },
+  "immunoblot_or_ipwestern": {
+   "characterisations": 4114,
+   "antibodies_lots": 2411,
+   "products": 2307,
+   "target_labels": 1278,
+   "mapped_proteins": 1259,
+   "status": {
+    "compliant": 1802,
+    "pending": 1797,
+    "not compliant": 300,
+    "exempt": 215
+   },
+   "pct_not_compliant_of_reviewed": 14.3,
+   "compliant_antibodies": 1140,
+   "compliant_proteins": 713,
+   "not_compliant_proteins": 201,
+   "failure_reasons": {
+    "n_not_compliant": 300,
+    "n_with_reviewer_or_submitter_text": 286,
+    "from_notes_only": {
+     "control_missing_or_igg": 88,
+     "extra_bands": 149,
+     "band_size": 40,
+     "no_or_weak_signal": 10
+    },
+    "from_notes_or_caption": {
+     "control_missing_or_igg": 217,
+     "extra_bands": 181,
+     "band_size": 40,
+     "no_or_weak_signal": 13
+    },
+    "size_or_extra_bands_notes": 178,
+    "size_or_extra_bands_any": 203
+   }
+  },
+  "gel_based_all": {
+   "characterisations": 4924,
+   "antibodies_lots": 2487,
+   "products": 2383,
+   "target_labels": 1335,
+   "mapped_proteins": 1312,
+   "status": {
+    "compliant": 2586,
+    "pending": 1809,
+    "not compliant": 307,
+    "exempt": 222
+   },
+   "pct_not_compliant_of_reviewed": 10.6,
+   "compliant_antibodies": 1254,
+   "compliant_proteins": 794,
+   "not_compliant_proteins": 207,
+   "failure_reasons": {
+    "n_not_compliant": 307,
+    "n_with_reviewer_or_submitter_text": 291,
+    "from_notes_only": {
+     "control_missing_or_igg": 89,
+     "extra_bands": 153,
+     "band_size": 40,
+     "no_or_weak_signal": 10
+    },
+    "from_notes_or_caption": {
+     "control_missing_or_igg": 224,
+     "extra_bands": 185,
+     "band_size": 40,
+     "no_or_weak_signal": 13
+    },
+    "size_or_extra_bands_notes": 182,
+    "size_or_extra_bands_any": 207
+   }
+  },
+  "examples_size_failures": [
+   {
+    "target": "EGR1",
+    "antibody": "santa-cruz-biotech sc-110 lot unknown (ENCAB000ASX)",
+    "method": "immunoblot",
+    "reviewer_notes": "According to Uniprot, the expected size of the protein is ~57.5 kDa. The indicated band is not in that size range, and the one within that size range (i.e. \"heavy chain\") is not 50% of the overall lane signal.",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/41a5ef68-b615-41a3-aa4c-35e9ab9b505f/"
+   },
+   {
+    "target": "CEBPD",
+    "antibody": "santa-cruz-biotech sc-636 lot C1010 (ENCAB000AFC)",
+    "method": "immunoblot",
+    "reviewer_notes": "HepG2: No band visible in the expected size range. HeLa-S3: Band is not at least 50% of overall lane signal",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/faac75cb-3dcf-47f9-bace-9b0a63df71ac/"
+   },
+   {
+    "target": "NEUROD1",
+    "antibody": "cell-signaling 4373S lot 1 (ENCAB000BDX)",
+    "method": "immunoblot",
+    "reviewer_notes": "Band is either missing or is not within 20% of expected size (lanes 5 and 6)",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/fa5de623-28df-4ecb-87ae-5f3216086b20/"
+   },
+   {
+    "target": "SMAD2",
+    "antibody": "rockland 600-401-A59 lot 19462 (ENCAB976BHH)",
+    "method": "immunoblot",
+    "reviewer_notes": "Bands not within 20% of expected size.",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/7b350df1-f4af-4d8e-8b5a-93fcfe44623a/"
+   },
+   {
+    "target": "NRF1",
+    "antibody": "cdi R157.1.3D4 lot 011513.RAP (ENCAB000BLK)",
+    "method": "immunoprecipitation",
+    "reviewer_notes": "Band not within 20% of expected size",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/b3479c17-6f04-4339-a68c-43eb9d498cc7/"
+   },
+   {
+    "target": "SOX6",
+    "antibody": "sigma HPA001923 lot A81784 (ENCAB000BOG)",
+    "method": "immunoblot",
+    "reviewer_notes": "Multiple bands and most prominent band not that of expected size (~97kD - also not indicated on blot or caption).",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/d3ddaf65-1809-48d9-94c5-be4433b2244e/"
+   },
+   {
+    "target": "RFX1",
+    "antibody": "santa-cruz-biotech sc-10650 lot H2108 (ENCAB000BCU)",
+    "method": "immunoprecipitation",
+    "reviewer_notes": "Band not within 20% of expected size",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/bbe32a05-bbfa-477c-b28a-5d7b2d95603b/"
+   },
+   {
+    "target": "SRSF4",
+    "antibody": "aviva ARP40591_P050 lot QC21851 (ENCAB000AXC)",
+    "method": "immunoblot",
+    "reviewer_notes": "The expected size is 57kDa according to the vendor and UniProt (http://www.uniprot.org/uniprot/Q08170). In the submitted blot, the major immunoreactive band is appears to be outside of the allowed 20% size deviation.",
+    "submitter_comment": "",
+    "url": "https://www.encodeproject.org/antibody-characterizations/f502e851-8b31-43f6-a05a-dbb94e325039/"
+   }
+  ],
+  "bands": {
+   "kinds": {
+    "expected": 827,
+    "observed": 158,
+    "observed_at_expected": 141,
+    "negated": 47,
+    "unclassified": 26
+   },
+   "stated_expected_vs_uniprot": {
+    "n_bands": 819,
+    "n_characterisations": 749,
+    "n_targets": 333,
+    "theo": {
+     "within10": {
+      "n": 819,
+      "pct": 81.8
+     },
+     "within20": {
+      "n": 819,
+      "pct": 87.8
+     },
+     "median_abs_log2": 0.002,
+     "median_ratio": 1.0
+    },
+    "gel": {
+     "within10": {
+      "n": 819,
+      "pct": 59.3
+     },
+     "within20": {
+      "n": 819,
+      "pct": 84.4
+     },
+     "median_abs_log2": 0.117,
+     "median_ratio": 0.951
+    },
+    "predgel": {
+     "within10": {
+      "n": 819,
+      "pct": 61.8
+     },
+     "within20": {
+      "n": 819,
+      "pct": 84.4
+     },
+     "median_abs_log2": 0.118,
+     "median_ratio": 0.958
+    },
+    "pumba": {
+     "within10": {
+      "n": 616,
+      "pct": 59.6
+     },
+     "within20": {
+      "n": 616,
+      "pct": 87.2
+     },
+     "median_abs_log2": 0.115,
+     "median_ratio": 0.951
+    },
+    "paired_gel_closer_pct": 15.8,
+    "paired_wilcoxon_p": 7.370803087175638e-64,
+    "paired_pumba_subset": {
+     "n": 616,
+     "pumba_closer_pct": 16.1,
+     "wilcoxon_p": 2.4391580701766444e-47
+    }
+   },
+   "observed_strict_all": {
+    "n_bands": 155,
+    "n_characterisations": 101,
+    "n_targets": 79,
+    "theo": {
+     "within10": {
+      "n": 155,
+      "pct": 34.2
+     },
+     "within20": {
+      "n": 155,
+      "pct": 51.6
+     },
+     "median_abs_log2": 0.284,
+     "median_ratio": 1.079
+    },
+    "gel": {
+     "within10": {
+      "n": 155,
+      "pct": 34.8
+     },
+     "within20": {
+      "n": 155,
+      "pct": 60.0
+     },
+     "median_abs_log2": 0.204,
+     "median_ratio": 1.01
+    },
+    "predgel": {
+     "within10": {
+      "n": 155,
+      "pct": 33.5
+     },
+     "within20": {
+      "n": 155,
+      "pct": 59.4
+     },
+     "median_abs_log2": 0.213,
+     "median_ratio": 1.01
+    },
+    "pumba": {
+     "within10": {
+      "n": 91,
+      "pct": 45.1
+     },
+     "within20": {
+      "n": 91,
+      "pct": 67.0
+     },
+     "median_abs_log2": 0.171,
+     "median_ratio": 1.01
+    },
+    "paired_gel_closer_pct": 60.0,
+    "paired_wilcoxon_p": 0.003673890211307011,
+    "paired_pumba_subset": {
+     "n": 91,
+     "pumba_closer_pct": 61.5,
+     "wilcoxon_p": 0.009474365260655681
+    }
+   },
+   "observed_strict_compliant": {
+    "n_bands": 47,
+    "n_characterisations": 27,
+    "n_targets": 21,
+    "theo": {
+     "within10": {
+      "n": 47,
+      "pct": 40.4
+     },
+     "within20": {
+      "n": 47,
+      "pct": 51.1
+     },
+     "median_abs_log2": 0.284,
+     "median_ratio": 1.049
+    },
+    "gel": {
+     "within10": {
+      "n": 47,
+      "pct": 23.4
+     },
+     "within20": {
+      "n": 47,
+      "pct": 55.3
+     },
+     "median_abs_log2": 0.206,
+     "median_ratio": 0.997
+    },
+    "predgel": {
+     "within10": {
+      "n": 47,
+      "pct": 19.1
+     },
+     "within20": {
+      "n": 47,
+      "pct": 55.3
+     },
+     "median_abs_log2": 0.249,
+     "median_ratio": 0.98
+    },
+    "pumba": {
+     "within10": {
+      "n": 19,
+      "pct": 42.1
+     },
+     "within20": {
+      "n": 19,
+      "pct": 73.7
+     },
+     "median_abs_log2": 0.179,
+     "median_ratio": 0.94
+    },
+    "paired_gel_closer_pct": 55.3,
+    "paired_wilcoxon_p": 0.29935303516815037,
+    "paired_pumba_subset": {
+     "n": 19,
+     "pumba_closer_pct": 47.4,
+     "wilcoxon_p": 0.70855712890625
+    }
+   },
+   "observed_strict_not_compliant": {
+    "n_bands": 15,
+    "n_characterisations": 12,
+    "n_targets": 12,
+    "theo": {
+     "within10": {
+      "n": 15,
+      "pct": 33.3
+     },
+     "within20": {
+      "n": 15,
+      "pct": 46.7
+     },
+     "median_abs_log2": 0.285,
+     "median_ratio": 1.219
+    },
+    "gel": {
+     "within10": {
+      "n": 15,
+      "pct": 33.3
+     },
+     "within20": {
+      "n": 15,
+      "pct": 66.7
+     },
+     "median_abs_log2": 0.186,
+     "median_ratio": 1.123
+    },
+    "predgel": {
+     "within10": {
+      "n": 15,
+      "pct": 40.0
+     },
+     "within20": {
+      "n": 15,
+      "pct": 66.7
+     },
+     "median_abs_log2": 0.224,
+     "median_ratio": 1.089
+    },
+    "pumba": {
+     "within10": {
+      "n": 11,
+      "pct": 36.4
+     },
+     "within20": {
+      "n": 11,
+      "pct": 63.6
+     },
+     "median_abs_log2": 0.167,
+     "median_ratio": 1.065
+    },
+    "paired_gel_closer_pct": 66.7,
+    "paired_wilcoxon_p": 0.057033256194025425,
+    "paired_pumba_subset": {
+     "n": 11,
+     "pumba_closer_pct": 72.7,
+     "wilcoxon_p": 0.044921875
+    }
+   },
+   "observed_incl_at_expected_all": {
+    "n_bands": 289,
+    "n_characterisations": 199,
+    "n_targets": 137,
+    "theo": {
+     "within10": {
+      "n": 289,
+      "pct": 44.3
+     },
+     "within20": {
+      "n": 289,
+      "pct": 58.8
+     },
+     "median_abs_log2": 0.196,
+     "median_ratio": 1.048
+    },
+    "gel": {
+     "within10": {
+      "n": 289,
+      "pct": 40.1
+     },
+     "within20": {
+      "n": 289,
+      "pct": 65.1
+     },
+     "median_abs_log2": 0.171,
+     "median_ratio": 1.01
+    },
+    "predgel": {
+     "within10": {
+      "n": 289,
+      "pct": 37.7
+     },
+     "within20": {
+      "n": 289,
+      "pct": 65.4
+     },
+     "median_abs_log2": 0.177,
+     "median_ratio": 1.013
+    },
+    "pumba": {
+     "within10": {
+      "n": 188,
+      "pct": 48.4
+     },
+     "within20": {
+      "n": 188,
+      "pct": 72.3
+     },
+     "median_abs_log2": 0.144,
+     "median_ratio": 1.01
+    },
+    "paired_gel_closer_pct": 51.9,
+    "paired_wilcoxon_p": 0.11204638133020389,
+    "paired_pumba_subset": {
+     "n": 188,
+     "pumba_closer_pct": 52.1,
+     "wilcoxon_p": 0.1753329837452977
+    }
+   },
+   "observed_strict_single_band_characterisations": {
+    "n_bands": 61,
+    "n_characterisations": 61,
+    "n_targets": 53,
+    "theo": {
+     "within10": {
+      "n": 61,
+      "pct": 41.0
+     },
+     "within20": {
+      "n": 61,
+      "pct": 55.7
+     },
+     "median_abs_log2": 0.23,
+     "median_ratio": 1.087
+    },
+    "gel": {
+     "within10": {
+      "n": 61,
+      "pct": 47.5
+     },
+     "within20": {
+      "n": 61,
+      "pct": 78.7
+     },
+     "median_abs_log2": 0.167,
+     "median_ratio": 1.021
+    },
+    "predgel": {
+     "within10": {
+      "n": 61,
+      "pct": 45.9
+     },
+     "within20": {
+      "n": 61,
+      "pct": 73.8
+     },
+     "median_abs_log2": 0.167,
+     "median_ratio": 1.026
+    },
+    "pumba": {
+     "within10": {
+      "n": 46,
+      "pct": 52.2
+     },
+     "within20": {
+      "n": 46,
+      "pct": 78.3
+     },
+     "median_abs_log2": 0.117,
+     "median_ratio": 1.027
+    },
+    "paired_gel_closer_pct": 70.5,
+    "paired_wilcoxon_p": 0.0018920704213854808,
+    "paired_pumba_subset": {
+     "n": 46,
+     "pumba_closer_pct": 71.7,
+     "wilcoxon_p": 0.005070418819310583
+    }
+   },
+   "off_size_observed_bands": {
+    "n": 75,
+    "share_of_observed": 48.4,
+    "above_pct": 76.0,
+    "median_proteins_within10_of_band": 1679.0
+   }
+  },
+  "crowding_vs_compliance": {
+   "n_antibody_target_pairs": 1182,
+   "n_fail": 123,
+   "pct_fail": 10.4,
+   "mw_effective_candidate_number": {
+    "median_fail": 535.86,
+    "median_pass": 553.43,
+    "mannwhitney_p": 0.9438253010264581,
+    "auc": 0.502
+   },
+   "ecn_apparent": {
+    "median_fail": 469.91,
+    "median_pass": 512.16,
+    "mannwhitney_p": 0.3435004710143582,
+    "auc": 0.474
+   },
+   "mw_kda": {
+    "median_fail": 69.15,
+    "median_pass": 67.56,
+    "mannwhitney_p": 0.9785160834618666,
+    "auc": 0.501
+   },
+   "fail_pct_by_priority": {
+    "elevated": {
+     "n": 449,
+     "pct_fail": 10.2
+    },
+    "high": {
+     "n": 609,
+     "pct_fail": 10.2
+    },
+    "routine": {
+     "n": 124,
+     "pct_fail": 12.1
+    }
+   },
+   "fail_pct_by_apparent_priority": {
+    "elevated": {
+     "n": 505,
+     "pct_fail": 9.9
+    },
+    "high": {
+     "n": 461,
+     "pct_fail": 10.0
+    },
+    "routine": {
+     "n": 216,
+     "pct_fail": 12.5
+    }
+   },
+   "fisher_high_vs_rest_p": 0.8489481389192874,
+   "fail_pct_by_ecn_quartile": {
+    "Q1 least crowded": {
+     "n": 296,
+     "pct_fail": 11.5
+    },
+    "Q2": {
+     "n": 295,
+     "pct_fail": 9.8
+    },
+    "Q3": {
+     "n": 295,
+     "pct_fail": 9.2
+    },
+    "Q4 most crowded": {
+     "n": 296,
+     "pct_fail": 11.1
+    }
+   },
+   "logit_std_coef_logECN_logMass": [
+    -0.387,
+    -0.356
+   ],
+   "logit_pvalues_logECN_logMass": [
+    0.05568313334492145,
+    0.07409363365482616
+   ],
+   "logit_logECN_only_coef_p": [
+    -0.066,
+    0.4743935789934517
+   ],
+   "size_failures_vs_other_failures_ECN_median": {
+    "size": 462.068625818922,
+    "other": 536.1713946897104
+   }
+  },
+  "per_protein": {
+   "encode_immunoblot_compliant_antibodies": 115,
+   "encode_ipwestern_compliant_antibodies": 675,
+   "encode_wb_or_ipwb_compliant_antibodies": 713,
+   "encode_knockdown_wb_compliant_antibodies": 454,
+   "encode_wb_or_ipwb_not_compliant_antibodies": 201,
+   "encode_any_characterised_antibodies": 1347
+  }
+ },
+ "pcrp_abminer_cptc": {
+  "pcrp_table6_commercial_offtargets": {
+   "panels": 12,
+   "antibodies": 7,
+   "targets": [
+    "FOSL1",
+    "RELA",
+    "STAT4",
+    "USF2",
+    "ZEB2"
+   ],
+   "n_ranked_offtarget_hits": 75,
+   "n_distinct_offtarget_proteins": 71,
+   "intended_target_rank": {
+    "Abgent / USF2 / Denatured": "1",
+    "Abgent / USF2 / Native": "1",
+    "CST / FOSL1 / Denatured": "18",
+    "CST / FOSL1 / Native": "7",
+    "LSBIO / STAT4 / Denatured": "6",
+    "LSBIO / STAT4 / Native": "2",
+    "LSBIO / ZEB2 / Denatured": "1",
+    "NOVUS / RELA / Denatured": ">50",
+    "NOVUS / RELA / Native": ">50",
+    "Santacruz / FOSL1 / Denatured": "8",
+    "Santacruz / FOSL1 / Native": "1"
+   },
+   "authors_note_similar_mw": 7,
+   "authors_note_similar_mw_proteins": [
+    "FKBP3",
+    "KIAA0515",
+    "MGLL",
+    "PRRC2B",
+    "TIAL1",
+    "WDR54"
+   ],
+   "authors_note_meaning": "Off-target binders not followed up by IB because the predicted mass of the expressed (tagged, sometimes partial) ORF construct was similar to that of the intended target (Supp. Table 6 'Notes'); the construct masses are in column 'Predicted Molecular weight (KDa)'.",
+   "within10_theoretical": {
+    "observed": 4,
+    "n": 75,
+    "pct": 5.3,
+    "expected_pct_mass_matched": 8.0,
+    "ratio_obs_exp": 0.67,
+    "poisson_binomial_p_greater": 0.8568468970218706
+   },
+   "within10_gel": {
+    "observed": 5,
+    "n": 75,
+    "expected_pct": 8.6,
+    "p_greater": 0.7790458042763306
+   },
+   "within20_theoretical": {
+    "observed": 11,
+    "n": 75,
+    "pct": 14.7,
+    "expected_pct_mass_matched": 16.1,
+    "ratio_obs_exp": 0.91,
+    "poisson_binomial_p_greater": 0.6762005352849912
+   },
+   "within20_gel": {
+    "observed": 14,
+    "n": 75,
+    "expected_pct": 17.4,
+    "p_greater": 0.4282683493346196
+   },
+   "examples_offtargets_within10": [
+    {
+     "Commercial source": "Abgent",
+     "Intended target": "USF2",
+     "HuProt Condition": "Denatured",
+     "HuProt Rank": "1",
+     "Name": "TAF7",
+     "binder_mw": "40.3",
+     "target_mw": "37.0",
+     "Notes": "nan",
+     "Validated by IP/IB": "nan"
+    },
+    {
+     "Commercial source": "NOVUS",
+     "Intended target": "RELA",
+     "HuProt Condition": "Denatured",
+     "HuProt Rank": "2",
+     "Name": "PDIA2",
+     "binder_mw": "58.2",
+     "target_mw": "60.2",
+     "Notes": "nan",
+     "Validated by IP/IB": "nan"
+    },
+    {
+     "Commercial source": "NOVUS",
+     "Intended target": "RELA",
+     "HuProt Condition": "Native",
+     "HuProt Rank": "5",
+     "Name": "ZNF326",
+     "binder_mw": "65.7",
+     "target_mw": "60.2",
+     "Notes": "nan",
+     "Validated by IP/IB": "No"
+    },
+    {
+     "Commercial source": "NOVUS",
+     "Intended target": "RELA",
+     "HuProt Condition": "Native",
+     "HuProt Rank": "9",
+     "Name": "PTPN5",
+     "binder_mw": "63.5",
+     "target_mw": "60.2",
+     "Notes": "nan",
+     "Validated by IP/IB": "nan"
+    }
+   ]
+  },
+  "pcrp_table8_mabs": {
+   "mabs": 2317,
+   "targets": 859,
+   "mapped_to_atlas": 858,
+   "wb_calls": {
+    "False": 1418,
+    "True": 598,
+    "never_tested": 301
+   },
+   "ip_calls": {
+    "True": 1352,
+    "False": 664,
+    "never_tested": 301
+   },
+   "proteins_with_wb_pass_mab": 349,
+   "wb_pass_rate_of_tested": 29.7,
+   "note": "Off-target identities for PCRP mAbs are not in the supplement (only z- and S-scores); see SOURCES.md.",
+   "S_score_median_wb_pass_vs_fail": [
+    38.64,
+    23.96,
+    3.9815675786277324e-05
+   ]
+  },
+  "pcrp_table17_IB_vs_denatured_huprot": {
+   "IBpos_pass": 27,
+   "IBpos_total": 47,
+   "IBneg_pass": 6,
+   "IBneg_total": 29,
+   "fisher_p": 0.002016513409268438
+  },
+  "abminer": {
+   "antibodies": 635,
+   "single_gene_mapped": 604,
+   "proteins": 479,
+   "band_results": {
+    "Single": 307,
+    "missing": 92,
+    "Multiple": 84,
+    "No Band": 57,
+    "Multiple w/ Target": 25,
+    "Multiple, Wrong MW": 23,
+    "Likely Wrong MW": 10,
+    "Wrong MW": 8,
+    "Multiple Possibly w/ Target": 7,
+    "Likely Single": 6,
+    "Likely Multiple": 6,
+    "Single, Wrong MW": 3,
+    "Multiple or No Band": 2,
+    "No Band or Wrong MW": 2,
+    "Multiple, Likely Wrong MW": 1,
+    "Not Single": 1,
+    "Single (faint)": 1
+   },
+   "validation_status": {
+    "Complete": 440,
+    "To rescreen": 103,
+    "Cued for western": 90,
+    "Not screened": 2
+   },
+   "validation_years": [
+    "01",
+    "02",
+    "03"
+   ],
+   "vendor_mw_vs_uniprot": {
+    "n": 599,
+    "within10_pct": 58.9,
+    "within20_pct": 72.8,
+    "vs_gel_within10_pct": 60.3,
+    "vs_gel_within20_pct": 80.0,
+    "note": "AbMiner MW is the vendor's stated MW ('confirmed by Western blotting'), not a measured band position."
+   },
+   "multiple_bands_vs_ECN": {
+    "n_single": 295,
+    "n_multiple": 106,
+    "median_ecn_multiple": 977.3,
+    "median_ecn_single": 920.5,
+    "mannwhitney_p": 0.39610525739412483,
+    "pct_multiple_by_priority": {
+     "elevated": {
+      "n": 119,
+      "pct": 26.1
+     },
+     "high": {
+      "n": 266,
+      "pct": 27.1
+     },
+     "routine": {
+      "n": 16,
+      "pct": 18.8
+     }
+    }
+   },
+   "proteins_with_single_band_antibody": 247
+  },
+  "cptc": {
+   "proteins_with_uniprot_cptc_xref": 403,
+   "portal_stats_2026_09": "986 antibodies, 611 antigen targets (DCTD Antibody Characterization Program page, updated 1 Sep 2026)",
+   "wb_categories_on_portal": [
+    "Western Blot - Tissue or Cell Lysate",
+    "Western Blot - Recombinant Protein or Peptide",
+    "Western Blot - Over-expressed transient protein in cell lysate",
+    "Western Blot - HPA - tissue or cell lysate"
+   ],
+   "wb_call_values": [
+    "Positive",
+    "Negative",
+    "Presumed Positive (with additional bands)"
+   ],
+   "obtained": false,
+   "reason": "Browse table loads through a session/CSRF-token POST endpoint (JavaScript); automated harvesting was not attempted. Per-antibody observed band sizes are shown only as annotated images, not as a table."
+  }
+ }
+}

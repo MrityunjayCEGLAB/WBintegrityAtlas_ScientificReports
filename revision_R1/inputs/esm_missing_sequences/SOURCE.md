@@ -1,0 +1,1 @@
+Sequences of 9 atlas proteins (UniProt release 2026_02) that are absent from the current release used for the ESM-2 embeddings (step 34). Fetched 30 Nov 2026 from UniSave (https://rest.uniprot.org/unisave/<accession>?format=fasta), the most recent entry version whose length equals the atlas length_aa. raw_*.fasta = full entry histories.

@@ -1,0 +1,121 @@
+{
+ "n_pairs_with_rna": 23319216,
+ "n_pairs_modelled_by_autoencoder": 14118642,
+ "pct_all_pairs_flag_score": 8.222013124283425,
+ "pct_all_pairs_flag_ratio": 4.35681028041423,
+ "pct_all_pairs_expression_flag": 10.591350927063758,
+ "pct_all_pairs_cellosaurus_biallelic": 0.0018182429460750311,
+ "pct_all_pairs_deployed": 10.59196844353601,
+ "documented": {
+  "n": 25,
+  "claims": 230,
+  "expression": 18,
+  "expression_claims": 171,
+  "cellosaurus_biallelic": 18,
+  "cellosaurus_any": 20,
+  "deployed": 23,
+  "deployed_claims": 227,
+  "missed_by_expression": [
+   {
+    "gene": "ATG5",
+    "cell_line": "DU145",
+    "documented_claims": 1,
+    "observed_nTPM": 11.9,
+    "cellosaurus_variants": "none recorded"
+   },
+   {
+    "gene": "BAX",
+    "cell_line": "JURKAT",
+    "documented_claims": 47,
+    "observed_nTPM": 68.8,
+    "cellosaurus_variants": "p.Glu41Argfs*19 (c.121delG) (Heterozygous); p.Glu41Glyfs*33 (c.121dupG) (Heterozygous)"
+   },
+   {
+    "gene": "CDKN2A",
+    "cell_line": "T98G",
+    "documented_claims": 1,
+    "observed_nTPM": 3.2,
+    "cellosaurus_variants": "gene deletion (Homozygous)"
+   },
+   {
+    "gene": "PTEN",
+    "cell_line": "BT-549",
+    "documented_claims": 2,
+    "observed_nTPM": 11.9,
+    "cellosaurus_variants": "p.Val275fs*1 (c.821delG) (p.W274fs) (Heterozygous)"
+   },
+   {
+    "gene": "PTEN",
+    "cell_line": "MDA-MB-468",
+    "documented_claims": 5,
+    "observed_nTPM": 7.4,
+    "cellosaurus_variants": "c.253+1G>T (Homozygous)"
+   },
+   {
+    "gene": "STK11",
+    "cell_line": "A-549",
+    "documented_claims": 2,
+    "observed_nTPM": 22.6,
+    "cellosaurus_variants": "p.Gln37Ter (c.109C>T) (Homozygous)"
+   },
+   {
+    "gene": "VHL",
+    "cell_line": "786-O",
+    "documented_claims": 1,
+    "observed_nTPM": 16.4,
+    "cellosaurus_variants": "p.Gly104Alafs*55 (c.311delG) (Homozygous)"
+   }
+  ]
+ },
+ "same_10_proteins_other_lines": {
+  "n": 12035,
+  "expression": 14.075612796011633,
+  "cellosaurus_biallelic": 1.9609472372247612,
+  "deployed": 14.624013294557543,
+  "biallelic_among_expression_flagged": 10.035419126328216,
+  "biallelic_among_not_flagged": 0.6382361473745286
+ },
+ "random_400": {
+  "n": 400,
+  "expression": 61,
+  "cellosaurus_biallelic": 1,
+  "deployed": 61
+ },
+ "all_pairs_biallelic_given_expression_flag_pct": 0.011336858556493995,
+ "all_pairs_biallelic_given_no_flag_pct": 0.0006906674898399935,
+ "all_pairs_files": {
+  "all_pairs_part1.tsv.gz": 47738541,
+  "all_pairs_part2.tsv.gz": 46631635,
+  "all_pairs_part3.tsv.gz": 46581789,
+  "all_pairs_part4.tsv.gz": 40986816
+ },
+ "flagged_pairs_common_lines_well_studied": 1817,
+ "common_lines_found": [
+  "HeLa",
+  "HEK293",
+  "MCF-7",
+  "A-549",
+  "Hep-G2",
+  "JURKAT",
+  "PC-3",
+  "LNCaP",
+  "HCT 116",
+  "SH-SY5Y",
+  "U2OS",
+  "K-562",
+  "THP-1",
+  "MDA-MB-231",
+  "HL-60",
+  "U-87MG ATCC",
+  "CACO-2",
+  "HT-29",
+  "A-431",
+  "SK-BR-3",
+  "DU145",
+  "U-937",
+  "Calu-3",
+  "MOLT-4",
+  "RPMI-8226",
+  "HUVEC/TERT2"
+ ]
+}

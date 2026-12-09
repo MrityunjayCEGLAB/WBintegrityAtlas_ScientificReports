@@ -1,0 +1,21 @@
+{
+ "per_cell_line_and_bands": {
+  "n_proteins": 7648,
+  "n_runs_total": 15,
+  "pct_with_reproducible_extra_band": 2.4581589958158996,
+  "n_with_reproducible_extra_band": 188,
+  "n_measured_in_2plus_lines": 6924,
+  "median_line_spread_pct": 3.0,
+  "pct_line_spread_gt10": 6.94685153090699,
+  "pct_measured_in_all_5_lines": 55.06014644351465
+ },
+ "crosscheck": {
+  "n_proteins": 59,
+  "n_protein_line_pairs": 215,
+  "median_abs_diff_pct": 0.5876341562180531,
+  "pct_within_5pct": 95.34883720930233,
+  "pct_within_10pct": 99.06976744186046,
+  "spearman": 0.9972897898128625,
+  "note": "PUMBA backend 'theoMergedProtein' profiles, highest peak by the authors' algorithm (pumba-datamining), versus our per-cell-line median of the main peak"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "n_relabelling_pairs": 38,
+ "n_relabelling_documents": 17,
+ "n_distinct_claimed": 30,
+ "n_distinct_sources": 28,
+ "evidence_classes": {
+  "source_image_label": 27,
+  "label_corrected": 11
+ },
+ "n_cell_line_combinations": 25,
+ "n_cell_line_claims": 230,
+ "layer_summary": [
+  {
+   "source": "A. Relabelling pairs (ORI and journal notices; 38 claimed-to-source pairs, 17 documents)",
+   "layer": "Mass: claimed protein in a high-priority neighbourhood (gel masses)",
+   "detected": 26,
+   "total": 38,
+   "pct": 68.4,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Mass: source within \u00b110% of the claimed mass (listed among candidates)",
+   "detected": 8,
+   "total": 38,
+   "pct": 21.1,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Antibody: claimed protein without an antibody supported for western blotting (T0\u2013T2)",
+   "detected": 13,
+   "total": 38,
+   "pct": 34.2,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Antibody: source in the top 10% of proteins by catalogued antibodies",
+   "detected": 36,
+   "total": 38,
+   "pct": 94.7,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Antibody: source within \u00b110% and among the five most antibody-rich neighbours shown",
+   "detected": 0,
+   "total": 38,
+   "pct": 0.0,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Context: source is a common loading control",
+   "detected": 7,
+   "total": 38,
+   "pct": 18.4,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Source-ranking model (all features; leave-one-document-out): true source in top 1% of ~20,000",
+   "detected": 20,
+   "total": 38,
+   "pct": 52.6,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Source-ranking model: true source in top 5%",
+   "detected": 30,
+   "total": 38,
+   "pct": 78.9,
+   "note": ""
+  },
+  {
+   "source": "A",
+   "layer": "Sample: expression in the claimed cell line",
+   "detected": 0,
+   "total": 38,
+   "pct": 0.0,
+   "note": "not applicable: the documents rarely give the cell line, and a relabelled band does not depend on the cell line"
+  },
+  {
+   "source": "B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)",
+   "layer": "Mass: claimed protein in a high-priority neighbourhood (gel masses)",
+   "detected": 23,
+   "total": 25,
+   "pct": 92.0,
+   "note": "75% of the 230 claims"
+  },
+  {
+   "source": "B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)",
+   "layer": "Antibody: claimed protein without an antibody supported for western blotting (T0\u2013T2)",
+   "detected": 11,
+   "total": 25,
+   "pct": 44.0,
+   "note": "19% of the 230 claims"
+  },
+  {
+   "source": "B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)",
+   "layer": "Sample: RNA below 1 nTPM in the claimed line",
+   "detected": 14,
+   "total": 25,
+   "pct": 56.0,
+   "note": "69% of the 230 claims"
+  },
+  {
+   "source": "B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)",
+   "layer": "Sample: trained claim model (held-out protein)",
+   "detected": 17,
+   "total": 25,
+   "pct": 68.0,
+   "note": "74% of the 230 claims"
+  },
+  {
+   "source": "B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)",
+   "layer": "Sample: neural expected-expression check (label-free)",
+   "detected": 18,
+   "total": 25,
+   "pct": 72.0,
+   "note": "74% of the 230 claims"
+  },
+  {
+   "source": "B. Proteins claimed in cell lines that cannot express them (S. David; 25 combinations, 230 claims)",
+   "layer": "Decision rule of the Explorer (Eq. 24: either expression check)",
+   "detected": 18,
+   "total": 25,
+   "pct": 72.0,
+   "note": "74% of the 230 claims"
+  },
+  {
+   "source": "B",
+   "layer": "Cell line registered as misidentified or contaminated (Cellosaurus)",
+   "detected": 0,
+   "total": 25,
+   "pct": 0.0,
+   "note": "no claim was made in a problematic line; these claims concern genetic deletions or silencing in correctly identified lines"
+  },
+  {
+   "source": "C. Proteins of the 13 documented substitution cases of the submitted mapping",
+   "layer": "Mass: high-priority neighbourhood (theoretical masses)",
+   "detected": 13,
+   "total": 13,
+   "pct": 100.0,
+   "note": ""
+  },
+  {
+   "source": "C",
+   "layer": "Mass: high-priority neighbourhood (gel masses)",
+   "detected": 12,
+   "total": 13,
+   "pct": 92.3,
+   "note": ""
+  },
+  {
+   "source": "C",
+   "layer": "Antibody: no antibody supported for western blotting (T0\u2013T2)",
+   "detected": 2,
+   "total": 13,
+   "pct": 15.4,
+   "note": ""
+  }
+ ],
+ "antibody_only": [
+  {
+   "rule": "Claimed protein without an antibody supported for western blotting (T0\u2013T2): relabelling pairs",
+   "documented_rate_pct": 34.2,
+   "n_documented": 38,
+   "reference": "400 literature-weighted claims",
+   "reference_rate_pct": 52.0,
+   "likelihood_ratio": 0.66
+  },
+  {
+   "rule": "Same rule: distinct claimed proteins of the relabelling pairs",
+   "documented_rate_pct": 33.3,
+   "n_documented": 30,
+   "reference": "all human proteins",
+   "reference_rate_pct": 72.5,
+   "likelihood_ratio": 0.46
+  },
+  {
+   "rule": "Same rule: cell-line claims (claim-weighted)",
+   "documented_rate_pct": 18.7,
+   "n_documented": 230,
+   "reference": "400 literature-weighted claims",
+   "reference_rate_pct": 52.0,
+   "likelihood_ratio": 0.36
+  },
+  {
+   "rule": "Claimed protein without an independently validated antibody (T0\u2013T3): relabelling pairs",
+   "documented_rate_pct": 92.1,
+   "n_documented": 38,
+   "reference": "400 literature-weighted claims",
+   "reference_rate_pct": 93.5,
+   "likelihood_ratio": 0.99
+  },
+  {
+   "rule": "Source in the top 10% of proteins by catalogued antibodies: distinct relabelling sources",
+   "documented_rate_pct": 92.9,
+   "n_documented": 28,
+   "reference": "all human proteins (by definition)",
+   "reference_rate_pct": 10.0,
+   "likelihood_ratio": 9.29
+  }
+ ],
+ "literature_reference_n": 400
+}

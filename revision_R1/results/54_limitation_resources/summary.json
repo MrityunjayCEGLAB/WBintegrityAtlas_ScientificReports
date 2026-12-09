@@ -1,0 +1,196 @@
+{
+ "merops": {
+  "rows_total": 108167,
+  "rows_human_atlas": 64351,
+  "rows_p1_matches_current_sequence": 63570,
+  "types": {
+   "non-physiological": 44591,
+   "physiological": 17562,
+   "pathological": 923,
+   "theoretical": 833,
+   "synthetic": 442
+  },
+  "proteins_any": 6415,
+  "proteins_physiological": 4373
+ },
+ "topfind": {
+  "proteins_in_dump": 127457,
+  "cleavages": 35044,
+  "nterms": 188414,
+  "cterms": 142864,
+  "cleavage_substrates_in_atlas": 11982,
+  "nterms_in_atlas": 53982,
+  "cterms_in_atlas": 37511
+ },
+ "protomap": {
+  "ipi_numbers_in_table_s1": 261,
+  "atlas_genes_matched": 223
+ },
+ "fragments": {
+  "proteins_with_usable_fragment_by_source": {
+   "MEROPS physiological": 2888,
+   "TopFIND C-terminus": 5077,
+   "TopFIND N-terminus": 7319,
+   "TopFIND cleavage": 2419,
+   "UniProt chain": 1576,
+   "UniProt peptide": 4,
+   "UniProt propeptide": 167
+  },
+  "proteins_with_usable_fragment_any": 9645,
+  "proteins_with_usable_fragment_cleavage_only": 9286,
+  "n_atlas": 20652,
+  "protomap_flag_proteins": 223
+ },
+ "hpfa": {
+  "proteoforms_total": 66496,
+  "proteoform_rows_atlas": 66217,
+  "atlas_proteins": 4651,
+  "atlas_proteins_with_truncated": 4634,
+  "median_proteoform_kda": 13.773416543000009,
+  "pct_proteoforms_le30kda": 93.2494676593624,
+  "atlas_proteins_with_usable_truncation": 1918,
+  "pumba_proteins_covered": 2654
+ },
+ "pumba_lower_bands": {
+  "n_bands": 127,
+  "n_proteins": 117,
+  "n_measured": 7648
+ },
+ "fragment_band_validation": [
+  {
+   "source": "any cleavage source (MEROPS/TopFIND)",
+   "measured_proteins_with_fragment": 4732,
+   "pct_with_lower_band_if_fragment": 1.8596787827557058,
+   "pct_with_lower_band_if_no_fragment": 0.9945130315500686,
+   "lower_band_proteins_with_fragment": 88,
+   "matched": 49,
+   "pct_matched": 55.68181818181818,
+   "null_mean_matched": 35.578,
+   "perm_p": 0.000999000999000999
+  },
+  {
+   "source": "UniProt processing",
+   "measured_proteins_with_fragment": 359,
+   "pct_with_lower_band_if_fragment": 2.5069637883008355,
+   "pct_with_lower_band_if_no_fragment": 1.4816847304156948,
+   "lower_band_proteins_with_fragment": 9,
+   "matched": 3,
+   "pct_matched": 33.333333333333336,
+   "null_mean_matched": 1.55,
+   "perm_p": 0.13286713286713286
+  },
+  {
+   "source": "HPfA truncated proteoform",
+   "measured_proteins_with_fragment": 1097,
+   "pct_with_lower_band_if_fragment": 1.0027347310847767,
+   "pct_with_lower_band_if_no_fragment": 1.618073576553198,
+   "lower_band_proteins_with_fragment": 11,
+   "matched": 2,
+   "pct_matched": 18.181818181818183,
+   "null_mean_matched": 2.789,
+   "perm_p": 0.8411588411588412
+  },
+  {
+   "source": "all sources",
+   "measured_proteins_with_fragment": 4986,
+   "pct_with_lower_band_if_fragment": 1.784997994384276,
+   "pct_with_lower_band_if_no_fragment": 1.051840721262209,
+   "lower_band_proteins_with_fragment": 89,
+   "matched": 50,
+   "pct_matched": 56.17977528089887,
+   "null_mean_matched": 36.47,
+   "perm_p": 0.000999000999000999
+  }
+ ],
+ "interpro_migration": [
+  {
+   "model": "gbm_17",
+   "pct_within10": 79.85094142259415,
+   "R2": 0.3051630833754494
+  },
+  {
+   "model": "mlp_17",
+   "pct_within10": 79.64173640167364,
+   "R2": 0.2757153983870476
+  },
+  {
+   "model": "gbm_ipr_counts",
+   "pct_within10": 80.1255230125523,
+   "R2": 0.3070520222773221,
+   "vs": "gbm_17",
+   "diff_pp": 0.27458158995815896,
+   "ci_lo": -0.3138075313807531,
+   "ci_hi": 0.8498953974895397
+  },
+  {
+   "model": "mlp_ipr_counts",
+   "pct_within10": 80.2039748953975,
+   "R2": 0.30009183671919715,
+   "vs": "mlp_17",
+   "diff_pp": 0.5622384937238494,
+   "ci_lo": -0.23535564853556487,
+   "ci_hi": 1.3598326359832638
+  },
+  {
+   "model": "gbm_ipr_counts_top100",
+   "pct_within10": 80.15167364016736,
+   "R2": 0.3135866583429624,
+   "vs": "gbm_17",
+   "diff_pp": 0.30073221757322177,
+   "ci_lo": -0.3530334728033473,
+   "ci_hi": 0.9152719665271967
+  },
+  {
+   "model": "mlp_ipr_counts_top100",
+   "pct_within10": 78.89644351464436,
+   "R2": 0.2638005770263693,
+   "vs": "mlp_17",
+   "diff_pp": -0.7452928870292888,
+   "ci_lo": -1.5951882845188285,
+   "ci_hi": 0.0657034518828434
+  },
+  {
+   "model": "ens_17",
+   "pct_within10": 83.26359832635984,
+   "R2": 0.3592950617078883
+  },
+  {
+   "model": "ens_ipr_counts",
+   "pct_within10": 83.73430962343096,
+   "R2": 0.3656773711796556,
+   "vs": "ens_17",
+   "diff_pp": 0.47071129707112974,
+   "ci_lo": -0.09152719665271966,
+   "ci_hi": 1.0721757322175733
+  },
+  {
+   "model": "ens_ipr_counts_top100",
+   "pct_within10": 83.09361924686193,
+   "R2": 0.35113247512236845,
+   "vs": "ens_17",
+   "diff_pp": -0.16997907949790797,
+   "ci_lo": -0.7717703974895397,
+   "ci_hi": 0.4318122384937221
+  }
+ ],
+ "tissue_proteomes": [
+  {
+   "study": "Jiang 2020 Cell",
+   "n_tissues": 17,
+   "median_detected": 9253.0,
+   "median_pct_rna_also_protein": 60.40196707290998,
+   "median_candidates_rna": 585.0,
+   "median_candidates_protein": 394.0,
+   "median_candidates_proteome": 771.0
+  },
+  {
+   "study": "Wang 2019 MSB",
+   "n_tissues": 29,
+   "median_detected": 9419.0,
+   "median_pct_rna_also_protein": 63.10725181882187,
+   "median_candidates_rna": 574.5,
+   "median_candidates_protein": 406.0,
+   "median_candidates_proteome": 775.0
+  }
+ ]
+}

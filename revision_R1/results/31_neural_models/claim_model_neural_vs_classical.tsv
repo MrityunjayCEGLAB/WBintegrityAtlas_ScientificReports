@@ -1,0 +1,10 @@
+task	features	model	AUC	AUC_claim_weighted	claim_weighted_sensitivity_at_10pct_flag_rate
+claim implausibility (230 claims; leave-one-protein-out)	expression_only	neural network (MLP 16-8, 5 seeds)	0.8355247195679268	0.8220928090171782	0.691304347826087
+claim implausibility (230 claims; leave-one-protein-out)	combined_expression+MW	neural network (MLP 16-8, 5 seeds)	0.8785110095554631	0.8888540669424323	0.6173913043478261
+claim implausibility (230 claims; leave-one-protein-out)	MW_only	neural network (MLP 16-8, 5 seeds)	0.6488458662235148	0.5571490760643775	0.008695652173913044
+claim implausibility (230 claims; leave-one-protein-out)	MW_only	logistic (step 19)	0.6663514748649773	0.5100088509961886	0.008695652173913
+claim implausibility (230 claims; leave-one-protein-out)	MW_only	boosting (step 19)	0.6463032820938928	0.5224930908039956	0.008695652173913
+claim implausibility (230 claims; leave-one-protein-out)	expression_only	logistic (step 19)	0.8387785625259659	0.8152045663915031	0.6
+claim implausibility (230 claims; leave-one-protein-out)	expression_only	boosting (step 19)	0.8461869547154134	0.817478730514261	0.591304347826087
+claim implausibility (230 claims; leave-one-protein-out)	combined_expression+MW	logistic (step 19)	0.8711873701703364	0.802261881107639	0.4913043478260869
+claim implausibility (230 claims; leave-one-protein-out)	combined_expression+MW	boosting (step 19)	0.863946821769838	0.7621565723162516	0.4478260869565217

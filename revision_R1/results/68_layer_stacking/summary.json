@@ -1,0 +1,389 @@
+{
+ "layer_table": [
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "Theoretical-mass neighbourhood of high priority",
+   "col": "L_th",
+   "pct": 73.7,
+   "ci_lo": 62.0,
+   "ci_hi": 91.7
+  },
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "Gel-mass neighbourhood of high priority",
+   "col": "L_gel",
+   "pct": 68.4,
+   "ci_lo": 57.3,
+   "ci_hi": 89.5
+  },
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "Band outside the expected position",
+   "col": "L_band",
+   "pct": 65.8,
+   "ci_lo": 53.3,
+   "ci_hi": 86.2
+  },
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "Expression check of the sample (Eq. 24)",
+   "col": "L_sample",
+   "pct": null,
+   "ci_lo": null,
+   "ci_hi": null
+  },
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "No supported antibody or protein-level evidence",
+   "col": "L_weak",
+   "pct": 34.2,
+   "ci_lo": 13.8,
+   "ci_hi": 50.0
+  },
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "Contradicted (band position or expression)",
+   "col": "L_contra",
+   "pct": 65.8,
+   "ci_lo": 53.8,
+   "ci_hi": 85.7
+  },
+  {
+   "benchmark": "Documented relabelling pairs",
+   "key": "relabel",
+   "n": 38,
+   "n_clusters": 17,
+   "layer": "Contradicted or in a high-priority gel-mass neighbourhood",
+   "col": "L_contra_or_hi",
+   "pct": 89.5,
+   "ci_lo": 81.8,
+   "ci_hi": 96.4
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "Theoretical-mass neighbourhood of high priority",
+   "col": "L_th",
+   "pct": 75.2,
+   "ci_lo": 35.5,
+   "ci_hi": 100.0
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "Gel-mass neighbourhood of high priority",
+   "col": "L_gel",
+   "pct": 75.2,
+   "ci_lo": 32.9,
+   "ci_hi": 100.0
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "Band outside the expected position",
+   "col": "L_band",
+   "pct": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.0
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "Expression check of the sample (Eq. 24)",
+   "col": "L_sample",
+   "pct": 74.3,
+   "ci_lo": 37.1,
+   "ci_hi": 98.0
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "No supported antibody or protein-level evidence",
+   "col": "L_weak",
+   "pct": 18.7,
+   "ci_lo": 0.3,
+   "ci_hi": 57.7
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "Contradicted (band position or expression)",
+   "col": "L_contra",
+   "pct": 74.3,
+   "ci_lo": 36.6,
+   "ci_hi": 98.0
+  },
+  {
+   "benchmark": "Claims in cell lines that cannot express the protein",
+   "key": "impossible",
+   "n": 230,
+   "n_clusters": 10,
+   "layer": "Contradicted or in a high-priority gel-mass neighbourhood",
+   "col": "L_contra_or_hi",
+   "pct": 100.0,
+   "ci_lo": 100.0,
+   "ci_hi": 100.0
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "Theoretical-mass neighbourhood of high priority",
+   "col": "L_th",
+   "pct": 65.2,
+   "ci_lo": 60.2,
+   "ci_hi": 70.2
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "Gel-mass neighbourhood of high priority",
+   "col": "L_gel",
+   "pct": 50.5,
+   "ci_lo": 45.2,
+   "ci_hi": 55.7
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "Band outside the expected position",
+   "col": "L_band",
+   "pct": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.0
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "Expression check of the sample (Eq. 24)",
+   "col": "L_sample",
+   "pct": 15.2,
+   "ci_lo": 11.9,
+   "ci_hi": 18.7
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "No supported antibody or protein-level evidence",
+   "col": "L_weak",
+   "pct": 52.0,
+   "ci_lo": 46.6,
+   "ci_hi": 57.4
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "Contradicted (band position or expression)",
+   "col": "L_contra",
+   "pct": 15.2,
+   "ci_lo": 11.9,
+   "ci_hi": 18.8
+  },
+  {
+   "benchmark": "Literature-weighted unselected claims",
+   "key": "unselected",
+   "n": 400,
+   "n_clusters": 369,
+   "layer": "Contradicted or in a high-priority gel-mass neighbourhood",
+   "col": "L_contra_or_hi",
+   "pct": 57.5,
+   "ci_lo": 52.4,
+   "ci_hi": 62.5
+  }
+ ],
+ "ratio_neighbourhood": 1.15,
+ "ratio_contradicted": 4.89,
+ "worked_example": [
+  {
+   "key": "mekk1",
+   "claimed": "MAP3K1",
+   "label": "MEKK1 (MAP3K1)",
+   "source": "MAP2K6",
+   "source_label": "MEK6",
+   "line": "HaCaT",
+   "tissue": "skin",
+   "finding": "Office of Research Integrity, case summary Eckert RL",
+   "band": 37.09,
+   "candidates": [
+    [
+     "ANXA2",
+     36.75,
+     12.8
+    ],
+    [
+     "GAPDH",
+     36.96,
+     10.4
+    ],
+    [
+     "RPL6",
+     37.11,
+     6.0
+    ],
+    [
+     "RPLP0",
+     36.01,
+     4.5
+    ],
+    [
+     "NPM1",
+     36.27,
+     3.1
+    ],
+    [
+     "MT-CO1",
+     34.6,
+     3.0
+    ],
+    [
+     "ANXA1",
+     37.9,
+     2.6
+    ],
+    [
+     "UBC",
+     37.81,
+     2.5
+    ],
+    [
+     "HNRNPA1",
+     35.75,
+     1.3
+    ],
+    [
+     "SET",
+     38.43,
+     1.3
+    ]
+   ],
+   "status": "CONTRADICTED - band position contradicts the claim",
+   "priority": "routine",
+   "runs": "measured (PUMBA) 167.8 kDa (+2% vs theoretical); by cell line: HEK293 167.4, K562 167.8 kDa ([ ] = the claimed line)",
+   "tier": "T1",
+   "markers": "GAPDH (2,879), RPLP0 (358), VDAC2 (339); most antibody-rich neighbours: MS4A1 (5,225), JUN (4,237), CD28 (3,411), FCGR3A (2,923), GAPDH (2,879)",
+   "theoretical": 164.46991358000096,
+   "gel": 167.76,
+   "source_gel": 37.09,
+   "measured": true,
+   "lo80": 152.0478051759718,
+   "hi80": 180.62826568262952,
+   "source_rank": null
+  },
+  {
+   "key": "myogenin",
+   "claimed": "MYOG",
+   "label": "myogenin (MYOG)",
+   "source": "GAPDH",
+   "source_label": "GAPDH",
+   "line": "Rh30",
+   "tissue": "skeletal muscle",
+   "finding": "Office of Research Integrity, case summary Zhang L",
+   "band": 36.96,
+   "candidates": [
+    [
+     "GAPDH",
+     36.96,
+     18.7
+    ],
+    [
+     "RPLP0",
+     36.01,
+     7.1
+    ],
+    [
+     "RPL6",
+     37.11,
+     6.8
+    ],
+    [
+     "NPM1",
+     36.27,
+     4.4
+    ],
+    [
+     "ANXA2",
+     36.75,
+     3.0
+    ],
+    [
+     "RPSA",
+     38.6,
+     2.2
+    ],
+    [
+     "MT-CO1",
+     34.6,
+     2.0
+    ],
+    [
+     "UBC",
+     37.81,
+     2.0
+    ],
+    [
+     "HNRNPA1",
+     35.75,
+     1.9
+    ],
+    [
+     "EIF3I",
+     36.5,
+     1.3
+    ]
+   ],
+   "status": "CONTRADICTED - band position contradicts the claim",
+   "priority": "high",
+   "runs": "not measured; predicted ~28.7 kDa (80% range 26.5-31.5; sequence-based model, a prediction)",
+   "tier": "T1",
+   "markers": "GAPDH (2,879), VDAC1 (828), RPLP0 (358), VDAC2 (339); most antibody-rich neighbours: MS4A1 (5,225), JUN (4,237), CD28 (3,411), FCGR3A (2,923), GAPDH (2,879)",
+   "theoretical": 25.03708497999999,
+   "gel": 28.6844237815369,
+   "source_gel": 36.96,
+   "measured": false,
+   "lo80": 26.518559825072728,
+   "hi80": 31.50325954432724,
+   "source_rank": 1
+  }
+ ]
+}

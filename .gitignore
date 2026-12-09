@@ -1,0 +1,8 @@
+# Python caches and local editor/OS files (added in revision R1)
+__pycache__/
+*.pyc
+.DS_Store
+.~lock.*#
+
+# Uncompressed copies written by revision_R1/04_swissprot_isoforms_processing.py (larger than GitHub's file limit)
+revision_R1/inputs/*_additional_isoforms.fasta

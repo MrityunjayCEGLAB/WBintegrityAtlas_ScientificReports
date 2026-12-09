@@ -1,0 +1,57 @@
+{
+ "A": {
+  "n_st2": 10167,
+  "n_shared": 9903,
+  "spearman": 0.9735391480417204,
+  "median_ratio": 0.9978296334075943,
+  "pct_within5": 91.12390184792487,
+  "pct_within10": 93.92103403009189,
+  "n_shared_reproducible": 7618,
+  "spearman_reproducible": 0.9946409576667121,
+  "pct_within10_reproducible": 98.529797847204
+ },
+ "B": {
+  "n_antibodies": 3609,
+  "n_enhanced": 2857,
+  "n_uncertain": 752,
+  "by_mass": {
+   "<30": {
+    "n": 755.0,
+    "n_uncertain": 82.0,
+    "pct_uncertain": 10.860927152317881
+   },
+   "30-50": {
+    "n": 1136.0,
+    "n_uncertain": 162.0,
+    "pct_uncertain": 14.26056338028169
+   },
+   "50-70": {
+    "n": 720.0,
+    "n_uncertain": 192.0,
+    "pct_uncertain": 26.666666666666668
+   },
+   "70-100": {
+    "n": 554.0,
+    "n_uncertain": 209.0,
+    "pct_uncertain": 37.725631768953065
+   },
+   ">=100": {
+    "n": 444.0,
+    "n_uncertain": 107.0,
+    "pct_uncertain": 24.0990990990991
+   }
+  },
+  "quote": "we consider the capture MS validation the weakest of the validation pillars described here, due to the fact that many proteins are migrating to the same region of the Western blot gel. The capture MS validation is even more unreliable for mid-sized proteins of molecular weight between 30 and 70 kDa"
+ },
+ "C": {
+  "n_papers": 551,
+  "no_mw_label_any_blot": 198,
+  "pct_no_mw_label": 35.93466424682396,
+  "mw_label_all_blots": 258,
+  "pct_mw_label_all": 46.82395644283122,
+  "marker_visible_some_or_all": 20,
+  "pct_marker_visible": 3.6297640653357535,
+  "all_blots_cropped": 504,
+  "pct_all_cropped": 91.47005444646098
+ }
+}

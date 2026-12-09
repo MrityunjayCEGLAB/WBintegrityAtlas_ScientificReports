@@ -1,0 +1,866 @@
+family	gene	line	weight	expected	args	rc	check	no_rna	flag_trained	flag_neural	neural_modelled	consistent	outside	err	correct
+A impossible claim	ATG5	DU145	1	check	ATG5 DU145	0	False	False	False	False	True	False	False		False
+A impossible claim	BAX	Jurkat	47	check	BAX Jurkat	0	False	False	False	False	True	False	False		False
+A impossible claim	CDH1	SK-BR-3	22	check	CDH1 SK-BR-3	0	True	False	True	True	True	False	False		True
+A impossible claim	PTEN	786-O	3	check	PTEN 786-O	0	True	False	True	True	True	False	False		True
+A impossible claim	PTEN	A-172	4	check	PTEN A-172	0	True	False	True	True	True	False	False		True
+A impossible claim	PTEN	BT-549	2	check	PTEN BT-549	0	False	False	False	False	True	False	False		False
+A impossible claim	PTEN	HCC1937	4	check	PTEN HCC1937	0	True	False	True	True	True	False	False		True
+A impossible claim	PTEN	LNCaP	2	check	PTEN LNCaP	0	True	False	True	True	True	False	False		True
+A impossible claim	PTEN	MDA-MB-468	5	check	PTEN MDA-MB-468	0	False	False	False	False	True	False	False		False
+A impossible claim	PTEN	PC-3	2	check	PTEN PC-3	0	True	False	True	True	True	False	False		True
+A impossible claim	STAT3	PC-3	35	check	STAT3 PC-3	0	True	False	True	True	True	False	False		True
+A impossible claim	STK11	A-549	2	check	STK11 A-549	0	False	False	False	False	True	False	False		False
+A impossible claim	VHL	786-O	1	check	VHL 786-O	0	False	False	False	False	True	False	False		False
+A impossible claim	CASP3	MCF-7	49	check	CASP3 MCF-7	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	A-375	1	check	CDKN2A A-375	0	True	False	False	True	True	False	False		True
+A impossible claim	CDKN2A	BxPC-3	1	check	CDKN2A BxPC-3	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	Jurkat	5	check	CDKN2A Jurkat	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	MCF-10A	4	check	CDKN2A MCF-10A	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	MCF-7	10	check	CDKN2A MCF-7	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	MDA-MB-231	11	check	CDKN2A MDA-MB-231	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	MG-63	4	check	CDKN2A MG-63	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	PANC-1	4	check	CDKN2A PANC-1	0	True	False	True	True	True	False	False		True
+A impossible claim	CDKN2A	T98G	1	check	CDKN2A T98G	0	False	False	False	False	True	False	False		False
+A impossible claim	TP53	PC-3	1	check	TP53 PC-3	0	True	False	True	True	True	False	False		True
+A impossible claim	TP53	SK-OV-3	9	check	TP53 SK-OV-3	0	True	False	True	True	True	False	False		True
+B control (top-expressing line)	ATG5	COR-L311	1	no	ATG5 COR-L311	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	ATG5	KMRC-1	1	no	ATG5 KMRC-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	ATG5	HuCC-T1	1	no	ATG5 HuCC-T1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	ATG5	HBF/TERT88	1	no	ATG5 HBF/TERT88	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	ATG5	A-704	1	no	ATG5 A-704	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	BAX	MDST8	1	no	BAX MDST8	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	BAX	OCI-Ly10	1	no	BAX OCI-Ly10	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	BAX	RS4;11	1	no	BAX RS4;11	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	BAX	G-361	1	no	BAX G-361	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	BAX	MV4-11	1	no	BAX MV4-11	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CASP3	Karpas-707	1	no	CASP3 Karpas-707	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CASP3	WSU-NHL	1	no	CASP3 WSU-NHL	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CASP3	MOLP-2	1	no	CASP3 MOLP-2	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CASP3	Farage	1	no	CASP3 Farage	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CASP3	BCP-1	1	no	CASP3 BCP-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDH1	BEWO	1	no	CDH1 BEWO	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDH1	YMB-1	1	no	CDH1 YMB-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDH1	MDA-MB-361	1	no	CDH1 MDA-MB-361	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDH1	HT-1197	1	no	CDH1 HT-1197	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDH1	NCI-H3255	1	no	CDH1 NCI-H3255	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDKN2A	COLO 829	1	no	CDKN2A COLO 829	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDKN2A	JMSU-1	1	no	CDKN2A JMSU-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDKN2A	HeLa	1	no	CDKN2A HeLa	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDKN2A	MOLM-16	1	no	CDKN2A MOLM-16	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	CDKN2A	HCC70	1	no	CDKN2A HCC70	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	PTEN	BJAB	1	no	PTEN BJAB	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	PTEN	Karpas-707	1	no	PTEN Karpas-707	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	PTEN	SU-DHL-6	1	no	PTEN SU-DHL-6	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	PTEN	SU-DHL-4	1	no	PTEN SU-DHL-4	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	PTEN	RL	1	no	PTEN RL	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STAT3	SU-DHL-1	1	no	STAT3 SU-DHL-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STAT3	TMD8	1	no	STAT3 TMD8	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STAT3	NCI-H2030	1	no	STAT3 NCI-H2030	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STAT3	OVISE	1	no	STAT3 OVISE	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STAT3	OCI-Ly10	1	no	STAT3 OCI-Ly10	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STK11	JK-1	1	no	STK11 JK-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STK11	NCE-G 84	1	no	STK11 NCE-G 84	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STK11	OCI-AML-3	1	no	STK11 OCI-AML-3	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STK11	RS4;11	1	no	STK11 RS4;11	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	STK11	HCC2279	1	no	STK11 HCC2279	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	TP53	OCI-Ly19	1	no	TP53 OCI-Ly19	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	TP53	Ci-1	1	no	TP53 Ci-1	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	TP53	SU-DHL-8	1	no	TP53 SU-DHL-8	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	TP53	KOPN-8	1	no	TP53 KOPN-8	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	TP53	Granta-519	1	no	TP53 Granta-519	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	VHL	BICR 31	1	no	VHL BICR 31	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	VHL	BEWO	1	no	VHL BEWO	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	VHL	5637	1	no	VHL 5637	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	VHL	RERF-GC-1B	1	no	VHL RERF-GC-1B	0	False	False	False	False	True	False	False		True
+B control (top-expressing line)	VHL	NU-DHL-1	1	no	VHL NU-DHL-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	HeLa	1	no	ACTB HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	HEK293	1	no	ACTB HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	MCF-7	1	no	ACTB MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	A-549	1	no	ACTB A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	Hep-G2	1	no	ACTB Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	U2OS	1	no	ACTB U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	JURKAT	1	no	ACTB JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	K-562	1	no	ACTB K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	PC-3	1	no	ACTB PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	SH-SY5Y	1	no	ACTB SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	HCT 116	1	no	ACTB HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	MDA-MB-231	1	no	ACTB MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	THP-1	1	no	ACTB THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	CACO-2	1	no	ACTB CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	HAP1	1	no	ACTB HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	U-251MG	1	no	ACTB U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	RT-4	1	no	ACTB RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	A-431	1	no	ACTB A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	ACTB	LNCaP	1	no	ACTB LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	HeLa	1	no	GAPDH HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	HEK293	1	no	GAPDH HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	MCF-7	1	no	GAPDH MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	A-549	1	no	GAPDH A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	Hep-G2	1	no	GAPDH Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	U2OS	1	no	GAPDH U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	JURKAT	1	no	GAPDH JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	K-562	1	no	GAPDH K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	PC-3	1	no	GAPDH PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	SH-SY5Y	1	no	GAPDH SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	HCT 116	1	no	GAPDH HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	MDA-MB-231	1	no	GAPDH MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	THP-1	1	no	GAPDH THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	CACO-2	1	no	GAPDH CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	HAP1	1	no	GAPDH HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	U-251MG	1	no	GAPDH U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	RT-4	1	no	GAPDH RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	A-431	1	no	GAPDH A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	GAPDH	LNCaP	1	no	GAPDH LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	HeLa	1	no	TUBB HeLa	0	True	False	False	True	True	False	False		False
+B control (loading control, common line)	TUBB	HEK293	1	no	TUBB HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	MCF-7	1	no	TUBB MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	A-549	1	no	TUBB A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	Hep-G2	1	no	TUBB Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	U2OS	1	no	TUBB U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	JURKAT	1	no	TUBB JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	K-562	1	no	TUBB K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	PC-3	1	no	TUBB PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	SH-SY5Y	1	no	TUBB SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	HCT 116	1	no	TUBB HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	MDA-MB-231	1	no	TUBB MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	THP-1	1	no	TUBB THP-1	0	True	False	False	True	True	False	False		False
+B control (loading control, common line)	TUBB	CACO-2	1	no	TUBB CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	HAP1	1	no	TUBB HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	U-251MG	1	no	TUBB U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	RT-4	1	no	TUBB RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	A-431	1	no	TUBB A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TUBB	LNCaP	1	no	TUBB LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	HeLa	1	no	VCL HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	HEK293	1	no	VCL HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	MCF-7	1	no	VCL MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	A-549	1	no	VCL A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	Hep-G2	1	no	VCL Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	U2OS	1	no	VCL U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	JURKAT	1	no	VCL JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	K-562	1	no	VCL K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	PC-3	1	no	VCL PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	SH-SY5Y	1	no	VCL SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	HCT 116	1	no	VCL HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	MDA-MB-231	1	no	VCL MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	THP-1	1	no	VCL THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	CACO-2	1	no	VCL CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	HAP1	1	no	VCL HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	U-251MG	1	no	VCL U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	RT-4	1	no	VCL RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	A-431	1	no	VCL A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VCL	LNCaP	1	no	VCL LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	HeLa	1	no	HSP90AA1 HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	HEK293	1	no	HSP90AA1 HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	MCF-7	1	no	HSP90AA1 MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	A-549	1	no	HSP90AA1 A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	Hep-G2	1	no	HSP90AA1 Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	U2OS	1	no	HSP90AA1 U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	JURKAT	1	no	HSP90AA1 JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	K-562	1	no	HSP90AA1 K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	PC-3	1	no	HSP90AA1 PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	SH-SY5Y	1	no	HSP90AA1 SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	HCT 116	1	no	HSP90AA1 HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	MDA-MB-231	1	no	HSP90AA1 MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	THP-1	1	no	HSP90AA1 THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	CACO-2	1	no	HSP90AA1 CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	HAP1	1	no	HSP90AA1 HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	U-251MG	1	no	HSP90AA1 U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	RT-4	1	no	HSP90AA1 RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	A-431	1	no	HSP90AA1 A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	HSP90AA1	LNCaP	1	no	HSP90AA1 LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	HeLa	1	no	PCNA HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	HEK293	1	no	PCNA HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	MCF-7	1	no	PCNA MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	A-549	1	no	PCNA A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	Hep-G2	1	no	PCNA Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	U2OS	1	no	PCNA U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	JURKAT	1	no	PCNA JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	K-562	1	no	PCNA K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	PC-3	1	no	PCNA PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	SH-SY5Y	1	no	PCNA SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	HCT 116	1	no	PCNA HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	MDA-MB-231	1	no	PCNA MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	THP-1	1	no	PCNA THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	CACO-2	1	no	PCNA CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	HAP1	1	no	PCNA HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	U-251MG	1	no	PCNA U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	RT-4	1	no	PCNA RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	A-431	1	no	PCNA A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	PCNA	LNCaP	1	no	PCNA LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	HeLa	1	no	LMNB1 HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	HEK293	1	no	LMNB1 HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	MCF-7	1	no	LMNB1 MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	A-549	1	no	LMNB1 A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	Hep-G2	1	no	LMNB1 Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	U2OS	1	no	LMNB1 U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	JURKAT	1	no	LMNB1 JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	K-562	1	no	LMNB1 K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	PC-3	1	no	LMNB1 PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	SH-SY5Y	1	no	LMNB1 SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	HCT 116	1	no	LMNB1 HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	MDA-MB-231	1	no	LMNB1 MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	THP-1	1	no	LMNB1 THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	CACO-2	1	no	LMNB1 CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	HAP1	1	no	LMNB1 HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	U-251MG	1	no	LMNB1 U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	RT-4	1	no	LMNB1 RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	A-431	1	no	LMNB1 A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	LMNB1	LNCaP	1	no	LMNB1 LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	HeLa	1	no	VDAC1 HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	HEK293	1	no	VDAC1 HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	MCF-7	1	no	VDAC1 MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	A-549	1	no	VDAC1 A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	Hep-G2	1	no	VDAC1 Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	U2OS	1	no	VDAC1 U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	JURKAT	1	no	VDAC1 JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	K-562	1	no	VDAC1 K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	PC-3	1	no	VDAC1 PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	SH-SY5Y	1	no	VDAC1 SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	HCT 116	1	no	VDAC1 HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	MDA-MB-231	1	no	VDAC1 MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	THP-1	1	no	VDAC1 THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	CACO-2	1	no	VDAC1 CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	HAP1	1	no	VDAC1 HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	U-251MG	1	no	VDAC1 U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	RT-4	1	no	VDAC1 RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	A-431	1	no	VDAC1 A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	VDAC1	LNCaP	1	no	VDAC1 LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	HeLa	1	no	TFRC HeLa	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	HEK293	1	no	TFRC HEK293	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	MCF-7	1	no	TFRC MCF-7	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	A-549	1	no	TFRC A-549	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	Hep-G2	1	no	TFRC Hep-G2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	U2OS	1	no	TFRC U2OS	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	JURKAT	1	no	TFRC JURKAT	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	K-562	1	no	TFRC K-562	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	PC-3	1	no	TFRC PC-3	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	SH-SY5Y	1	no	TFRC SH-SY5Y	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	HCT 116	1	no	TFRC HCT 116	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	MDA-MB-231	1	no	TFRC MDA-MB-231	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	THP-1	1	no	TFRC THP-1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	CACO-2	1	no	TFRC CACO-2	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	HAP1	1	no	TFRC HAP1	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	U-251MG	1	no	TFRC U-251MG	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	RT-4	1	no	TFRC RT-4	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	A-431	1	no	TFRC A-431	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	TFRC	LNCaP	1	no	TFRC LNCaP	0	False	False	False	False	True	False	False		True
+B control (loading control, common line)	COX4I1	HeLa	1	no	COX4I1 HeLa	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	HEK293	1	no	COX4I1 HEK293	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	MCF-7	1	no	COX4I1 MCF-7	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	A-549	1	no	COX4I1 A-549	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	Hep-G2	1	no	COX4I1 Hep-G2	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	U2OS	1	no	COX4I1 U2OS	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	JURKAT	1	no	COX4I1 JURKAT	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	K-562	1	no	COX4I1 K-562	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	PC-3	1	no	COX4I1 PC-3	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	SH-SY5Y	1	no	COX4I1 SH-SY5Y	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	HCT 116	1	no	COX4I1 HCT 116	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	MDA-MB-231	1	no	COX4I1 MDA-MB-231	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	THP-1	1	no	COX4I1 THP-1	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	CACO-2	1	no	COX4I1 CACO-2	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	HAP1	1	no	COX4I1 HAP1	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	U-251MG	1	no	COX4I1 U-251MG	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	RT-4	1	no	COX4I1 RT-4	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	A-431	1	no	COX4I1 A-431	0	False	False	False	False	False	False	False		True
+B control (loading control, common line)	COX4I1	LNCaP	1	no	COX4I1 LNCaP	0	False	False	False	False	False	False	False		True
+C1 band at measured gel mass	SDC2	HeLa	1	consistent	SDC2 HeLa --mw 218.67	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SDC2	HeLa	1	outside	SDC2 HeLa --mw 284.27	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SUMO1	HeLa	1	consistent	SUMO1 HeLa --mw 76.57	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	SUMO1	HeLa	1	outside	SUMO1 HeLa --mw 8.09	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	ADAP1	HeLa	1	consistent	ADAP1 HeLa --mw 208.73	0	True	False	False	True	True	True	False		True
+C2 band 30% from both masses	ADAP1	HeLa	1	outside	ADAP1 HeLa --mw 271.35	0	True	False	False	True	True	False	True		True
+C1 band at measured gel mass	GPC1	HeLa	1	consistent	GPC1 HeLa --mw 206.91	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	GPC1	HeLa	1	outside	GPC1 HeLa --mw 268.98	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	C1orf226	HeLa	1	consistent	C1orf226 HeLa --mw 88.52	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	C1orf226	HeLa	1	outside	C1orf226 HeLa --mw 20.34	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SLC19A2	HeLa	1	consistent	SLC19A2 HeLa --mw 158.34	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SLC19A2	HeLa	1	outside	SLC19A2 HeLa --mw 38.78	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SMAGP	HeLa	1	consistent	SMAGP HeLa --mw 28.73	0	True	False	True	True	True	True	False		True
+C2 band 30% from both masses	SMAGP	HeLa	1	outside	SMAGP HeLa --mw 7.48	0	True	False	True	True	True	False	True		True
+C1 band at measured gel mass	FBRS	HeLa	1	consistent	FBRS HeLa --mw 124.93	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	FBRS	HeLa	1	outside	FBRS HeLa --mw 33.87	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	YIPF6	HeLa	1	consistent	YIPF6 HeLa --mw 67.38	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	YIPF6	HeLa	1	outside	YIPF6 HeLa --mw 18.38	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	PAGE5	HeLa	1	consistent	PAGE5 HeLa --mw 34.00	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	PAGE5	HeLa	1	outside	PAGE5 HeLa --mw 44.20	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	BASP1	HeLa	1	consistent	BASP1 HeLa --mw 54.30	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	BASP1	HeLa	1	outside	BASP1 HeLa --mw 70.59	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SPN	HeLa	1	consistent	SPN HeLa --mw 96.22	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SPN	HeLa	1	outside	SPN HeLa --mw 28.23	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	GYPA	HeLa	1	consistent	GYPA HeLa --mw 38.96	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	GYPA	HeLa	1	outside	GYPA HeLa --mw 11.50	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MEGF9	HeLa	1	consistent	MEGF9 HeLa --mw 147.56	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MEGF9	HeLa	1	outside	MEGF9 HeLa --mw 44.09	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	TMSB4X	HeLa	1	consistent	TMSB4X HeLa --mw 11.67	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TMSB4X	HeLa	1	outside	TMSB4X HeLa --mw 15.17	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	LEPROT	HeLa	1	consistent	LEPROT HeLa --mw 31.51	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	LEPROT	HeLa	1	outside	LEPROT HeLa --mw 9.98	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	TMSB10	HeLa	1	consistent	TMSB10 HeLa --mw 11.05	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TMSB10	HeLa	1	outside	TMSB10 HeLa --mw 14.37	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	PMS2P11	HeLa	1	consistent	PMS2P11 HeLa --mw 62.30	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	PMS2P11	HeLa	1	outside	PMS2P11 HeLa --mw 80.99	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	LAMP1	HeLa	1	consistent	LAMP1 HeLa --mw 97.29	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	LAMP1	HeLa	1	outside	LAMP1 HeLa --mw 126.48	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	HSP90AA5P	HeLa	1	consistent	HSP90AA5P HeLa --mw 82.75	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	HSP90AA5P	HeLa	1	outside	HSP90AA5P HeLa --mw 107.58	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	PAGE2	HeLa	1	consistent	PAGE2 HeLa --mw 25.48	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	PAGE2	HeLa	1	outside	PAGE2 HeLa --mw 8.46	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MARCKS	HeLa	1	consistent	MARCKS HeLa --mw 64.18	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MARCKS	HeLa	1	outside	MARCKS HeLa --mw 22.09	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SMIM11	HeLa	1	consistent	SMIM11 HeLa --mw 13.95	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	SMIM11	HeLa	1	outside	SMIM11 HeLa --mw 18.13	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	FAM86C2P	HeLa	1	consistent	FAM86C2P HeLa --mw 37.32	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	FAM86C2P	HeLa	1	outside	FAM86C2P HeLa --mw 48.52	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	CEP57L1	HeLa	1	consistent	CEP57L1 HeLa --mw 108.21	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	CEP57L1	HeLa	1	outside	CEP57L1 HeLa --mw 37.55	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	COPS9	HeLa	1	consistent	COPS9 HeLa --mw 12.39	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	COPS9	HeLa	1	outside	COPS9 HeLa --mw 4.35	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SPEG	HeLa	1	consistent	SPEG HeLa --mw 13.49	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SPEG	HeLa	1	outside	SPEG HeLa --mw 460.58	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	TNXB	HeLa	1	consistent	TNXB HeLa --mw 26.52	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TNXB	HeLa	1	outside	TNXB HeLa --mw 595.91	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	CD58	HeLa	1	consistent	CD58 HeLa --mw 54.60	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	CD58	HeLa	1	outside	CD58 HeLa --mw 70.98	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	RPL39P5	HeLa	1	consistent	RPL39P5 HeLa --mw 12.21	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	RPL39P5	HeLa	1	outside	RPL39P5 HeLa --mw 15.87	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	MARCKSL1	HeLa	1	consistent	MARCKSL1 HeLa --mw 37.52	0	True	False	False	True	True	True	False		True
+C2 band 30% from both masses	MARCKSL1	HeLa	1	outside	MARCKSL1 HeLa --mw 48.78	0	True	False	False	True	True	False	True		True
+C1 band at measured gel mass	MMP24OS	HeLa	1	consistent	MMP24OS HeLa --mw 14.72	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MMP24OS	HeLa	1	outside	MMP24OS HeLa --mw 5.38	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	PAGE1	HeLa	1	consistent	PAGE1 HeLa --mw 30.89	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	PAGE1	HeLa	1	outside	PAGE1 HeLa --mw 40.16	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	ICAM2	HeLa	1	consistent	ICAM2 HeLa --mw 58.09	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	ICAM2	HeLa	1	outside	ICAM2 HeLa --mw 21.46	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MFHAS1	HeLa	1	consistent	MFHAS1 HeLa --mw 12.52	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MFHAS1	HeLa	1	outside	MFHAS1 HeLa --mw 8.76	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	GAP43	HeLa	1	consistent	GAP43 HeLa --mw 46.62	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	GAP43	HeLa	1	outside	GAP43 HeLa --mw 17.36	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	ZC3H6	HeLa	1	consistent	ZC3H6 HeLa --mw 18.25	0	True	False	True	False	False	True	False		True
+C2 band 30% from both masses	ZC3H6	HeLa	1	outside	ZC3H6 HeLa --mw 12.77	0	True	False	True	False	False	False	True		True
+C1 band at measured gel mass	SLCO4A1	HeLa	1	consistent	SLCO4A1 HeLa --mw 12.32	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SLCO4A1	HeLa	1	outside	SLCO4A1 HeLa --mw 100.35	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	NACA	HeLa	1	consistent	NACA HeLa --mw 34.37	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	NACA	HeLa	1	outside	NACA HeLa --mw 267.05	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	C4A	HeLa	1	consistent	C4A HeLa --mw 32.29	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	C4A	HeLa	1	outside	C4A HeLa --mw 22.60	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	CCDC88B	HeLa	1	consistent	CCDC88B HeLa --mw 27.65	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	CCDC88B	HeLa	1	outside	CCDC88B HeLa --mw 19.35	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MT1H	HeLa	1	consistent	MT1H HeLa --mw 11.06	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MT1H	HeLa	1	outside	MT1H HeLa --mw 4.23	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	GAGE6	HeLa	1	consistent	GAGE6 HeLa --mw 23.44	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	GAGE6	HeLa	1	outside	GAGE6 HeLa --mw 9.02	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	ZNF141	HeLa	1	consistent	ZNF141 HeLa --mw 10.08	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	ZNF141	HeLa	1	outside	ZNF141 HeLa --mw 71.82	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	DNER	HeLa	1	consistent	DNER HeLa --mw 14.55	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	DNER	HeLa	1	outside	DNER HeLa --mw 10.19	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	FAM178B	HeLa	1	consistent	FAM178B HeLa --mw 14.42	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	FAM178B	HeLa	1	outside	FAM178B HeLa --mw 99.47	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MT1E	HeLa	1	consistent	MT1E HeLa --mw 10.85	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MT1E	HeLa	1	outside	MT1E HeLa --mw 4.21	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	GAGE1	HeLa	1	consistent	GAGE1 HeLa --mw 23.24	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	GAGE1	HeLa	1	outside	GAGE1 HeLa --mw 30.21	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	REPS2	HeLa	1	consistent	REPS2 HeLa --mw 14.15	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	REPS2	HeLa	1	outside	REPS2 HeLa --mw 9.90	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	RTN3	HeLa	1	consistent	RTN3 HeLa --mw 22.91	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	RTN3	HeLa	1	outside	RTN3 HeLa --mw 16.04	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	ST14	HeLa	1	consistent	ST14 HeLa --mw 19.32	0	True	False	True	True	True	True	False		True
+C2 band 30% from both masses	ST14	HeLa	1	outside	ST14 HeLa --mw 123.20	0	True	False	True	True	True	False	True		True
+C1 band at measured gel mass	PIGBOS1	HeLa	1	consistent	PIGBOS1 HeLa --mw 11.22	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	PIGBOS1	HeLa	1	outside	PIGBOS1 HeLa --mw 4.42	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	SCP2	HeLa	1	consistent	SCP2 HeLa --mw 13.55	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	SCP2	HeLa	1	outside	SCP2 HeLa --mw 76.69	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	MT1X	HeLa	1	consistent	MT1X HeLa --mw 10.71	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MT1X	HeLa	1	outside	MT1X HeLa --mw 4.25	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SLC2A8	HeLa	1	consistent	SLC2A8 HeLa --mw 12.12	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SLC2A8	HeLa	1	outside	SLC2A8 HeLa --mw 66.06	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SPOPL	HeLa	1	consistent	SPOPL HeLa --mw 78.57	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	SPOPL	HeLa	1	outside	SPOPL HeLa --mw 102.14	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	TACC2	HeLa	1	consistent	TACC2 HeLa --mw 74.96	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TACC2	HeLa	1	outside	TACC2 HeLa --mw 52.47	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	OCC1	HeLa	1	consistent	OCC1 HeLa --mw 11.22	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	OCC1	HeLa	1	outside	OCC1 HeLa --mw 14.59	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	TRIOBP	HeLa	1	consistent	TRIOBP HeLa --mw 67.40	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TRIOBP	HeLa	1	outside	TRIOBP HeLa --mw 47.18	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	ATP5F1EP2	HeLa	1	consistent	ATP5F1EP2 HeLa --mw 10.11	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	ATP5F1EP2	HeLa	1	outside	ATP5F1EP2 HeLa --mw 13.14	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	PER3	HeLa	1	consistent	PER3 HeLa --mw 34.19	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	PER3	HeLa	1	outside	PER3 HeLa --mw 171.45	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	DNAH5	HeLa	1	consistent	DNAH5 HeLa --mw 137.73	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	DNAH5	HeLa	1	outside	DNAH5 HeLa --mw 96.41	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	ATP5MK	HeLa	1	consistent	ATP5MK HeLa --mw 11.23	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	ATP5MK	HeLa	1	outside	ATP5MK HeLa --mw 14.60	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	EEF1AKMT4-ECE2	HeLa	1	consistent	EEF1AKMT4-ECE2 HeLa --mw 26.19	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	EEF1AKMT4-ECE2	HeLa	1	outside	EEF1AKMT4-ECE2 HeLa --mw 18.33	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	HSP90AA4P	HeLa	1	consistent	HSP90AA4P HeLa --mw 82.35	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	HSP90AA4P	HeLa	1	outside	HSP90AA4P HeLa --mw 107.05	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	RTN1	HeLa	1	consistent	RTN1 HeLa --mw 23.09	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	RTN1	HeLa	1	outside	RTN1 HeLa --mw 108.70	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SERF2	HeLa	1	consistent	SERF2 HeLa --mw 11.88	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SERF2	HeLa	1	outside	SERF2 HeLa --mw 15.44	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SLF2	HeLa	1	consistent	SLF2 HeLa --mw 36.74	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	SLF2	HeLa	1	outside	SLF2 HeLa --mw 25.72	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	NRGN	HeLa	1	consistent	NRGN HeLa --mw 13.09	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	NRGN	HeLa	1	outside	NRGN HeLa --mw 5.33	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	CD99L2	HeLa	1	consistent	CD99L2 HeLa --mw 47.97	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	CD99L2	HeLa	1	outside	CD99L2 HeLa --mw 19.59	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	ECT2L	HeLa	1	consistent	ECT2L HeLa --mw 30.11	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	ECT2L	HeLa	1	outside	ECT2L HeLa --mw 21.08	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	RTN2	HeLa	1	consistent	RTN2 HeLa --mw 17.38	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	RTN2	HeLa	1	outside	RTN2 HeLa --mw 77.04	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	COX14	HeLa	1	consistent	COX14 HeLa --mw 11.26	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	COX14	HeLa	1	outside	COX14 HeLa --mw 4.62	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	CADM1	HeLa	1	consistent	CADM1 HeLa --mw 82.75	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	CADM1	HeLa	1	outside	CADM1 HeLa --mw 107.58	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	HMGN1	HeLa	1	consistent	HMGN1 HeLa --mw 18.16	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	HMGN1	HeLa	1	outside	HMGN1 HeLa --mw 23.61	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SUSD5	HeLa	1	consistent	SUSD5 HeLa --mw 115.75	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SUSD5	HeLa	1	outside	SUSD5 HeLa --mw 150.47	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	HILPDA	HeLa	1	consistent	HILPDA HeLa --mw 11.79	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	HILPDA	HeLa	1	outside	HILPDA HeLa --mw 15.33	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	PMAIP1	HeLa	1	consistent	PMAIP1 HeLa --mw 10.18	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	PMAIP1	HeLa	1	outside	PMAIP1 HeLa --mw 13.23	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MAP2	HeLa	1	consistent	MAP2 HeLa --mw 62.62	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	MAP2	HeLa	1	outside	MAP2 HeLa --mw 43.83	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	TOMM7	HeLa	1	consistent	TOMM7 HeLa --mw 10.53	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TOMM7	HeLa	1	outside	TOMM7 HeLa --mw 13.69	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	BCL7B	HeLa	1	consistent	BCL7B HeLa --mw 37.35	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	BCL7B	HeLa	1	outside	BCL7B HeLa --mw 15.54	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	THY1	HeLa	1	consistent	THY1 HeLa --mw 30.18	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	THY1	HeLa	1	outside	THY1 HeLa --mw 12.55	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	CCDC144CP	HeLa	1	consistent	CCDC144CP HeLa --mw 45.72	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	CCDC144CP	HeLa	1	outside	CCDC144CP HeLa --mw 186.05	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	TGOLN2	HeLa	1	consistent	TGOLN2 HeLa --mw 77.06	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TGOLN2	HeLa	1	outside	TGOLN2 HeLa --mw 100.18	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	SLC29A2	HeLa	1	consistent	SLC29A2 HeLa --mw 84.10	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	SLC29A2	HeLa	1	outside	SLC29A2 HeLa --mw 35.08	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	POLR2K	HeLa	1	consistent	POLR2K HeLa --mw 11.75	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	POLR2K	HeLa	1	outside	POLR2K HeLa --mw 4.90	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	CROCC	HeLa	1	consistent	CROCC HeLa --mw 73.88	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	CROCC	HeLa	1	outside	CROCC HeLa --mw 296.95	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	KCNH4	HeLa	1	consistent	KCNH4 HeLa --mw 36.91	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	KCNH4	HeLa	1	outside	KCNH4 HeLa --mw 145.20	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	TOMM5	HeLa	1	consistent	TOMM5 HeLa --mw 10.05	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TOMM5	HeLa	1	outside	TOMM5 HeLa --mw 4.22	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	GAGE13	HeLa	1	consistent	GAGE13 HeLa --mw 21.53	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	GAGE13	HeLa	1	outside	GAGE13 HeLa --mw 9.07	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	MYH16	HeLa	1	consistent	MYH16 HeLa --mw 44.06	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	MYH16	HeLa	1	outside	MYH16 HeLa --mw 30.84	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	TMA7	HeLa	1	consistent	TMA7 HeLa --mw 11.70	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	TMA7	HeLa	1	outside	TMA7 HeLa --mw 4.95	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	POTEE	HeLa	1	consistent	POTEE HeLa --mw 41.83	0	False	False	False	False	False	True	False		True
+C2 band 30% from both masses	POTEE	HeLa	1	outside	POTEE HeLa --mw 29.28	0	False	False	False	False	False	False	True		True
+C1 band at measured gel mass	BCL7A	HeLa	1	consistent	BCL7A HeLa --mw 37.61	0	True	False	True	True	True	True	False		True
+C2 band 30% from both masses	BCL7A	HeLa	1	outside	BCL7A HeLa --mw 15.97	0	True	False	True	True	True	False	True		True
+C1 band at measured gel mass	IFT70B	HeLa	1	consistent	IFT70B HeLa --mw 26.90	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	IFT70B	HeLa	1	outside	IFT70B HeLa --mw 18.83	0	False	True	False	False	False	False	True		True
+C1 band at measured gel mass	HMGN5	HeLa	1	consistent	HMGN5 HeLa --mw 51.78	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	HMGN5	HeLa	1	outside	HMGN5 HeLa --mw 22.07	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	RTN4	HeLa	1	consistent	RTN4 HeLa --mw 46.48	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	RTN4	HeLa	1	outside	RTN4 HeLa --mw 32.54	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	CTSA	HeLa	1	consistent	CTSA HeLa --mw 19.71	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	CTSA	HeLa	1	outside	CTSA HeLa --mw 70.81	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	FAM174A	HeLa	1	consistent	FAM174A HeLa --mw 32.68	0	False	False	False	False	True	True	False		True
+C2 band 30% from both masses	FAM174A	HeLa	1	outside	FAM174A HeLa --mw 13.97	0	False	False	False	False	True	False	True		True
+C1 band at measured gel mass	PMS2CL	HeLa	1	consistent	PMS2CL HeLa --mw 34.21	0	False	True	False	False	False	True	False		True
+C2 band 30% from both masses	PMS2CL	HeLa	1	outside	PMS2CL HeLa --mw 44.47	0	False	True	False	False	False	False	True		True
+D random literature-weighted claim	CCN3	PEO1	1	report	CCN3 PEO1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ZNF629	Hs 698.T	1	report	ZNF629 Hs 698.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TRPV1	L-1236	1	report	TRPV1 L-1236	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	APC	SNU-475	1	report	APC SNU-475	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	SLC6A9	NCI-H358	1	report	SLC6A9 NCI-H358	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SPI1	SHP-77	1	report	SPI1 SHP-77	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SYS1	Hs 895.T	1	report	SYS1 Hs 895.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LGALS3	SNU-1041	1	report	LGALS3 SNU-1041	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IFNG	SK-MEL-31	1	report	IFNG SK-MEL-31	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TBP	P3HR-1	1	report	TBP P3HR-1	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	GPNMB	WSU-DLCL2	1	report	GPNMB WSU-DLCL2	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GUCY1A2	PaTu 8902	1	report	GUCY1A2 PaTu 8902	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CCND1	MDA-MB-453	1	report	CCND1 MDA-MB-453	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TUBB4A	NCI-H1618	1	report	TUBB4A NCI-H1618	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	LARGE2	SW579	1	report	LARGE2 SW579	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	DNAJC22	ABC-1	1	report	DNAJC22 ABC-1	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	RAB21	SW1088	1	report	RAB21 SW1088	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	RAC1	SK-N-FI	1	report	RAC1 SK-N-FI	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	KISS1	HUVEC/TERT2	1	report	KISS1 HUVEC/TERT2	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CASP3	Capan-1	1	report	CASP3 Capan-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SNX13	OCI-My5	1	report	SNX13 OCI-My5	0	True	False	True	False	False	False	False		
+D random literature-weighted claim	PTBP1	Hs 822.T	1	report	PTBP1 Hs 822.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	UBE2N	SK-MEL-3	1	report	UBE2N SK-MEL-3	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ADH7	HCC1569	1	report	ADH7 HCC1569	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CALCOCO2	LS123	1	report	CALCOCO2 LS123	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TNFRSF11B	NCE-G 122	1	report	TNFRSF11B NCE-G 122	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CXCL1	KLE	1	report	CXCL1 KLE	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RPS3A	Rh18	1	report	RPS3A Rh18	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CNN2	Granta-519	1	report	CNN2 Granta-519	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CXCR3	NALM-1	1	report	CXCR3 NALM-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SNX4	Hs 834.T	1	report	SNX4 Hs 834.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CABP7	OCI-M2	1	report	CABP7 OCI-M2	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HP	BFTC-905	1	report	HP BFTC-905	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GSK3B	NALM-1	1	report	GSK3B NALM-1	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MTOR	PK-45H	1	report	MTOR PK-45H	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	RAB27A	C170	1	report	RAB27A C170	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ALDH18A1	CH-157MN	1	report	ALDH18A1 CH-157MN	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SQLE	FU-OV-1	1	report	SQLE FU-OV-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RANBP2	Hs 742.T	1	report	RANBP2 Hs 742.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ROCK2	SALE	1	report	ROCK2 SALE	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SPA17	TC-71	1	report	SPA17 TC-71	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ADCYAP1	MOLM-16	1	report	ADCYAP1 MOLM-16	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FOXK2	ASC52telo	1	report	FOXK2 ASC52telo	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CDK2	HPAF-II	1	report	CDK2 HPAF-II	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SLC30A8	LS1034	1	report	SLC30A8 LS1034	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SERPINA1	LOU-NH91	1	report	SERPINA1 LOU-NH91	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	ASH2L	NCC-StC-K140	1	report	ASH2L NCC-StC-K140	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CCNA2	NCI-H1792	1	report	CCNA2 NCI-H1792	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IL6	NCI-H920	1	report	IL6 NCI-H920	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	STAT3	NCI-H508	1	report	STAT3 NCI-H508	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	BRAF	NCI-H1184	1	report	BRAF NCI-H1184	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ANXA1	T3M-4	1	report	ANXA1 T3M-4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LTA	M059K	1	report	LTA M059K	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FOXL1	LN-428	1	report	FOXL1 LN-428	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CALCA	MEC-1	1	report	CALCA MEC-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	AGTR1	SU-DHL-16	1	report	AGTR1 SU-DHL-16	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RELN	JHUEM-7	1	report	RELN JHUEM-7	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	YES1	SUP-B15	1	report	YES1 SUP-B15	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	EIF4E2	RERF-LC-Ad2	1	report	EIF4E2 RERF-LC-Ad2	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CACNA1B	OV7	1	report	CACNA1B OV7	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ATP5F1D	DND-41	1	report	ATP5F1D DND-41	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ASIP	ST486	1	report	ASIP ST486	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HDAC2	SNU-8	1	report	HDAC2 SNU-8	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PDCD1	SW1088	1	report	PDCD1 SW1088	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	YAP1	NCI-H2052	1	report	YAP1 NCI-H2052	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IL10	NU-DHL-1	1	report	IL10 NU-DHL-1	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	MSH2	HD-MY-Z	1	report	MSH2 HD-MY-Z	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HSPA4	TIG-3 TD	1	report	HSPA4 TIG-3 TD	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MYC	GCT	1	report	MYC GCT	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	ESS2	MM1.S	1	report	ESS2 MM1.S	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MMP8	B-CPAP	1	report	MMP8 B-CPAP	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	BCR	SNU-81	1	report	BCR SNU-81	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IFNG	SK-MEL-3	1	report	IFNG SK-MEL-3	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	SLC2A4	MOLT-3	1	report	SLC2A4 MOLT-3	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TERF2	KLM-1	1	report	TERF2 KLM-1	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PCSK9	GMS-10	1	report	PCSK9 GMS-10	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SPART	OVMANA	1	report	SPART OVMANA	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NOD1	KALS-1	1	report	NOD1 KALS-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HES7	8305C	1	report	HES7 8305C	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CD99	P31/FUJ	1	report	CD99 P31/FUJ	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TP53	NCI-H2227	1	report	TP53 NCI-H2227	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CTLA4	KCI-MOH1	1	report	CTLA4 KCI-MOH1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	KLC3	AU565	1	report	KLC3 AU565	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ATR	H4	1	report	ATR H4	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	STRAP	A2780	1	report	STRAP A2780	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	RAB2A	SNU-620	1	report	RAB2A SNU-620	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CHD3	COLO 794	1	report	CHD3 COLO 794	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CDKN1C	HCC2302	1	report	CDKN1C HCC2302	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	HLA-DQA2	Jiyoye	1	report	HLA-DQA2 Jiyoye	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PPBP	SCC-3	1	report	PPBP SCC-3	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IL10	RMG-I	1	report	IL10 RMG-I	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	XPO6	SCC-3	1	report	XPO6 SCC-3	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	SCARB1	LN-464	1	report	SCARB1 LN-464	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MYC	SW1710	1	report	MYC SW1710	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	BCL10	TE 441.T	1	report	BCL10 TE 441.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VEGFA	HCC827 GR5	1	report	VEGFA HCC827 GR5	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CXCL13	CACO-2	1	report	CXCL13 CACO-2	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	LAMP2	Sc-1	1	report	LAMP2 Sc-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	INSIG1	UMC-11	1	report	INSIG1 UMC-11	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	BRAF	COR-L23	1	report	BRAF COR-L23	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CDC25C	MDA-MB-468	1	report	CDC25C MDA-MB-468	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EGFR	J82	1	report	EGFR J82	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CXCL2	OCI-AML-5	1	report	CXCL2 OCI-AML-5	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LTF	AU565	1	report	LTF AU565	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	FZD1	SNU-1196	1	report	FZD1 SNU-1196	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ERGIC1	T24	1	report	ERGIC1 T24	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	STX17	DMS 454	1	report	STX17 DMS 454	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PFKFB3	SK-MEL-5	1	report	PFKFB3 SK-MEL-5	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PGF	NCI-H650	1	report	PGF NCI-H650	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CS	MFE-296	1	report	CS MFE-296	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PLAUR	NCI-H1882	1	report	PLAUR NCI-H1882	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PLCZ1	SU.86.86	1	report	PLCZ1 SU.86.86	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	IL13	COLO 320	1	report	IL13 COLO 320	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	DRAM1	Hs 822.T	1	report	DRAM1 Hs 822.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VDR	NCI-H1650	1	report	VDR NCI-H1650	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RCAN1	YH-13	1	report	RCAN1 YH-13	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	TGFBI	Evsa-T	1	report	TGFBI Evsa-T	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	CASP6	SNB-75	1	report	CASP6 SNB-75	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	AR	Mino	1	report	AR Mino	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GDF15	SR	1	report	GDF15 SR	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	VCAM1	SUP-B15	1	report	VCAM1 SUP-B15	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LCN2	NCI-H2291	1	report	LCN2 NCI-H2291	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MMP2	EFM-19	1	report	MMP2 EFM-19	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	H2AX	Hs 294T	1	report	H2AX Hs 294T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ATAD2	HCC1833	1	report	ATAD2 HCC1833	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	DAZ1	SNU-C4	1	report	DAZ1 SNU-C4	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PDGFRA	NCO2	1	report	PDGFRA NCO2	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IGLC2	RD-ES	1	report	IGLC2 RD-ES	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	YWHAZ	NCI-H1930	1	report	YWHAZ NCI-H1930	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NFKBIA	624-mel	1	report	NFKBIA 624-mel	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	RAB21	JVM-2	1	report	RAB21 JVM-2	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ACTR6	SW579	1	report	ACTR6 SW579	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	HRH4	Hs 746.T	1	report	HRH4 Hs 746.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	NUDC	IGR-39	1	report	NUDC IGR-39	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MARCKS	TE-9	1	report	MARCKS TE-9	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SPP1	RCM-1 [Human rectal adenocarcinoma]	1	report	SPP1 RCM-1 [Human rectal adenocarcinoma]	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	GOSR1	BICR 6	1	report	GOSR1 BICR 6	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	DCC	NCI-H2122	1	report	DCC NCI-H2122	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EYA2	NCI-H2373	1	report	EYA2 NCI-H2373	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	CENPB	Kasumi-1	1	report	CENPB Kasumi-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	S100A8	LP-1	1	report	S100A8 LP-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	AIM2	MX-1	1	report	AIM2 MX-1	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	PABPC4	K029AX	1	report	PABPC4 K029AX	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	AGRP	NCI-H1975	1	report	AGRP NCI-H1975	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CCL2	SNU-1197	1	report	CCL2 SNU-1197	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VDAC2	CAL-62	1	report	VDAC2 CAL-62	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CUL5	HuT 102	1	report	CUL5 HuT 102	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	FBXW10B	SK-N-MC	1	report	FBXW10B SK-N-MC	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CD38	NCI-H2066	1	report	CD38 NCI-H2066	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MPO	G-292 clone A141B1	1	report	MPO G-292 clone A141B1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FGFR1	MDA-MB-453	1	report	FGFR1 MDA-MB-453	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NRIP1	HCC2302	1	report	NRIP1 HCC2302	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EPHA2	SW48	1	report	EPHA2 SW48	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ESR2	Huh-7	1	report	ESR2 Huh-7	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IRS1	JHOS-4	1	report	IRS1 JHOS-4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ARF4	TE-8	1	report	ARF4 TE-8	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SOCS1	NCI-H1869	1	report	SOCS1 NCI-H1869	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NAT1	Malme-3M	1	report	NAT1 Malme-3M	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PRKAR1A	NCI-H2023	1	report	PRKAR1A NCI-H2023	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EIF3I	SNU-449	1	report	EIF3I SNU-449	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TYROBP	JHOS-4	1	report	TYROBP JHOS-4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	OR2T5	HCC2935	1	report	OR2T5 HCC2935	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	IL10	YKG-1	1	report	IL10 YKG-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PCNA	KE-37	1	report	PCNA KE-37	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SOD1	HCC1419	1	report	SOD1 HCC1419	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CD2	PANC-1	1	report	CD2 PANC-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MYO5A	NCI-H1155	1	report	MYO5A NCI-H1155	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PSMG3	UACC-893	1	report	PSMG3 UACC-893	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	DRD2	CAL-29	1	report	DRD2 CAL-29	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ERBB2	Kasumi-6	1	report	ERBB2 Kasumi-6	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	TRPC1	WSU-FSCCL	1	report	TRPC1 WSU-FSCCL	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SCN4A	HuNS1	1	report	SCN4A HuNS1	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ST8SIA6	Rh30	1	report	ST8SIA6 Rh30	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ATP5MF	KP-3	1	report	ATP5MF KP-3	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IL15	HCC515	1	report	IL15 HCC515	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VCAN	COR-L279	1	report	VCAN COR-L279	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CANX	SiMa	1	report	CANX SiMa	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SMAD2	TE 125.T	1	report	SMAD2 TE 125.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	QDPR	NCE-G 140	1	report	QDPR NCE-G 140	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HMGB1	HEC-151	1	report	HMGB1 HEC-151	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MYH7	Mel 928	1	report	MYH7 Mel 928	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	BRAF	hTCEpi	1	report	BRAF hTCEpi	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	HTR1A	SNU-349	1	report	HTR1A SNU-349	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	IL1A	HNT-34	1	report	IL1A HNT-34	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CDH1	SCC-4	1	report	CDH1 SCC-4	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	PTK2	HCC95	1	report	PTK2 HCC95	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	BAX	MCF-10A	1	report	BAX MCF-10A	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MC4R	C32 [Human melanoma]	1	report	MC4R C32 [Human melanoma]	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PRSS1	BT-549	1	report	PRSS1 BT-549	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GAPDHS	HT-1197	1	report	GAPDHS HT-1197	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PRSS27	KNS-60	1	report	PRSS27 KNS-60	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TUBB4A	OCI-My7	1	report	TUBB4A OCI-My7	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GSTT2	HuH-1	1	report	GSTT2 HuH-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CUL7	NB4	1	report	CUL7 NB4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HLA-DPB1	HCC1143	1	report	HLA-DPB1 HCC1143	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ATM	CAS-1	1	report	ATM CAS-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SF3B2	KYSE-180	1	report	SF3B2 KYSE-180	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	NR3C2	JHUEM-7	1	report	NR3C2 JHUEM-7	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	COL1A2	MFE-280	1	report	COL1A2 MFE-280	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	CALD1	KYSE-30	1	report	CALD1 KYSE-30	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PGF	ASC52telo	1	report	PGF ASC52telo	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	TP53	RERF-LC-A1	1	report	TP53 RERF-LC-A1	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	MRPS2	NCI-H441	1	report	MRPS2 NCI-H441	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LRRC4	TC-71	1	report	LRRC4 TC-71	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PIM1	MDST8	1	report	PIM1 MDST8	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MMP1	EB3 [Human Burkitt lymphoma]	1	report	MMP1 EB3 [Human Burkitt lymphoma]	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	FASLG	HuP-T4	1	report	FASLG HuP-T4	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CCL11	DU4475	1	report	CCL11 DU4475	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MRE11	RD-ES	1	report	MRE11 RD-ES	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CYP27A1	Calu-1	1	report	CYP27A1 Calu-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	OGT	RERF-LC-Sq1	1	report	OGT RERF-LC-Sq1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MAPT	KLE	1	report	MAPT KLE	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HSPA8	EFO-27	1	report	HSPA8 EFO-27	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	BACH1	DOV13	1	report	BACH1 DOV13	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RAD9A	NCI-H1882	1	report	RAD9A NCI-H1882	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CNOT10	Hs 936.T	1	report	CNOT10 Hs 936.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ADARB1	U-138MG	1	report	ADARB1 U-138MG	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	BMP2	769-P	1	report	BMP2 769-P	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HLA-B	IST-Mes1	1	report	HLA-B IST-Mes1	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	ICAM1	HT-1376	1	report	ICAM1 HT-1376	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	ASIC1	Kelly	1	report	ASIC1 Kelly	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IK	HCC38	1	report	IK HCC38	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ITGB3	YD-38	1	report	ITGB3 YD-38	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SCN1A	TE-14	1	report	SCN1A TE-14	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CXXC1	IST-Mes1	1	report	CXXC1 IST-Mes1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CFTR	HOP-92	1	report	CFTR HOP-92	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CDK4	MOR/CPR	1	report	CDK4 MOR/CPR	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FGFR1	RD	1	report	FGFR1 RD	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ESR1	SCC-4	1	report	ESR1 SCC-4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	HLA-DRB1	KYO-1	1	report	HLA-DRB1 KYO-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SINHCAF	Hs 840.T	1	report	SINHCAF Hs 840.T	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	RPS13	NCI-H3122	1	report	RPS13 NCI-H3122	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PLEC	PK-45H	1	report	PLEC PK-45H	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	WDR20	Hs 766T	1	report	WDR20 Hs 766T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	DBH	Caov-3	1	report	DBH Caov-3	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ASCL1	NCI-H2595	1	report	ASCL1 NCI-H2595	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CCNL2	CAL-27	1	report	CCNL2 CAL-27	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NRP1	OVCAR-5	1	report	NRP1 OVCAR-5	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	KISS1R	KPL-1	1	report	KISS1R KPL-1	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	SOAT1	L-540	1	report	SOAT1 L-540	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PLA2G4A	D283 Med	1	report	PLA2G4A D283 Med	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CUL4A	KMS-11	1	report	CUL4A KMS-11	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	RET	SIG-M5	1	report	RET SIG-M5	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ERN1	HCC4017	1	report	ERN1 HCC4017	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LRP1	NCI-H1648	1	report	LRP1 NCI-H1648	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SNCAIP	U-2932	1	report	SNCAIP U-2932	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NTN1	JHUEM-7	1	report	NTN1 JHUEM-7	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NEU4	JMSU-1	1	report	NEU4 JMSU-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MUC2	Rh18	1	report	MUC2 Rh18	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MAP1B	SW1088	1	report	MAP1B SW1088	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GSTM3	BC-3C	1	report	GSTM3 BC-3C	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PRKCE	UM-UC-3	1	report	PRKCE UM-UC-3	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PAX2	OCI-AML-2	1	report	PAX2 OCI-AML-2	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	KCNQ1	A3/Kawakami	1	report	KCNQ1 A3/Kawakami	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	SUMO2	U-2932	1	report	SUMO2 U-2932	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CYP7A1	SiMa	1	report	CYP7A1 SiMa	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	HNRNPK	JHH-6	1	report	HNRNPK JHH-6	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TERF2	GA-10	1	report	TERF2 GA-10	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ANGPTL8	LS1034	1	report	ANGPTL8 LS1034	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	HNF4A	JHH-7	1	report	HNF4A JHH-7	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	COMT	Hs 852.T	1	report	COMT Hs 852.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EXOSC10	OVCA432	1	report	EXOSC10 OVCA432	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TFEB	PaTu 8988s	1	report	TFEB PaTu 8988s	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CTCF	HEC-265	1	report	CTCF HEC-265	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	BMP2	NCI-H2135	1	report	BMP2 NCI-H2135	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	BRCA2	NCI-H1770	1	report	BRCA2 NCI-H1770	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FASLG	SW48	1	report	FASLG SW48	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	IFNG	Hs 766T	1	report	IFNG Hs 766T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ORAI1	COLO 679	1	report	ORAI1 COLO 679	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RBM12	HCC1195	1	report	RBM12 HCC1195	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	USP46	MOR	1	report	USP46 MOR	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TGFB1	MCAS	1	report	TGFB1 MCAS	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SLC27A4	SJSA-1	1	report	SLC27A4 SJSA-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VPS45	KYSE-270	1	report	VPS45 KYSE-270	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CUL3	DU145	1	report	CUL3 DU145	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	NSMAF	PC-9	1	report	NSMAF PC-9	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TCL1A	RERF-LC-A1	1	report	TCL1A RERF-LC-A1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CD36	HSC-2	1	report	CD36 HSC-2	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ABCB1	NCE-G 130	1	report	ABCB1 NCE-G 130	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CTSG	HuP-T4	1	report	CTSG HuP-T4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ACE	TOV-112D	1	report	ACE TOV-112D	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TP73	Mino	1	report	TP73 Mino	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	YWHAG	NCI-H1963	1	report	YWHAG NCI-H1963	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	VEGFA	CAL-62	1	report	VEGFA CAL-62	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RIGI	Panc 05.04	1	report	RIGI Panc 05.04	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ITGB4	RD-ES	1	report	ITGB4 RD-ES	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TNFSF13B	HCC1171	1	report	TNFSF13B HCC1171	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	USF2	Hs 229.T	1	report	USF2 Hs 229.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CXCL16	WM88	1	report	CXCL16 WM88	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CYP1A2	HCC4011	1	report	CYP1A2 HCC4011	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	EI24	BC-3C	1	report	EI24 BC-3C	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	SERPINE1	HCC827 GR5	1	report	SERPINE1 HCC827 GR5	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FTO	SNU-899	1	report	FTO SNU-899	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	EGFR	647V	1	report	EGFR 647V	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	JAK3	Panc 10.05	1	report	JAK3 Panc 10.05	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IGFBP1	NCI-H2291	1	report	IGFBP1 NCI-H2291	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VAPB	Huh-7	1	report	VAPB Huh-7	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	RUNX1	SHP-77	1	report	RUNX1 SHP-77	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	ITGB3	Raji	1	report	ITGB3 Raji	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	ZFAND6	NCI-N87	1	report	ZFAND6 NCI-N87	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MYCN	TE-10	1	report	MYCN TE-10	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ATP2B2	LoVo	1	report	ATP2B2 LoVo	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	A2ML1	SUM159PT	1	report	A2ML1 SUM159PT	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RNF213	HEC-50B	1	report	RNF213 HEC-50B	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PSEN1	JHH-4	1	report	PSEN1 JHH-4	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	ABCG1	KMS-27	1	report	ABCG1 KMS-27	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PAX7	NCI-H1793	1	report	PAX7 NCI-H1793	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	DOC2A	Kasumi-2	1	report	DOC2A Kasumi-2	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	EPHA2	HCC2279	1	report	EPHA2 HCC2279	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CCNB1	Toledo	1	report	CCNB1 Toledo	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ZFY	C-33 A	1	report	ZFY C-33 A	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EEF1D	SUP-M2	1	report	EEF1D SUP-M2	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	H2AX	SW1088	1	report	H2AX SW1088	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SCNN1D	Hs 863.T	1	report	SCNN1D Hs 863.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SMAD4	SU-DHL-1	1	report	SMAD4 SU-DHL-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	FOXA1	HH [Human lymphoma]	1	report	FOXA1 HH [Human lymphoma]	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	CDKN2A	ST486	1	report	CDKN2A ST486	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ROS1	KU-19-19	1	report	ROS1 KU-19-19	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	EPO	HOP-92	1	report	EPO HOP-92	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CTSG	HEC-265	1	report	CTSG HEC-265	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NKX6-2	HCC1500	1	report	NKX6-2 HCC1500	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CYP1A1	647V	1	report	CYP1A1 647V	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SLBP	JHOS-2	1	report	SLBP JHOS-2	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TLR4	HuT 102	1	report	TLR4 HuT 102	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	CAV1	MOLT-16	1	report	CAV1 MOLT-16	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	CDK6	Kelly	1	report	CDK6 Kelly	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	APP	SW780	1	report	APP SW780	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	CELF2	NCI-H1882	1	report	CELF2 NCI-H1882	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CES2	HCC1493	1	report	CES2 HCC1493	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	USP28	5637	1	report	USP28 5637	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CYP3A5	KO52	1	report	CYP3A5 KO52	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	ROBO4	GI-1	1	report	ROBO4 GI-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CSNK2A1	KP-N-YN	1	report	CSNK2A1 KP-N-YN	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	HUWE1	BFTC-905	1	report	HUWE1 BFTC-905	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	DDX11	COR-L26	1	report	DDX11 COR-L26	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GJB1	C170	1	report	GJB1 C170	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	MAP7D3	HCC1500	1	report	MAP7D3 HCC1500	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	MYBPC3	LXFL 529L	1	report	MYBPC3 LXFL 529L	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CTBP1	NCI-H1650	1	report	CTBP1 NCI-H1650	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CDK6	MFE-296	1	report	CDK6 MFE-296	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	CCR5	DMS 53	1	report	CCR5 DMS 53	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	JRKL	AsPC-1	1	report	JRKL AsPC-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PSEN1	COR-L105	1	report	PSEN1 COR-L105	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CLEC12A	OUMS-23	1	report	CLEC12A OUMS-23	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	COL2A1	NCI-H920	1	report	COL2A1 NCI-H920	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SNCA	NCI-H2087	1	report	SNCA NCI-H2087	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	ORAI1	NCI-H510A	1	report	ORAI1 NCI-H510A	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IL17A	A-498	1	report	IL17A A-498	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CHI3L1	TALL-1 [Human adult T-ALL]	1	report	CHI3L1 TALL-1 [Human adult T-ALL]	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	IAPP	SNU-283	1	report	IAPP SNU-283	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PRPF8	769-P	1	report	PRPF8 769-P	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PIGO	NALM-1	1	report	PIGO NALM-1	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	MTA2	PE/CA-PJ41 (clone D2)	1	report	MTA2 PE/CA-PJ41 (clone D2)	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	FOXM1	A-172	1	report	FOXM1 A-172	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ALDH2	Hs 274.T	1	report	ALDH2 Hs 274.T	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	AQP5	UACC-893	1	report	AQP5 UACC-893	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GNAI2	U-118MG	1	report	GNAI2 U-118MG	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PRCP	HCC1419	1	report	PRCP HCC1419	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VAV1	KE-37	1	report	VAV1 KE-37	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	ERBB2	Ri-1	1	report	ERBB2 Ri-1	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	PCSK9	Ci-1	1	report	PCSK9 Ci-1	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	EWSR1	OE19	1	report	EWSR1 OE19	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	PSMD14	HH [Human lymphoma]	1	report	PSMD14 HH [Human lymphoma]	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	SORBS2	NCI-H2135	1	report	SORBS2 NCI-H2135	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	PLK2	A101D	1	report	PLK2 A101D	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	TMEM231	NCI-H1963	1	report	TMEM231 NCI-H1963	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	VAMP8	ONS-76	1	report	VAMP8 ONS-76	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CFTR	MFE-296	1	report	CFTR MFE-296	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	LEP	SNU-475	1	report	LEP SNU-475	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	AURKA	SUM159PT	1	report	AURKA SUM159PT	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PSEN1	SW1783	1	report	PSEN1 SW1783	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	BAG4	Hs 936.T	1	report	BAG4 Hs 936.T	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	FGF23	KPL-1	1	report	FGF23 KPL-1	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	TGFB1	IST-Mes1	1	report	TGFB1 IST-Mes1	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	KAT6B	NCI-H209	1	report	KAT6B NCI-H209	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	AGTR1	JH-EsoAd1	1	report	AGTR1 JH-EsoAd1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	USP9X	MFE-296	1	report	USP9X MFE-296	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	CCT4	Rh41	1	report	CCT4 Rh41	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	METTL3	PaTu 8988t	1	report	METTL3 PaTu 8988t	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	COL4A6	MM1.S	1	report	COL4A6 MM1.S	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	UCP2	SF126	1	report	UCP2 SF126	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SFXN1	HCC630	1	report	SFXN1 HCC630	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	MYC	PE/CA-PJ49	1	report	MYC PE/CA-PJ49	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	BACE1	SH-4	1	report	BACE1 SH-4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	DPP4	Hs 751.T	1	report	DPP4 Hs 751.T	0	True	False	False	True	True	False	False		
+D random literature-weighted claim	GJB3	EoL-1	1	report	GJB3 EoL-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	GATA1	UM-UC-1	1	report	GATA1 UM-UC-1	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CNP	STM91-01	1	report	CNP STM91-01	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	AIFM1	NCI-H1944	1	report	AIFM1 NCI-H1944	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	RAB7A	KNS-42	1	report	RAB7A KNS-42	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	MMP3	HuP-T4	1	report	MMP3 HuP-T4	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	CDK19	BHY	1	report	CDK19 BHY	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	SERPING1	NCI-H1048	1	report	SERPING1 NCI-H1048	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	ACE2	OVTOKO	1	report	ACE2 OVTOKO	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	SLC25A13	MDA-MB-231	1	report	SLC25A13 MDA-MB-231	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	PTK2B	SNU-685	1	report	PTK2B SNU-685	0	True	False	True	True	True	False	False		
+D random literature-weighted claim	SLC6A4	MJ	1	report	SLC6A4 MJ	0	False	False	False	False	False	False	False		
+D random literature-weighted claim	NR1H3	Hs 616.T	1	report	NR1H3 Hs 616.T	0	True	False	True	False	True	False	False		
+D random literature-weighted claim	PLCD4	NCI-H2227	1	report	PLCD4 NCI-H2227	0	False	False	False	False	True	False	False		
+D random literature-weighted claim	NUAK2	Hs 343.T	1	report	NUAK2 Hs 343.T	0	False	False	False	False	True	False	False		

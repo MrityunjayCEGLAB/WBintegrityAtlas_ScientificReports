@@ -1,0 +1,38 @@
+Claim: MYOG (runs at 28.7 kDa on SDS-PAGE, predicted; theoretical 25.04 kDa) in Rh30; neighbourhood priority (gel-mass atlas): high
+  RNA in this line: 233.8 nTPM (percentile among 1206 lines: 100%)
+  Implausibility score (trained): 0.00 (flag threshold 0.72) -> no flag
+    (model: held-out AUC 0.84; flags 10% of unselected claims and 44% of documented impossible protein-cell line combinations; LR+ 4.4)
+  Neural expected expression: gene not modelled (little variation across cell lines)
+  Verdict: no concern from the expression checks
+
+Band at 36.96 kDa: effective candidate number 1130 (whole proteome) -> 94 (weighted by expression in Rh30)
+Top 10 expressed proteins that could give this band:
+  GAPDH           36.96 kDa  delta  +0.00     6048.1 nTPM  share  18.7%
+  RPLP0           36.01 kDa  delta  -0.95     3595.8 nTPM  share   7.1%
+  RPL6            37.11 kDa  delta  +0.15     2232.4 nTPM  share   6.8%
+  NPM1            36.27 kDa  delta  -0.69     1797.4 nTPM  share   4.4%
+  ANXA2           36.75 kDa  delta  -0.21      979.6 nTPM  share   3.0%
+  RPSA            38.60 kDa  delta  +1.64     2772.5 nTPM  share   2.2%
+  MT-CO1          34.60 kDa  delta  -2.36    10622.7 nTPM  share   2.0%
+  UBC             37.81 kDa  delta  +0.85      938.0 nTPM  share   2.0%
+  HNRNPA1         35.75 kDa  delta  -1.21     1270.7 nTPM  share   1.9%
+  EIF3I           36.50 kDa  delta  -0.46      468.5 nTPM  share   1.3%
+
+Evidence profile
+  Mass crowding:      neighbourhood high; 2084 other proteins within +/-10% of 37.0 kDa; proportional ECN (sigma 3%) 1255 (6.1% of the proteome)
+  Runs on SDS-PAGE:   not measured; predicted ~28.7 kDa (80% range 26.5-31.5; sequence-based model, a prediction)
+  Band entered:       37.0 kDa - OUTSIDE +/-10% of the theoretical/reference apparent mass: ask how the band position is explained (modification, processing, isoform, gel %)
+  Tissue expression:  detected (>=1 nTPM) in 6 of 51 tissues; highest in skeletal muscle (97.7), tongue (44.3), salivary gland (4.9) nTPM [HPA tissue consensus; RNA is not protein]
+  In skeletal muscle: MYOG 97.7 nTPM; most expressed proteins that could give a band at 37.0 kDa: GAPDH (37.0 kDa, 26385 nTPM), TNNT3 (37.9 kDa, 13192 nTPM), TPM2 (35.0 kDa, 37315 nTPM), MT-CO1 (34.6 kDa, 62756 nTPM), UBC (37.8 kDa, 3596 nTPM)
+  Antibody tier:      T1 catalogued, not tested for WB in HPA/YCharOS (applies to the protein, not to the antibody used)
+  Protein existence:  UniProt PE1 (evidence at protein level)
+  Shared sequence:    MYF6 (27.0 kDa; HPA antigen), MYF5 (28.3 kDa; HPA antigen), *MYOD1 (34.5 kDa; HPA antigen), ELN (68.4 kDa; HPA antigen) (* = within +/-10% of the band; potential, not demonstrated, cross-reactivity)
+  Antibodies:         1,224 catalogued for MYOG (rank 48 when compared with the 2,084 proteins within +/-10% of 37.0 kDa); 315 in the Antibody Registry; 1,993 of 2,084 neighbours have >=1 antibody, 1,525 have >=100
+                      common markers with antibodies in the window: GAPDH (2,879), VDAC1 (828), RPLP0 (358), VDAC2 (339); most antibody-rich neighbours: MS4A1 (5,225), JUN (4,237), CD28 (3,411), FCGR3A (2,923), GAPDH (2,879)
+  Antibody evidence:  HPA 0 of 0 antibodies WB-verified; YCharOS knockout test: none [vendor images not used]
+  WB-validated:       2 distinct antibodies (HPA 0, YCharOS 0, ENCODE 0, PCRP 2); e.g. PCRP YP614.1.1C10, PCRP YP614.1.1C5
+  Overall status:     CONTRADICTED - band position contradicts the claim
+  Ask for:            uncropped blot with ladder; band mass labelled; antibody catalogue/clone and RRID; knockout/knockdown or orthogonal specificity control;
+                      positive/negative control lysates; number of replicates
+
+Evidence-prioritisation aid only - not evidence of misidentification or misconduct.

@@ -1,0 +1,106 @@
+{
+ "A": {
+  "n_curated": 997,
+  "n_matched": 977,
+  "crosstab": {
+   "limited_support": {
+    "failed / does not detect target": 8,
+    "non-specific: detects target plus other bands": 156,
+    "specific / successful": 6
+   },
+   "not_supportive": {
+    "failed / does not detect target": 188,
+    "non-specific: detects target plus other bands": 36,
+    "specific / successful": 6
+   },
+   "supportive": {
+    "failed / does not detect target": 8,
+    "non-specific: detects target plus other bands": 135,
+    "specific / successful": 434
+   }
+  },
+  "pct_our_success_official_supportive": 97.30941704035875,
+  "pct_our_failed_official_not_supportive": 92.15686274509804,
+  "kappa_success_vs_rest": 0.6876256995340223,
+  "kappa_3class": 0.6730611743854227
+ },
+ "A_step23_by_official_class": {
+  "mean": {
+   "limited_support": 0.2222222222222222,
+   "not_supportive": 0.312,
+   "supportive": 0.03591160220994475
+  },
+  "size": {
+   "limited_support": 99,
+   "not_supportive": 125,
+   "supportive": 362
+  }
+ },
+ "B": {
+  "n_images": 18944,
+  "n_products": 17495,
+  "n_vendors": 16,
+  "pct_products_target_mapped": 82.96656187482138,
+  "n_distinct_target_genes": 6814,
+  "pct_products_high": 70.31346882535308,
+  "pct_distinct_targets_high": 69.48928676254769,
+  "base_rate_high_proteome": 67.32035638194847,
+  "P_binom_distinct_targets_vs_base": 0.00013171258360420227,
+  "median_target_mw": 46.15806467999997,
+  "median_mw_proteome": 45.81656507999996,
+  "top_targets": {
+   "JUN": 15,
+   "AKT1": 14,
+   "TP53": 13,
+   "PTPN1": 12,
+   "CDH1": 12,
+   "OTC": 12,
+   "ZSCAN4": 11,
+   "EGFR": 11,
+   "VIM": 11,
+   "BCL2": 11,
+   "CDK2": 11,
+   "RHOC": 11,
+   "PFKP": 10,
+   "GBA1": 10,
+   "AK4": 10
+  },
+  "products_by_vendor": {
+   "G-Biosciences": 6373,
+   "Thermo Fisher Scientific": 4819,
+   "LSBio": 2536,
+   "Origene": 1959,
+   "Proteogenix": 362,
+   "Bioss": 292,
+   "Antibodies.com": 242,
+   "HUABIO": 203,
+   "R&D Systems": 171,
+   "Abnova": 145,
+   "Abcam": 115,
+   "Santa Cruz Biotechnology": 111,
+   "Boster Biological Technology": 96,
+   "GeneTex": 38,
+   "Millipore Sigma": 31,
+   "NeoBiotechnologies": 2
+  }
+ },
+ "B_overlap_with_YCharOS": {
+  "n_tested_antibodies_with_problem_image": 54,
+  "calls": {
+   "supportive": 28,
+   "not_supportive": 16,
+   "limited_support": 10
+  },
+  "pct_supportive_with_problem_image": 51.851851851851855,
+  "pct_supportive_other": 56.98224852071006,
+  "fisher_P": 0.4867896654954067,
+  "odds_ratio": 0.8130042335649812,
+  "or_ci95": [
+   0.4726282567564321,
+   1.3985111434740451
+  ],
+  "top_supplier_share": {
+   "Thermo Fisher Scientific": 0.9444444444444444
+  }
+ }
+}

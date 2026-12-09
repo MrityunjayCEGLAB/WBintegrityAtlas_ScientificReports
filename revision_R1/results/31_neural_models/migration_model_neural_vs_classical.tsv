@@ -1,0 +1,4 @@
+task	features	model	R2	spearman	pct_within10_predicted	pct_within10_theoretical
+migration shift (7,648 PUMBA proteins; 5-fold grouped)	sequence + UniProt annotations (17)	neural network (MLP 32-16, 5 seeds)	0.30980631358963684	0.716258390162733	79.64173640167364	62.85303347280335
+migration shift (7,648 PUMBA proteins; 5-fold grouped)	sequence + UniProt annotations (17)	ridge regression (step 24)	0.2758601525556823	0.6988721751548499	77.8373430962343	62.85303347280335
+migration shift (7,648 PUMBA proteins; 5-fold grouped)	sequence + UniProt annotations (17)	gradient boosting (step 24)	0.3051630833754494	0.7225376869023168	79.85094142259415	62.85303347280335

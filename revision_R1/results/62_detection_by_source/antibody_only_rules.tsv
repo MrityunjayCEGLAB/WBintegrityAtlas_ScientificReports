@@ -1,0 +1,6 @@
+rule	documented_rate_pct	n_documented	reference	reference_rate_pct	likelihood_ratio
+Claimed protein without an antibody supported for western blotting (T0–T2): relabelling pairs	34.2	38	400 literature-weighted claims	52.0	0.66
+Same rule: distinct claimed proteins of the relabelling pairs	33.3	30	all human proteins	72.5	0.46
+Same rule: cell-line claims (claim-weighted)	18.7	230	400 literature-weighted claims	52.0	0.36
+Claimed protein without an independently validated antibody (T0–T3): relabelling pairs	92.1	38	400 literature-weighted claims	93.5	0.99
+Source in the top 10% of proteins by catalogued antibodies: distinct relabelling sources	92.9	28	all human proteins (by definition)	10.0	9.29

@@ -1,0 +1,40 @@
+{
+ "n_antibodies": 602,
+ "n_targets": 64,
+ "outcome_counts": {
+  "specific / successful": 280,
+  "non-specific: detects target plus other bands": 195,
+  "failed / does not detect target": 127
+ },
+ "pct_with_any_ko_persistent_band": 50.16611295681063,
+ "pct_ko_persistent_within_10pct": 13.2890365448505,
+ "pct_ko_persistent_within_5kDa": 13.621262458471762,
+ "pct_ko_persistent_within_20pct": 21.59468438538206,
+ "pct_within_10pct__failed / does not detect target": 31.496062992125985,
+ "n__failed / does not detect target": 127,
+ "pct_within_10pct__non-specific: detects target plus other bands": 20.51282051282051,
+ "n__non-specific: detects target plus other bands": 195,
+ "pct_within_10pct__specific / successful": 0.0,
+ "n__specific / successful": 280,
+ "n_ko_persistent_bands": 1070,
+ "frac_bands_within_10pct_own_target": 0.08130841121495327,
+ "frac_bands_within_10pct_permuted_targets": 0.08341943925233646,
+ "enrichment_ratio": 0.9746938117025996,
+ "P_enrichment": 0.608878224355129,
+ "per_target_spearman_ecn_vs_sameSizeWrongBand": -0.06329315761495137,
+ "P1": 0.6192847730893463,
+ "per_target_spearman_ecn_vs_nonsuccess": -0.030552015961817242,
+ "P2": 0.8105978799574645,
+ "per_target_spearman_window10pct_count_vs_sameSizeWrongBand": 0.28470574920284303,
+ "P3": 0.02259778632373734,
+ "targets_high": 40,
+ "targets_not_high": 24,
+ "rate_near10_high_targets": 0.15734917451829217,
+ "rate_near10_nonhigh_targets": 0.13994350556850557,
+ "P_mannwhitney_high_vs_nonhigh": 0.7251736762835282,
+ "antibody_logit_slope_per_log_ecn": 0.1711894420027732,
+ "slope_CI95": [
+  -0.1114691135460047,
+  0.46005137846629085
+ ]
+}

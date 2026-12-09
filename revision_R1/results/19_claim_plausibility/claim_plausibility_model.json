@@ -1,0 +1,35 @@
+{
+ "features": [
+  "log2_nTPM",
+  "within_gene_pct",
+  "within_gene_z",
+  "gene_loss_freq"
+ ],
+ "mean": [
+  4.7839134163407016,
+  0.4971568360519129,
+  -0.021944271276198052,
+  0.07263681592039802
+ ],
+ "scale": [
+  1.968525403336234,
+  0.2905618642095864,
+  1.2046833988324732,
+  0.13702491700799546
+ ],
+ "coef": [
+  -1.2914760074567369,
+  -0.36534595348149923,
+  -0.4369825488981977,
+  -0.3213998147592673
+ ],
+ "intercept": -1.5756041986557696,
+ "flag_threshold": 0.7217780492114987,
+ "flag_rate_unselected": 0.1,
+ "cv_leave_one_protein_out": {
+  "AUC": 0.8387785625259659,
+  "sensitivity_at_10pct": 0.44,
+  "LR_plus": 4.3999999999999995
+ },
+ "training": "25 positive (protein, cell line) combinations = 230 documented erroneous claims (S. David, preprint) vs the same 10 proteins in 1,206 other HPA cell lines; class-balanced; exploratory"
+}

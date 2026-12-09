@@ -1,0 +1,158 @@
+{
+ "n_lines": 1206,
+ "n_genes_modelled": 12000,
+ "median_gene_R2_cv": 0.4304313361644745,
+ "target_gene_R2": {
+  "VHL": 0.44168782234191895,
+  "STK11": 0.279682993888855,
+  "STAT3": 0.3593737483024597,
+  "PTEN": 0.28944891691207886,
+  "ATG5": 0.2983301877975464,
+  "BAX": 0.3644919991493225,
+  "CASP3": 0.40055620670318604,
+  "CDKN2A": 0.15606719255447388,
+  "TP53": 0.07138913869857788,
+  "CDH1": 0.8110554218292236
+ },
+ "z_threshold_10pct_reference": -1.1980374336242674,
+ "pct_all_gene_line_pairs_flagged_at_threshold": 8.590181039248202,
+ "seconds": 5296,
+ "label_free": [
+  {
+   "score": "low RNA level (log2 nTPM, lower = more suspicious)",
+   "kind": "label-free rule",
+   "AUC": 0.8682060656418779,
+   "AUC_claim_weighted": 0.7966801538989542,
+   "sensitivity_at_10pct": 0.56,
+   "claim_weighted_sensitivity_at_10pct": 0.6869565217391305,
+   "flag_rate_reference": NaN
+  },
+  {
+   "score": "low within-protein percentile",
+   "kind": "label-free rule",
+   "AUC": 0.8460689655172415,
+   "AUC_claim_weighted": 0.910511551453189,
+   "sensitivity_at_10pct": 0.44,
+   "claim_weighted_sensitivity_at_10pct": 0.6,
+   "flag_rate_reference": NaN
+  },
+  {
+   "score": "neural residual (observed - expected)",
+   "kind": "label-free neural",
+   "AUC": 0.8542883257166597,
+   "AUC_claim_weighted": 0.9292357435739962,
+   "sensitivity_at_10pct": 0.72,
+   "claim_weighted_sensitivity_at_10pct": 0.7434782608695653,
+   "flag_rate_reference": NaN
+  },
+  {
+   "score": "neural residual z",
+   "kind": "label-free neural",
+   "AUC": 0.8119651017864561,
+   "AUC_claim_weighted": 0.9281230469102799,
+   "sensitivity_at_10pct": 0.48,
+   "claim_weighted_sensitivity_at_10pct": 0.6304347826086957,
+   "flag_rate_reference": NaN
+  },
+  {
+   "score": "neural residual z + percentile (rank average)",
+   "kind": "label-free neural",
+   "AUC": 0.8441778147071043,
+   "AUC_claim_weighted": 0.9337139863803039,
+   "sensitivity_at_10pct": 0.56,
+   "claim_weighted_sensitivity_at_10pct": 0.6434782608695652,
+   "flag_rate_reference": NaN
+  },
+  {
+   "score": "RNA < 1 nTPM (rule; own flag rate)",
+   "kind": "label-free rule",
+   "AUC": NaN,
+   "AUC_claim_weighted": NaN,
+   "sensitivity_at_10pct": 0.4,
+   "claim_weighted_sensitivity_at_10pct": 0.4,
+   "flag_rate_reference": 0.07195679268799335
+  }
+ ],
+ "supervised": [
+  {
+   "score": "logistic: expression_only",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8387785625259659,
+   "AUC_claim_weighted": 0.8152045663915031,
+   "sensitivity_at_10pct": 0.44,
+   "claim_weighted_sensitivity_at_10pct": 0.6,
+   "features": "expression_only",
+   "model": "logistic"
+  },
+  {
+   "score": "boosting: expression_only",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8461869547154134,
+   "AUC_claim_weighted": 0.8174787305142609,
+   "sensitivity_at_10pct": 0.52,
+   "claim_weighted_sensitivity_at_10pct": 0.591304347826087,
+   "features": "expression_only",
+   "model": "boosting"
+  },
+  {
+   "score": "neural network: expression_only",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8389281262982966,
+   "AUC_claim_weighted": 0.8297397084590235,
+   "sensitivity_at_10pct": 0.56,
+   "claim_weighted_sensitivity_at_10pct": 0.691304347826087,
+   "features": "expression_only",
+   "model": "neural network"
+  },
+  {
+   "score": "logistic: expression + neural residual",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8572098047361861,
+   "AUC_claim_weighted": 0.7868130994743593,
+   "sensitivity_at_10pct": 0.56,
+   "claim_weighted_sensitivity_at_10pct": 0.4217391304347826,
+   "features": "expression + neural residual",
+   "model": "logistic"
+  },
+  {
+   "score": "boosting: expression + neural residual",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.856232654756959,
+   "AUC_claim_weighted": 0.8308247683387223,
+   "sensitivity_at_10pct": 0.48,
+   "claim_weighted_sensitivity_at_10pct": 0.4260869565217391,
+   "features": "expression + neural residual",
+   "model": "boosting"
+  },
+  {
+   "score": "neural network: expression + neural residual",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8146073950976319,
+   "AUC_claim_weighted": 0.7322678419826232,
+   "sensitivity_at_10pct": 0.48,
+   "claim_weighted_sensitivity_at_10pct": 0.391304347826087,
+   "features": "expression + neural residual",
+   "model": "neural network"
+  },
+  {
+   "score": "ensemble (logistic + boosting + neural network; rank average): expression + neural residual",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8574058994599086,
+   "AUC_claim_weighted": 0.7966633550694532,
+   "sensitivity_at_10pct": 0.56,
+   "claim_weighted_sensitivity_at_10pct": 0.6086956521739131,
+   "features": "expression + neural residual",
+   "model": "ensemble"
+  },
+  {
+   "score": "ensemble (logistic + boosting + neural network; rank average): expression_only",
+   "kind": "supervised (leave-one-protein-out)",
+   "AUC": 0.8563456584960532,
+   "AUC_claim_weighted": 0.8416117844692113,
+   "sensitivity_at_10pct": 0.56,
+   "claim_weighted_sensitivity_at_10pct": 0.6391304347826087,
+   "features": "expression_only",
+   "model": "ensemble"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+protein_class	n	method	pct_within10	ci_lo	ci_hi
+all proteins	7648	theoretical	62.9	61.1	64.5
+all proteins	7648	gradient boosting	79.9	78.4	81.1
+all proteins	7648	ensemble (deployed)	83.6	82.0	84.9
+signal peptide	515	theoretical	51.8	46.5	57.4
+signal peptide	515	gradient boosting	57.7	52.6	62.6
+signal peptide	515	ensemble (deployed)	59.6	54.2	65.2
+glycosylated (UniProt)	698	theoretical	51.3	46.8	55.5
+glycosylated (UniProt)	698	gradient boosting	56.6	51.5	61.9
+glycosylated (UniProt)	698	ensemble (deployed)	61.7	55.5	67.5
+propeptide	177	theoretical	57.6	45.1	69.1
+propeptide	177	gradient boosting	58.2	47.7	68.0
+propeptide	177	ensemble (deployed)	64.4	54.2	73.3
+transit peptide	470	theoretical	42.3	37.7	46.8
+transit peptide	470	gradient boosting	79.1	75.3	83.3
+transit peptide	470	ensemble (deployed)	85.5	82.2	88.8
+lipidated	321	theoretical	68.8	57.8	77.9
+lipidated	321	gradient boosting	76.6	69.4	82.2
+lipidated	321	ensemble (deployed)	84.1	77.5	89.3
+single-pass membrane	609	theoretical	48.6	43.7	53.4
+single-pass membrane	609	gradient boosting	67.7	63.5	71.6
+single-pass membrane	609	ensemble (deployed)	70.3	65.8	74.4
+multi-pass membrane	549	theoretical	33.2	28.2	37.7
+multi-pass membrane	549	gradient boosting	60.3	55.1	66.8
+multi-pass membrane	549	ensemble (deployed)	64.3	57.6	71.7
+secreted	278	theoretical	56.5	49.6	63.1
+secreted	278	gradient boosting	65.5	59.0	71.5
+secreted	278	ensemble (deployed)	66.2	59.4	73.1
+hydrophobic (GRAVY top 10%)	765	theoretical	43.1	39.0	47.7
+hydrophobic (GRAVY top 10%)	765	gradient boosting	69.7	63.8	75.4
+hydrophobic (GRAVY top 10%)	765	ensemble (deployed)	73.1	65.6	80.0
+acidic (pI < 5)	696	theoretical	48.9	44.4	53.2
+acidic (pI < 5)	696	gradient boosting	69.0	65.1	72.5
+acidic (pI < 5)	696	ensemble (deployed)	76.3	72.7	79.9
+disorder-promoting composition (top 10%)	765	theoretical	31.9	28.3	35.6
+disorder-promoting composition (top 10%)	765	gradient boosting	68.5	65.3	71.8
+disorder-promoting composition (top 10%)	765	ensemble (deployed)	75.6	72.4	78.8
+none of the above	4046	theoretical	75.7	74.1	77.2
+none of the above	4046	gradient boosting	86.8	85.7	87.8
+none of the above	4046	ensemble (deployed)	89.6	88.6	90.7

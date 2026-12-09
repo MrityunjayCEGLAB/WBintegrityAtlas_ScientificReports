@@ -1,0 +1,23 @@
+quantity	value
+source_ptm	UniProt reviewed human (REST, 30 Nov 2026); experimental evidence only (ECO:0000269, ECO:0007744)
+n_proteins	20652
+pct_any_experimental_ptm	43.35657563432113
+pct_with_phospho	31.648266511717992
+pct_with_N_glyc	5.723416618245206
+pct_with_O_glyc	1.157272903350765
+pct_with_lipid	1.4865388340112338
+pct_with_ubl	8.076699593259733
+shift_by_class	"[{""group"": ""no experimental N-glycosylation site"", ""n"": 7333, ""median_D_pct"": -0.8616445894065627, ""pct_heavier_gt10"": 19.337242601936453, ""pct_lighter_gt10"": 17.196236192554206}, {""group"": "">=1 experimental N-glycosylation site"", ""n"": 315, ""median_D_pct"": 3.940206937211155, ""pct_heavier_gt10"": 36.19047619047619, ""pct_lighter_gt10"": 15.238095238095239}, {""group"": "">=3 experimental N-glycosylation sites"", ""n"": 107, ""median_D_pct"": 6.398557890686418, ""pct_heavier_gt10"": 44.85981308411215, ""pct_lighter_gt10"": 7.476635514018691}, {""group"": "">=3 experimental O-glycosylation sites"", ""n"": 23, ""median_D_pct"": 8.733157224960886, ""pct_heavier_gt10"": 47.82608695652174, ""pct_lighter_gt10"": 13.043478260869565}, {""group"": "">=1 experimental lipidation"", ""n"": 174, ""median_D_pct"": 0.8158232345052419, ""pct_heavier_gt10"": 23.563218390804597, ""pct_lighter_gt10"": 6.321839080459771}, {""group"": "">=1 experimental ubiquitin/SUMO site"", ""n"": 1151, ""median_D_pct"": 4.209334333226589, ""pct_heavier_gt10"": 29.365768896611645, ""pct_lighter_gt10"": 5.386620330147697}, {""group"": "">=20 experimental phosphosites"", ""n"": 121, ""median_D_pct"": 6.287831568108859, ""pct_heavier_gt10"": 41.32231404958678, ""pct_lighter_gt10"": 13.223140495867769}, {""group"": ""no experimental PTM of these classes"", ""n"": 2861, ""median_D_pct"": -3.8142310719772365, ""pct_heavier_gt10"": 14.36560643131772, ""pct_lighter_gt10"": 25.76022369800769}]"
+source_isoforms	PeptideAtlas human build 607 (January 2026); detected = canonical or noncore-canonical with >=2 distinct peptides; possibly distinguished reported separately
+n_isoforms_possible	0
+n_isoform_entries_in_build	6261
+n_isoforms_detected	121
+n_genes_with_detected_isoform	112
+pct_isoform_entries_detected	1.9325986264175052
+n_detected_isoforms_mass_differs_gt10pct	72
+n_genes_detected_isoform_gt10pct	66
+levels.subsumed	5751
+levels.marginally distinguished	348
+levels.noncore-canonical	121
+levels.indistinguishable representative	37
+levels.weak	4

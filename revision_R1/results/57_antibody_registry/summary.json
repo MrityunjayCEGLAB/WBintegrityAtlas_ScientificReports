@@ -1,0 +1,69 @@
+{
+ "source": "antibodies_export.csv (409 MB; downloaded by the author, 2 Dec 2026)",
+ "n_records": 2668130,
+ "n_vendors": 4695,
+ "status_counts": {
+  "assigned": 1963453,
+  "no gene found": 498838,
+  "secondary or empty": 86948,
+  "ambiguous": 64031,
+  "non-human or tag target": 54860
+ },
+ "n_assigned_human_atlas": 1897340,
+ "n_assigned_orthologue_target": 66113,
+ "pct_records_assigned": 73.58910547836874,
+ "n_proteins_with_registry_antibody": 18903,
+ "pct_proteins_with_registry_antibody": 91.53108657757117,
+ "median_registry_antibodies": 47.0,
+ "spearman_vs_antibodypedia": 0.841200302366841,
+ "validation": {
+  "n_api_records": 3030,
+  "n_in_export": 3030,
+  "n_assigned": 2424,
+  "pct_assigned_correct": 95.37953795379538,
+  "pct_recovered": 76.3036303630363
+ },
+ "antibodypedia_zero": {
+  "n": 1712,
+  "with_registry": 400,
+  "with_registry_api_step51a": 394
+ },
+ "documented_sources": {
+  "n": 28,
+  "median_registry": 503.0,
+  "null_median_mean": 52.3015,
+  "perm_p": 0.0001999600079984003
+ },
+ "missing_proteins": {
+  "pct_pe1_with_registry": 96.52751728203205,
+  "pct_pe2_4_with_registry": 51.989211058664864,
+  "median_pe1": 54.0,
+  "median_pe2_4": 1.0
+ },
+ "antibody_listing_pools": [
+  {
+   "pool": "any antibody listing (HPA/Antibodypedia/CPTC; step 05)",
+   "n_candidates": 19295,
+   "pct_of_full_proteome": 93.429207824908,
+   "ECN_median": 875.2196550206436,
+   "ECN_median_change_vs_full_pct": -5.293857789437217,
+   "pct_proteins_in_high": 62.75200829230371
+  },
+  {
+   "pool": "Antibody Registry record",
+   "n_candidates": 18903,
+   "pct_of_full_proteome": 91.53108657757117,
+   "ECN_median": 825.554233946428,
+   "ECN_median_change_vs_full_pct": -10.66807488364907,
+   "pct_proteins_in_high": 62.714912976776176
+  },
+  {
+   "pool": "any antibody listing including the Antibody Registry",
+   "n_candidates": 19659,
+   "pct_of_full_proteome": 95.19174898314934,
+   "ECN_median": 889.2159322660997,
+   "ECN_median_change_vs_full_pct": -3.779342643870287,
+   "pct_proteins_in_high": 64.01139427234345
+  }
+ ]
+}

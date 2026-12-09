@@ -1,0 +1,7 @@
+check	sensitivity_on_230_claims	flag_rate_unselected_claims	LR_plus	n_claims_flagged	note
+A1 MW flag (high-priority neighbourhood)	0.7521739130434782	0.6732035638194848	1.1173053047668786	173	base = share of all human proteins in high-priority neighbourhoods; within a protein the flag does not depend on the cell line
+A2 expression nTPM < 0.5	0.34347826086956523	0.05548059063231126	6.190962586283777	79	base = same proteins in all other HPA cell lines, weighted to the claim mix
+A2 expression nTPM < 1	0.4	0.08730976869356101	4.581388840965966	92	base = same proteins in all other HPA cell lines, weighted to the claim mix
+A2 expression nTPM < 2	0.6739130434782609	0.10231033313029111	6.586949947861472	155	base = same proteins in all other HPA cell lines, weighted to the claim mix
+A2 expression nTPM < 5	0.7391304347826086	0.12356687014459147	5.981623018513918	170	base = same proteins in all other HPA cell lines, weighted to the claim mix
+A2 expression nTPM < 10	0.7695652173913043	0.1520609169162443	5.060900808688295	177	base = same proteins in all other HPA cell lines, weighted to the claim mix

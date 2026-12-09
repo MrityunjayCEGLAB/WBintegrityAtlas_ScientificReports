@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
 """
-Western Blot Integrity Atlas Generator
-======================================
+Western Blot Integrity Atlas generator.
 
-DEFENSIVE USE ONLY.
-This script clusters proteins by theoretical molecular weight to help reviewers,
-editors, research-integrity officers, and lab members audit western blot figures.
-It is NOT a guide for substituting one protein blot for another.
+For defensive use only: proteins are grouped by theoretical molecular weight to help
+reviewers, editors, research-integrity officers and lab members audit western blot
+figures. It is not a guide for substituting one protein blot for another.
 
-Requested updates implemented:
-1. Marker genes, signalling prefixes, and family patterns are no longer hard-coded.
-   They are supplied as separate TSV files at runtime.
-2. The same script can be used for human, cow, mouse, chicken, or any proteome FASTA.
-3. PDF tables wrap long text in the "Examples / audit families" and "Families" columns.
-   Dynamic row heights are used through ReportLab Paragraph objects.
-4. Bin-summary tables use wider columns and landscape A4 pages to avoid overlap.
-5. Optional malpractice case files can be supplied to map reported cases onto MW bins.
+- Marker genes, signalling prefixes and family patterns are read from separate TSV files.
+- Any proteome FASTA can be used (human, cow, mouse, chicken, ...).
+- PDF tables wrap long text in the "Examples / audit families" and "Families" columns
+  (ReportLab Paragraph objects, row heights follow the text).
+- Bin-summary tables are set on landscape A4 pages with wide columns.
+- Optional malpractice case files map reported cases onto MW bins.
 
 Typical command:
     python wb_integrity_atlas_externalized.py \
@@ -46,7 +42,7 @@ from typing import Iterable, Optional
 try:
     import pandas as pd
 except Exception as exc:
-    raise SystemExit("This script requires pandas: pip install pandas") from exc
+    raise SystemExit("pandas is required: pip install pandas") from exc
 
 try:
     from reportlab.lib import colors
@@ -62,7 +58,7 @@ try:
         PageBreak,
     )
 except Exception as exc:
-    raise SystemExit("This script requires reportlab: pip install reportlab") from exc
+    raise SystemExit("reportlab is required: pip install reportlab") from exc
 
 
 # Average amino-acid residue masses in Da, residue form inside a peptide chain.

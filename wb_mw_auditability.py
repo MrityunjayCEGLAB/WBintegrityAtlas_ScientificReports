@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-WB-IntegrityAtlas: molecular-weight auditability analysis
-=========================================================
+WB-IntegrityAtlas: molecular-weight auditability analysis.
 
 Reads the output folder produced by WB-IntegrityAtlas and quantifies how
 informative a protein's theoretical molecular weight is for protein identity.
@@ -59,11 +58,10 @@ query-specific outputs are written under:
             45.7_kDa/
                 ...
 
-Notes
------
-1. "Ambiguity" is NOT a misconduct score. It quantifies the number/density of
+Notes:
+1. "Ambiguity" is not a misconduct score. It quantifies the number/density of
    alternative proteome entries that are compatible with an apparent MW.
-2. The current implementation is proteome-informed, not tissue-specific.
+2. The analysis is proteome-informed, not tissue-specific.
 3. If all isoforms are present in the atlas, the results describe isoform-level
    ambiguity. If one canonical sequence per gene is present, they describe
    gene/canonical-protein-level ambiguity.
@@ -84,9 +82,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-# ---------------------------------------------------------------------------
 # Helpers
-# ---------------------------------------------------------------------------
 
 def norm_name(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", str(s).lower())
@@ -147,7 +143,7 @@ def save_figure(fig: plt.Figure, outbase: Path, dpi: int = 400) -> None:
 
 
 def empirical_percentile(values: np.ndarray) -> np.ndarray:
-    """Percentile rank in [0,1], average-rank behavior for ties."""
+    """Percentile rank in [0,1], average rank for ties."""
     s = pd.Series(values)
     return s.rank(method="average", pct=True).to_numpy(dtype=float)
 
@@ -221,9 +217,7 @@ def percentile_of_value(value: float, reference: np.ndarray) -> float:
 
 
 
-# ---------------------------------------------------------------------------
 # Audit-relevant annotation context inherited from the full-report output
-# ---------------------------------------------------------------------------
 
 CASE_PROTEINS = [
     {"case": "p38delta / beta-actin neighborhood", "gene": "ACTB", "display": "ACTB / beta-actin", "role": "marker/source neighborhood"},
@@ -236,9 +230,7 @@ CASE_PROTEINS = [
     {"case": "AP-1 / cell-cycle neighborhood", "gene": "CCNA2", "display": "CCNA2 / Cyclin A2", "role": "source/context neighborhood"},
     {"case": "HSP25 / HSP27 neighborhood", "gene": "HSPB1", "display": "HSPB1 / HSP27", "role": "HSP relabeling context"},
     {"case": "Loading-control context", "gene": "GAPDH", "display": "GAPDH", "role": "common marker"},
-    # -----------------------------------------------------------------------
     # Drosophila melanogaster documented protein-identity cases
-    # -----------------------------------------------------------------------
 
     {"case": "Drosophila dPKB / Akt western-blot reuse", "gene": "AKT", "display": "dPKB / Akt", "role": "reported dPKB western-blot case"},
 
@@ -251,9 +243,7 @@ CASE_PROTEINS = [
     {"case": "Drosophila H3K9me3 western-blot orientation error", "gene": "H3", "display": "H3 / H3K9me3", "role": "reported H3K9me3 blot presentation error"},
 
 
-    # -----------------------------------------------------------------------
     # Saccharomyces cerevisiae documented protein-identity cases
-    # -----------------------------------------------------------------------
 
     {"case": "Yeast Leu1p western-blot lane assembly", "gene": "LEU1", "display": "Leu1p", "role": "reported cut-and-reassembled western-blot case"},
 
@@ -291,7 +281,7 @@ def prepare_annotation_features(df: pd.DataFrame) -> tuple[dict[str, np.ndarray]
 
     The auditability script is assumed to run after the full-report script, so
     re-annotation is intentionally avoided. This prevents divergence between two
-    independently implemented marker/signaling/family matching pipelines.
+    independently implemented marker/signalling/family matching pipelines.
     """
     n = len(df)
 
@@ -372,7 +362,7 @@ def positive_context_percentile(values: np.ndarray) -> np.ndarray:
 
 
 def parse_context_weights(text: str) -> dict[str, float]:
-    """Parse ambiguity,marker,signaling,family weights and normalize to sum 1."""
+    """Parse ambiguity,marker,signaling,family weights and normalise them to sum 1."""
     try:
         vals = [float(x.strip()) for x in str(text).split(",")]
     except Exception as exc:
@@ -396,10 +386,10 @@ def augment_with_annotation_context(
     context_weights: dict[str, float],
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """
-    Add Gaussian-smoothed marker, signaling and family context without changing
+    Add Gaussian-smoothed marker, signalling and family context without changing
     the identity entropy itself. The identity entropy remains a property of the
     proteome MW candidate distribution; annotations are separate audit-context
-    layers and are combined only after rank normalization.
+    layers and are combined only after rank normalisation.
     """
     protein_df = protein_df.copy()
     grid_df = grid_df.copy()
@@ -433,8 +423,8 @@ def augment_with_annotation_context(
     grid_df["contextual_audit_burden_score_0_100"] = 100.0 * grid_df["contextual_audit_burden_index"]
     grid_df["contextual_auditability_score_0_100"] = 100.0 * grid_df["contextual_auditability_index"]
 
-    # Rank-based priority categories chosen to mirror the interpretation of
-    # high-documentation regions without reusing the old raw-score thresholds.
+    # Rank-based priority categories that follow the interpretation of
+    # high-documentation regions; no thresholds on the raw score are used.
     grid_df["contextual_priority"] = np.where(
         grid_df["contextual_audit_burden_index"] >= grid_df["contextual_audit_burden_index"].quantile(0.90),
         "high",
@@ -445,7 +435,7 @@ def augment_with_annotation_context(
         ),
     )
 
-    # Map protein-centered annotation masses to percentiles using the continuous
+    # Map protein-centred annotation masses to percentiles using the continuous
     # grid as the reference distribution, which keeps query and protein scores on
     # the same interpretation scale.
     for mass_col, pct_col in [
@@ -498,7 +488,7 @@ def build_family_profiles(
 
 
 def merge_legacy_bin_context(atlas_dir: Path, grid_df: pd.DataFrame) -> pd.DataFrame:
-    """Create a comparison table with the original full-report 2 kDa bin metrics."""
+    """Comparison table with the 2 kDa bin metrics of the full report."""
     path = atlas_dir / "mw_bin_summary.csv"
     if not path.exists():
         return pd.DataFrame()
@@ -522,9 +512,7 @@ def merge_legacy_bin_context(atlas_dir: Path, grid_df: pd.DataFrame) -> pd.DataF
             legacy[f"gaussian_{col}"] = np.interp(legacy["bin_center_kda"], x, grid_df[col].to_numpy(dtype=float))
     return legacy
 
-# ---------------------------------------------------------------------------
 # Core molecular-weight calculations
-# ---------------------------------------------------------------------------
 
 def hard_window_counts(masses: np.ndarray, tolerance: float) -> np.ndarray:
     """
@@ -570,7 +558,7 @@ def gaussian_metrics_for_centers(
     cutoff_sigma: float = 4.0,
 ):
     """
-    For each center m:
+    For each centre m:
         a(m) = sum_j exp(-(M_j-m)^2/(2 sigma^2))
         p_j(m) = w_j / sum_k w_k
         H(m) = -sum_j p_j log p_j
@@ -578,7 +566,7 @@ def gaussian_metrics_for_centers(
         D(m) = 1 / N_eff(m)
 
     Only proteins within cutoff_sigma*sigma are evaluated. Tail omission at
-    cutoff=4 sigma is negligible for practical visualization.
+    cutoff=4 sigma is negligible for plotting.
     """
     masses_sorted = np.sort(masses)
     cutoff = cutoff_sigma * sigma
@@ -641,9 +629,7 @@ def gaussian_self_excluded_ambiguity(
     return np.maximum(a_total - 1.0, 0.0)
 
 
-# ---------------------------------------------------------------------------
 # Aggregation
-# ---------------------------------------------------------------------------
 
 def build_bin_table(
     protein_df: pd.DataFrame,
@@ -756,9 +742,7 @@ def build_grid_table(
 
 
 
-# ---------------------------------------------------------------------------
 # Query-MW analysis
-# ---------------------------------------------------------------------------
 
 def analyze_query_mw(
     query_mw: float,
@@ -773,15 +757,15 @@ def analyze_query_mw(
     protein_name_col: Optional[str] = None,
 ):
     """
-    Analyze an observed/claimed western-blot band centered at query_mw.
+    Analyse an observed/claimed western-blot band centred at query_mw.
 
-    Unlike protein-centered metrics, the query is an arbitrary observed MW and
+    Unlike protein-centred metrics, the query is an arbitrary observed MW and
     does not have to equal the theoretical MW of any atlas protein.
 
     Gaussian compatibility:
         w_j(q) = exp(-(M_j-q)^2 / (2 sigma^2))
 
-    Normalized compatibility:
+    Normalised compatibility:
         p_j(q) = w_j(q) / sum_k w_k(q)
 
     Entropy:
@@ -838,8 +822,8 @@ def analyze_query_mw(
 
     candidate = protein_df.copy()
 
-    # Use paper-friendly names for query-specific fields while keeping all
-    # original atlas annotations in the table.
+    # Descriptive names for the query-specific fields; all atlas annotations
+    # are kept in the table.
     candidate.insert(0, "query_mw_kda", query_mw)
     candidate["mw_difference_kda"] = candidate[mw_col].to_numpy(dtype=float) - query_mw
     candidate["absolute_mw_difference_kda"] = np.abs(candidate["mw_difference_kda"])
@@ -906,7 +890,7 @@ def make_query_local_landscape(
     step_kda: float,
 ) -> pd.DataFrame:
     """
-    Build a dense local query-centered MW landscape for plotting/export.
+    Build a dense local query-centred MW landscape for plotting/export.
     """
     lo = max(0.0, query_mw - half_width_kda)
     hi = query_mw + half_width_kda
@@ -996,7 +980,7 @@ def make_query_figures(
     ax.legend(frameon=False)
     save_figure(fig, out_dir / "Figure_query_gaussian_compatibility", dpi)
 
-    # Figure 2: top normalized candidate proteins.
+    # Figure 2: top normalised candidate proteins.
     top = candidate_df.head(top_n).copy()
     if len(top):
         label_col = None
@@ -1108,7 +1092,7 @@ def write_query_outputs(
             index=False,
         )
 
-        # Human-readable Metric / Value table requested for each observed band.
+        # Metric / Value table for each observed band, for reading by eye.
         summary_long = pd.DataFrame(
             [
                 ("Query MW", f"{summary['query_mw_kda']:.6g} kDa"),
@@ -1263,7 +1247,7 @@ def make_context_figures(
             family_profile_df["family"].isin(fams) & (family_profile_df["mw_kda"] <= max_plot_mw)
         ].copy()
         pivot = fp.pivot(index="family", columns="mw_kda", values="gaussian_family_mass").reindex(fams)
-        # Normalize within family to emphasize location rather than family size.
+        # Normalise within family to emphasise location rather than family size.
         mat = pivot.to_numpy(dtype=float)
         denom = np.nanmax(mat, axis=1, keepdims=True)
         denom[~np.isfinite(denom) | (denom == 0)] = 1.0
@@ -1280,7 +1264,7 @@ def make_context_figures(
         fig.tight_layout()
         save_figure(fig, fig_dir / "Figure_family_context_heatmap", dpi)
 
-    # 13. Legacy 2-kDa implementation versus Gaussian representation.
+    # 13. Fixed 2-kDa bins versus the Gaussian representation.
     if not legacy_context_df.empty and "protein_count" in legacy_context_df.columns:
         leg = legacy_context_df[legacy_context_df["bin_center_kda"] <= max_plot_mw].copy()
         fig, axes = plt.subplots(2, 2, figsize=(11.5, 8.2), sharex=True)
@@ -1357,7 +1341,7 @@ def generate_case_mapping_outputs(
     dpi: int,
     mode: str,
 ) -> None:
-    """Integrate the uploaded Figure-6 case map in both legacy-bin and Gaussian forms."""
+    """Figure 6 case map, drawn on 2 kDa bins and on the Gaussian landscape."""
     if mode == "off" or gene_col is None:
         return
     work = protein_df.copy()
@@ -1391,8 +1375,8 @@ def generate_case_mapping_outputs(
     xmax = float(cases["mw_kda"].max()) + 8.0
     g = grid_df[(grid_df["mw_kda"] >= xmin) & (grid_df["mw_kda"] <= xmax)].copy()
 
-    # Recreate the original 2-kDa-background idea, but with labels placed using
-    # a deterministic vertical ladder rather than fixed hard-coded pixel offsets.
+    # 2-kDa bin background, with labels placed on a deterministic vertical
+    # ladder rather than at fixed pixel offsets.
     if not legacy_context_df.empty and "protein_count" in legacy_context_df.columns:
         leg = legacy_context_df[(legacy_context_df["bin_center_kda"] >= xmin) & (legacy_context_df["bin_center_kda"] <= xmax)].copy()
     else:
@@ -1433,7 +1417,7 @@ def generate_case_mapping_outputs(
     _publication_axes(ax, xgrid=False, ygrid=True)
     save_figure(fig, out_dir / "Figure6_case_mapping_gaussian", dpi)
 
-    # Side-by-side main manuscript version.
+    # Side-by-side version for the main text.
     fig, axes = plt.subplots(1, 2, figsize=(15.5, 6.5), sharex=True)
     axes[0].bar(leg["bin_center_kda"] - 1.0, leg["protein_count"], width=1.9, align="edge", alpha=0.24)
     for _, row in cases.iterrows():
@@ -1562,9 +1546,7 @@ def add_query_annotation_outputs(
     if combined:
         pd.DataFrame(combined).to_csv(query_root / "query_mw_annotation_context_all.tsv", sep="\t", index=False)
 
-# ---------------------------------------------------------------------------
 # Figures
-# ---------------------------------------------------------------------------
 
 def make_figures(
     protein_df: pd.DataFrame,
@@ -1654,7 +1636,7 @@ def make_figures(
     ax.grid(alpha=0.2)
     save_figure(fig, fig_dir / "Figure_auditability_landscape", dpi)
 
-    # 7. Nearest-neighbor gap
+    # 7. Nearest-neighbour gap
     fig, ax = plt.subplots(figsize=(9.5, 5.5))
     ax.scatter(
         plot_proteins[mw_col],
@@ -1713,9 +1695,7 @@ def make_figures(
     save_figure(fig, fig_dir / "Figure_summary_multipanel", dpi)
 
 
-# ---------------------------------------------------------------------------
 # Main
-# ---------------------------------------------------------------------------
 
 def parse_args():
     p = argparse.ArgumentParser(
@@ -1868,7 +1848,7 @@ def main():
     df["mw_window_count"] = hard_window_counts(masses, args.tolerance_kda)
     df["mw_window_alternative_count"] = np.maximum(df["mw_window_count"] - 1, 0)
 
-    # Nearest-neighbor MW distance.
+    # Nearest-neighbour MW distance.
     df["mw_nearest_neighbor_gap_kda"] = nearest_neighbor_gap(masses)
 
     # Gaussian ambiguity excluding the target itself.
@@ -1878,7 +1858,7 @@ def main():
         cutoff_sigma=args.kernel_cutoff_sigma,
     )
 
-    # Information-theoretic identity metrics centered at each protein MW.
+    # Information-theoretic identity metrics centred at each protein MW.
     total_a, entropy, neff, discr = gaussian_metrics_for_centers(
         centers=masses,
         masses=masses,
@@ -1935,7 +1915,7 @@ def main():
         max_mw=max_mw,
     )
 
-    # Recover marker, signaling and family annotations created by the preceding
+    # Recover marker, signalling and family annotations created by the preceding
     # wb_integrity_atlas_full_report.py run and smooth them on the same MW axis.
     annotation_features, family_lists, family_counts = prepare_annotation_features(df)
     # Internal numeric copies are retained in the auditability TSV because they make
@@ -2134,7 +2114,7 @@ Interpretation:
     (out_dir / "analysis_parameters.txt").write_text(parameter_text)
 
     print(f"Done. Results written to: {out_dir}")
-    print(f"Proteins analyzed: {len(df)}")
+    print(f"Proteins analysed: {len(df)}")
     print(f"MW column used: {mw_col}")
     if query_mws:
         print("Query MW values: " + ", ".join(f"{q:g} kDa" for q in query_mws))

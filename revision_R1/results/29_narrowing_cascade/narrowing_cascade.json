@@ -1,0 +1,56 @@
+{
+ "L0 theoretical-mass flag (submitted)": {
+  "sens": 0.7521739130434782,
+  "ref": 0.6732035638194848,
+  "lit": 0.6245009169950291,
+  "LR": 1.1173053047668786
+ },
+ "L1 gel-mass flag (apparent atlas)": {
+  "sens": 0.7521739130434782,
+  "ref": 0.510265349602944,
+  "lit": 0.4828049944430984,
+  "LR": 1.4740838538787164
+ },
+ "L1b gel-mass flag (ladder-calibrated scale)": {
+  "sens": 0.7521739130434782,
+  "ref": 0.4938020530699206,
+  "lit": 0.43050701372860417,
+  "LR": 1.5232296187658279
+ },
+ "L2 sample check alone (RNA < 1 nTPM in the line)": {
+  "sens": 0.4,
+  "ref": 0.08730976869356101,
+  "lit": 0.2986217808671615,
+  "LR": 4.581388840965966
+ },
+ "L3 gel-mass flag AND sample check": {
+  "sens": 0.15217391304347827,
+  "ref": 0.047143793589826566,
+  "lit": 0.15142464538385098,
+  "LR": 3.22786737035767
+ },
+ "L3b ladder-scale flag AND sample check": {
+  "sens": 0.15217391304347827,
+  "ref": 0.047143793589826566,
+  "lit": 0.14276311762995833,
+  "LR": 3.22786737035767
+ },
+ "L3t theoretical flag AND sample check": {
+  "sens": 0.15217391304347827,
+  "ref": 0.047143793589826566,
+  "lit": 0.20150081438686443,
+  "LR": 3.22786737035767
+ },
+ "L4 claim model, top 10% flagged (held-out proteins)": {
+  "sens": 0.6,
+  "ref": 0.1,
+  "lit": NaN,
+  "LR": 5.999999999999999
+ },
+ "L4n neural expected-expression check (label-free)": {
+  "sens": 0.7434782608695653,
+  "ref": 0.10004154549231409,
+  "lit": 0.08920168711217512,
+  "LR": 7.431695074389715
+ }
+}

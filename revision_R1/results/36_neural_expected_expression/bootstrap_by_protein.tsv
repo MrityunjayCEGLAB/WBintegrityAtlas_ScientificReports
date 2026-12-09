@@ -1,0 +1,8 @@
+score	claim_weighted_sensitivity_at_10pct	ci95_lo	ci95_hi	pct_bootstrap_gt0
+neural residual (label-free)	0.7434782608695653	0.39862638055373445	0.9803940716911764	
+RNA level (label-free)	0.6869565217391305	0.2814324476047904	0.9739805889782621	
+trained logistic (expression; held-out protein)	0.6	0.274346932638332	0.9612151856763925	
+trained neural network (expression; held-out protein)	0.691304347826087	0.16662371134020618	0.9543939049997162	
+difference: neural residual minus RNA level (label-free)	0.05652173913043479	-0.035378387689480914	0.5387302970017303	63.800000000000004
+difference: neural residual minus trained logistic (expression; held-out protein)	0.14347826086956528	0.0	0.4142543171114597	81.55
+difference: neural residual minus trained neural network (expression; held-out protein)	0.05217391304347829	0.0	0.5739449061510624	88.05

@@ -1,0 +1,74 @@
+[
+ {
+  "key": "human_apparent",
+  "species": "Homo sapiens",
+  "label": "Human - gel (apparent) mass [default]",
+  "description": "Apparent (gel) mass: measured on SDS-PAGE (PUMBA) where available, otherwise predicted - default",
+  "n": 20652,
+  "file": "data/human_apparent.json",
+  "bytes": 7569257
+ },
+ {
+  "key": "human",
+  "species": "Homo sapiens",
+  "label": "Human - theoretical mass (manuscript tables)",
+  "description": "Reference proteome as analysed in the manuscript",
+  "n": 20652,
+  "file": "data/human.json",
+  "bytes": 7357742
+ },
+ {
+  "key": "chicken",
+  "species": "Gallus gallus",
+  "label": "Gallus gallus - theoretical mass",
+  "description": "Reference proteome as analysed in the manuscript",
+  "n": 18372,
+  "file": "data/chicken.json",
+  "bytes": 1440865
+ },
+ {
+  "key": "cow",
+  "species": "Bos taurus",
+  "label": "Bos taurus - theoretical mass",
+  "description": "Reference proteome as analysed in the manuscript",
+  "n": 22714,
+  "file": "data/cow.json",
+  "bytes": 1762864
+ },
+ {
+  "key": "fruitfly",
+  "species": "Drosophila melanogaster",
+  "label": "Drosophila melanogaster - theoretical mass",
+  "description": "Reference proteome as analysed in the manuscript",
+  "n": 13817,
+  "file": "data/fruitfly.json",
+  "bytes": 1055855
+ },
+ {
+  "key": "mouse",
+  "species": "Mus musculus",
+  "label": "Mus musculus - theoretical mass",
+  "description": "Reference proteome as analysed in the manuscript",
+  "n": 21853,
+  "file": "data/mouse.json",
+  "bytes": 2033015
+ },
+ {
+  "key": "yeast",
+  "species": "Saccharomyces cerevisiae",
+  "label": "Saccharomyces cerevisiae - theoretical mass",
+  "description": "Reference proteome as analysed in the manuscript",
+  "n": 6066,
+  "file": "data/yeast.json",
+  "bytes": 476381
+ },
+ {
+  "key": "mouse_swissprot",
+  "species": "Mus musculus",
+  "label": "Mouse - Swiss-Prot only",
+  "description": "Mouse, Swiss-Prot (reviewed) entries only (sensitivity analysis)",
+  "n": 17202,
+  "file": "data/mouse_swissprot.json",
+  "bytes": 1621263
+ }
+]

@@ -1,0 +1,21 @@
+family	regex	category	note
+Actin_tubulin	\b(Act5C|Act42A|alphaTub\w+|betaTub\w+|actin|tubulin)\b	cytoskeleton; loading_controls	Common cytoskeletal/loading-control proteins.
+GAPDH_metabolic_controls	\b(Gapdh[12]|glyceraldehyde-3-phosphate dehydrogenase|enolase|pyruvate kinase|alcohol dehydrogenase)\b	loading_controls; metabolism	Abundant metabolic audit family.
+Heat_shock_chaperones	\b(Hsp\w+|Hsc\w+|heat shock|Hsp70|Hsp90|chaperone)\b	stress; chaperone	Heat-shock/chaperone audit family.
+Histones	\b(histone|H3|H4|H2A|H2B)\b	nuclear; chromatin	Histone proteins, including common histone WB targets.
+Ribosomal_proteins	\b(RpL\w+|RpS\w+|ribosomal protein)\b	ribosome	Abundant ribosomal proteins.
+Ubiquitin_proteasome	\b(ubiquitin|proteasome|E3 ubiquitin|ubiquitin-conjugating|deubiquitin)\b	proteostasis	Ubiquitin-proteasome system.
+Autophagy	\b(Atg\d+[a-z]?|Ref\(2\)P|autophagy|sequestosome)\b	autophagy; proteostasis	Core autophagy and p62/Ref(2)P audit family.
+Insulin_PI3K_AKT_TOR	\b(Akt1|S6k|Tor|InR|chico|Pi3K92E|Pten|foxo|insulin receptor|phosphatidylinositol 3-kinase|protein kinase B|S6 kinase|target of rapamycin)\b	signaling; insulin; TOR	Insulin/PI3K/Akt/TOR pathway proteins.
+RAS_ERK_MAPK	\b(Ras85D|Raf|Dsor1|rolled|ERK|MAP kinase|mitogen-activated protein kinase)\b	signaling; MAPK	Ras-Raf-MEK-ERK signaling family.
+JNK_MAPK	\b(bsk|hep|Jra|kay|JNK|Jun-related|Kayak)\b	signaling; JNK	JNK pathway proteins.
+JAK_STAT	\b(hop|Stat92E|dome|JAK|STAT|Domeless|Hopscotch)\b	signaling; JAK_STAT	JAK/STAT signaling family.
+Wnt_Wingless	\b(wg|arm|pan|sgg|Wingless|Armadillo|Pangolin|Wnt|beta-catenin|GSK3)\b	signaling; Wnt	Wingless/Wnt signaling family.
+Hedgehog	\b(hh|ptc|smo|ci|Hedgehog|Patched|Smoothened|Cubitus interruptus)\b	signaling; Hedgehog	Hedgehog pathway proteins.
+BMP_TGFbeta	\b(dpp|Mad|Med|brk|Decapentaplegic|Mothers against dpp|Medea|Brinker|BMP|TGF-beta|SMAD)\b	signaling; BMP_TGFbeta	Dpp/BMP-SMAD signaling family.
+Notch	\b(Notch|Delta|Serrate|Suppressor of Hairless|Su\(H\))\b	signaling; Notch	Notch pathway proteins.
+Toll_Imd_NFkB	\b(Toll|Myd88|Pelle|imd|Relish|Tak1|NF-kB|immune deficiency)\b	innate_immunity; signaling	Toll and Imd innate-immune signaling.
+Apoptosis	\b(caspase|Dronc|Drice|Dcp-1|Diap1|reaper|hid|grim|apoptosis)\b	apoptosis	Core Drosophila apoptosis proteins.
+Protein_kinases	\b(protein kinase|serine/threonine-protein kinase|tyrosine-protein kinase|cyclin-dependent kinase)\b	kinase	Broad kinase-family audit annotation.
+Protein_phosphatases	\b(protein phosphatase|serine/threonine-protein phosphatase|tyrosine-protein phosphatase)\b	phosphatase	Broad phosphatase-family audit annotation.
+Mitochondrial_membrane	\b(porin|VDAC|ATP synthase|cytochrome c oxidase|NADH dehydrogenase|mitochondrial.*membrane)\b	mitochondria	Common mitochondrial membrane/respiratory audit family.

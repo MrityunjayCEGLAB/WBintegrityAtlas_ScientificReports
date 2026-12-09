@@ -1,0 +1,9 @@
+species	variant	n_markers	n_signalling	n_family_tagged	spearman_bin_score_vs_reference	jaccard_high_vs_reference	n_high	pct_proteins_in_high	top_bin	top_score
+human	reference	33	467	1632	0.9999999999999998	1.0	29	67.32035638194849	48-50	75.0
+human	family matching restricted to gene symbols	33	467	480	0.9662085269599645	0.9	28	63.67906256052682	48-50	72.75
+human	stricter signalling prefixes (RB, REL, RAS, RHO, PRK, SRC removed)	33	280	1632	0.9980438048259576	0.9655172413793104	28	66.10497772612823	48-50	69.0
+human	extended marker panel (+40 genes)	73	467	1632	0.999212532633354	0.9655172413793104	28	65.52392020143327	48-50	85.0
+mouse	reference	33	473	1644	1.0	1.0	27	66.4622706264586	22-24	68.75
+mouse	family matching restricted to gene symbols	33	473	500	0.9792971423480883	1.0	27	66.4622706264586	22-24	66.5
+mouse	stricter signalling prefixes (RB, REL, RAS, RHO, PRK, SRC removed)	33	264	1644	0.9903799773533863	1.0	27	66.4622706264586	34-36	56.75
+mouse	extended marker panel (+40 genes)	73	473	1644	0.9990082673475507	0.8620689655172413	27	67.1303711160939	22-24	83.75

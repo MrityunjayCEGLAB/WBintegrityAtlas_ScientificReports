@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WB-IntegrityAtlas Explorer</title>
+<meta name="description" content="Explore theoretical molecular-weight neighbourhoods to decide where a western-blot identity claim needs more supporting evidence.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <h1>WB-IntegrityAtlas Explorer</h1>
+  <div class="dsrow">
+    <label for="dataset">Species / dataset</label>
+    <select id="dataset"></select>
+    <span id="dsinfo" class="muted" aria-live="polite"></span>
+  </div>
+</header>
+<div class="banner" role="note"><strong>Evidence-prioritisation aid - not a misconduct detector.</strong></div>
+
+<div id="fileWarn" class="warn" hidden>
+  <h2>Data could not be loaded</h2>
+  <p id="fileWarnMsg"></p>
+  <p>This page reads its data files with <code>fetch()</code>, which browsers block when a page is opened directly from disk (<code>file://</code>). To run it locally:</p>
+  <ol>
+    <li>Open a terminal and go to this <code>explorer</code> folder.</li>
+    <li>Run: <code>python3 serve.py --host 0.0.0.0 --port 8000</code> (or <code>python3 -m http.server 8000</code>)</li>
+    <li>Open <a href="http://localhost:8000/">http://localhost:8000/</a> in your browser (on a remote server, use its address or an SSH tunnel).</li>
+  </ol>
+  <p>When hosted on GitHub Pages no extra step is needed.</p>
+</div>
+
+<nav role="tablist" aria-label="Explorer sections" class="tabs" id="tabs">
+  <button role="tab" id="tab-lookup" aria-controls="panel-lookup" aria-selected="true">Look up a protein</button>
+  <button role="tab" id="tab-query" aria-controls="panel-query" aria-selected="false" tabindex="-1">Check a band (MW query)</button>
+  <button role="tab" id="tab-sample" aria-controls="panel-sample" aria-selected="false" tabindex="-1">Sample check (cell line)</button>
+  <button role="tab" id="tab-bins" aria-controls="panel-bins" aria-selected="false" tabindex="-1">Neighbourhoods</button>
+  <button role="tab" id="tab-about" aria-controls="panel-about" aria-selected="false" tabindex="-1">About &amp; limitations</button>
+</nav>
+
+<main id="main">
+<section id="panel-lookup" role="tabpanel" aria-labelledby="tab-lookup">
+  <div class="banner small">Evidence-prioritisation aid - not a misconduct detector.</div>
+  <form id="lookupForm" class="row" autocomplete="off">
+    <label for="lookupQ">Gene symbol, UniProt accession or protein name</label>
+    <input id="lookupQ" type="search" placeholder="e.g. GAPDH, P04406, actin" spellcheck="false">
+    <button type="submit">Search</button>
+  </form>
+  <p id="lookupStatus" class="muted" aria-live="polite"></p>
+  <div id="lookupDetail" class="card" hidden tabindex="-1"></div>
+  <div class="actions"><button type="button" id="lookupCsv" hidden>Download CSV</button></div>
+  <div class="tablewrap"><table id="lookupTable" hidden></table></div>
+</section>
+
+<section id="panel-query" role="tabpanel" aria-labelledby="tab-query" hidden>
+  <div class="banner small">Evidence-prioritisation aid - not a misconduct detector.</div>
+  <div class="grid">
+    <div>
+      <label for="qMw">Observed or claimed MW (kDa)</label>
+      <input id="qMw" type="number" step="0.01" min="0" inputmode="decimal" value="45.7">
+    </div>
+    <div>
+      <label for="qSigma">Sigma (kDa)</label>
+      <input id="qSigma" type="number" step="0.1" min="0.05" value="1">
+    </div>
+    <div>
+      <label for="qDelta">Hard window delta (kDa)</label>
+      <input id="qDelta" type="number" step="0.1" min="0" value="2">
+    </div>
+  </div>
+  <div class="claimed">
+    <label for="qClaim">Claimed protein (optional; fills in its MW unless a band mass was typed or taken from the ladder, in which case the band is tested against this protein)</label>
+    <input id="qClaim" type="search" placeholder="gene, accession or name" autocomplete="off" spellcheck="false">
+    <div id="qClaimHits" class="chips" role="listbox" aria-label="Matching proteins"></div>
+  </div>
+  <details class="card" id="ladder"><summary><b>Estimate the band mass from the ladder</b> (uncropped blot)</summary>
+    <p class="muted">Enter each marker band as "kDa distance" on its own line (distance from the top of the gel, in mm, pixels or Rf), then the distance of the band of interest.</p>
+    <label for="lPairs">Ladder bands (kDa distance)</label>
+    <textarea id="lPairs" rows="6" spellcheck="false" placeholder="250 8&#10;150 15&#10;100 22&#10;75 28&#10;50 37&#10;37 45&#10;25 56&#10;20 62"></textarea>
+    <label for="lBand">Band of interest: distance</label>
+    <input id="lBand" type="number" step="any" inputmode="decimal">
+    <details id="lImg"><summary>Measure the positions on a blot image (optional)</summary>
+      <p class="muted">Load an image of the uncropped blot or gel. It is displayed only in this browser and is not uploaded anywhere. Type the marker masses from top to bottom, click the centre of each marker band in the same order, then click the band of interest; the distances (pixels from the top of the image) are entered above.</p>
+      <label for="lImgFile">Blot or gel image (PNG, JPEG, GIF or WebP)</label>
+      <input id="lImgFile" type="file" accept="image/*">
+      <label for="lImgKda">Marker masses, top to bottom (kDa)</label>
+      <input id="lImgKda" type="text" spellcheck="false" placeholder="e.g. 250, 150, 100, 75, 50, 37, 25, 20">
+      <div class="actions">
+        <button type="button" id="lImgMk" aria-pressed="true">Click marker bands</button>
+        <button type="button" id="lImgBd" aria-pressed="false">Click the band of interest</button>
+        <button type="button" id="lImgUndo">Undo last click</button>
+        <button type="button" id="lImgClr">Clear marks</button>
+      </div>
+      <p id="lImgStatus" class="muted" aria-live="polite">No image loaded.</p>
+      <canvas id="lImgCanvas" role="img" aria-label="Blot image with the marked positions" hidden></canvas>
+    </details>
+    <div class="actions"><button type="button" id="lRun">Estimate mass</button></div>
+    <div id="lOut" hidden></div>
+  </details>
+  <div class="actions"><button type="button" id="qRun">Check band</button></div>
+  <div id="qOut" hidden>
+    <div class="stats" id="qStats"></div>
+    <div class="interp" id="qInterp"></div>
+    <h2>ECN landscape</h2>
+    <div class="grid zoom">
+      <div><label for="zLo">Chart from (kDa)</label><input id="zLo" type="number" value="0" min="0" step="1"></div>
+      <div><label for="zHi">Chart to (kDa)</label><input id="zHi" type="number" value="150" min="1" step="1"></div>
+      <div class="zbtn"><button type="button" id="zReset">Reset 0-150</button></div>
+    </div>
+    <canvas id="chart" role="img" aria-label="Line chart of effective candidate number versus molecular weight"></canvas>
+    <p class="muted" id="chartCaption"></p>
+    <h2>Closest proteins by mass (gel mass in the default human dataset)</h2>
+    <div class="actions"><button type="button" id="qCsv">Download CSV</button></div>
+    <div class="tablewrap"><table id="qTable"></table></div>
+  </div>
+</section>
+
+<section id="panel-sample" role="tabpanel" aria-labelledby="tab-sample" hidden>
+  <div class="banner small">Evidence-prioritisation aid - not a misconduct detector. Human cell lines only.</div>
+  <p class="muted">Is the claimed protein expressed in the cell line used, and which expressed proteins could produce a band at that mass? Uses Human Protein Atlas cell-line RNA (1,206 lines).</p>
+  <div class="claimed">
+    <label for="sClaim">Claimed protein (gene, accession or name)</label>
+    <input id="sClaim" type="search" placeholder="e.g. CASP3" autocomplete="off" spellcheck="false">
+    <div id="sClaimHits" class="chips" role="listbox" aria-label="Matching proteins"></div>
+  </div>
+  <div class="grid">
+    <div><label for="sLineFilter">Cell line (type to filter)</label><input id="sLineFilter" type="search" placeholder="e.g. MCF, HeLa, Jurkat" autocomplete="off" spellcheck="false"><select id="sLine" aria-label="Cell line"></select></div>
+    <div><label for="sMw">Band mass (kDa; defaults to where the protein runs on SDS-PAGE)</label><input id="sMw" type="number" step="0.01" min="0" inputmode="decimal"></div>
+    <div><label for="sSigma">Sigma (kDa)</label><input id="sSigma" type="number" step="0.1" min="0.05" value="1"></div>
+  </div>
+  <div class="actions"><button type="button" id="sRun">Check claim</button></div>
+  <p id="sStatus" class="muted" aria-live="polite"></p>
+  <div id="sOut" hidden></div>
+</section>
+
+<section id="panel-bins" role="tabpanel" aria-labelledby="tab-bins" hidden>
+  <div class="banner small">Evidence-prioritisation aid - not a misconduct detector.</div>
+  <div class="grid">
+    <div><label for="fPrio">Priority</label>
+      <select id="fPrio"><option value="">All</option><option value="high">High</option><option value="elevated">Elevated</option><option value="routine">Routine</option></select></div>
+    <div><label for="fLo">From (kDa)</label><input id="fLo" type="number" min="0" step="2"></div>
+    <div><label for="fHi">To (kDa)</label><input id="fHi" type="number" min="0" step="2"></div>
+  </div>
+  <div class="actions"><button type="button" id="binsCsv">Download CSV</button> <span id="binsCount" class="muted" aria-live="polite"></span></div>
+  <p class="muted">Click a column heading to sort.</p>
+  <div class="tablewrap"><table id="binsTable"></table></div>
+</section>
+
+<section id="panel-about" role="tabpanel" aria-labelledby="tab-about" hidden>
+  <div class="banner small">Evidence-prioritisation aid - not a misconduct detector.</div>
+  <div class="prose" id="aboutText"></div>
+</section>
+</main>
+<footer class="muted">WB-IntegrityAtlas Explorer. Static page: no tracking, no external requests.</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+gene	accession	cell_line	observed_nTPM	expected_nTPM	observed_over_expected	implausibility_score	flag_score	flag_ratio	expression_flag	cellosaurus_truncating	cellosaurus_biallelic	deployed_check	documented_claims	cellosaurus_variants
+ATG5	Q9H1Y0	DU145	11.9	6.3	1.76	0.176	False	False	False	False	False	False	1	none recorded
+BAX	Q07812	JURKAT	68.8	102.1	0.68	0.179	False	False	False	True	True	True	47	p.Glu41Argfs*19 (c.121delG) (Heterozygous); p.Glu41Glyfs*33 (c.121dupG) (Heterozygous)
+CASP3	P42574	MCF-7	1.3	21.6	0.1	0.975	True	True	True	False	False	True	49	none recorded
+CDH1	P12830	SK-BR-3	0.2	132.7	0.01	0.788	True	True	True	True	True	True	22	gene deletion (Homozygous)
+CDKN2A	P42771	A-375	3.6	12.5	0.34	0.563	False	True	True	True	True	True	1	p.Glu61Ter (c.181G>T) (p.Gly75Val, c.224G>T) (Homozygous); p.Glu69Ter (c.205G>T) (p.Gly83Val, c.248G>T) (Homozygous)
+CDKN2A	P42771	BxPC-3	0.4	10.8	0.12	0.856	True	True	True	True	True	True	1	gene deletion (Homozygous)
+CDKN2A	P42771	JURKAT	0.1	8.5	0.11	0.898	True	True	True	False	False	True	5	none recorded
+CDKN2A	P42771	MCF-10A	0.2	33.9	0.03	0.885	True	True	True	True	True	True	4	gene deletion (Homozygous)
+CDKN2A	P42771	MCF-7	1.0	32.4	0.06	0.773	True	True	True	True	True	True	10	gene deletion (Homozygous)
+CDKN2A	P42771	MDA-MB-231	0.9	18.0	0.1	0.784	True	True	True	True	True	True	11	gene deletion (Homozygous)
+CDKN2A	P42771	MG-63	0.4	11.9	0.11	0.856	True	True	True	True	True	True	4	gene deletion (Homozygous)
+CDKN2A	P42771	PANC-1	0.4	12.5	0.11	0.856	True	True	True	True	True	True	4	gene deletion (Homozygous)
+CDKN2A	P42771	T98G	3.2	4.9	0.71	0.588	False	False	False	True	True	True	1	gene deletion (Homozygous)
+PTEN	P60484	786-O	2.4	15.0	0.21	0.894	True	True	True	True	True	True	3	p.Gln149Ter (c.445C>T) (Homozygous)
+PTEN	P60484	A-172	1.8	5.4	0.44	0.918	True	True	True	True	True	True	4	gene deletion (Homozygous)
+PTEN	P60484	BT-549	11.9	15.0	0.81	0.432	False	False	False	True	False	False	2	p.Val275fs*1 (c.821delG) (p.W274fs) (Heterozygous)
+PTEN	P60484	HCC1937	0.0	15.7	0.06	0.984	True	True	True	True	True	True	4	gene deletion (Homozygous)
+PTEN	P60484	LNCaP	5.4	17.2	0.35	0.738	True	True	True	True	False	True	2	p.Lys6Argfs*4 (c.17_18delAA) (Unspecified)
+PTEN	P60484	MDA-MB-468	7.4	15.7	0.5	0.639	False	False	False	True	True	True	5	c.253+1G>T (Homozygous)
+PTEN	P60484	PC-3	0.5	16.4	0.08	0.969	True	True	True	False	False	True	2	none recorded
+STAT3	P40763	PC-3	0.1	55.2	0.02	0.993	True	True	True	False	False	True	35	none recorded
+STK11	Q15831	A-549	22.6	12.5	1.76	0.396	False	False	False	True	True	True	2	p.Gln37Ter (c.109C>T) (Homozygous)
+TP53	P04637	PC-3	3.4	46.3	0.09	0.9	True	True	True	True	True	True	1	p.Lys139Argfs*31 (c.414delC) (413delC) (Homozygous)
+TP53	P04637	SK-OV-3	3.0	55.2	0.07	0.911	True	True	True	True	True	True	9	p.Ser90Profs*33 (c.267delC) (Homozygous)
+VHL	P40337	786-O	16.4	13.7	1.19	0.376	False	False	False	True	True	True	1	p.Gly104Alafs*55 (c.311delG) (Homozygous)

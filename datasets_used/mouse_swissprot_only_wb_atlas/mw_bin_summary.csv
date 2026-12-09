@@ -1,0 +1,243 @@
+mw_bin_label,bin_start_kda,bin_end_kda,protein_count,marker_count,signaling_prefix_count,family_count,families,marker_genes,signaling_genes,examples_audit_families,audit_burden_score,audit_priority
+0.0-2.0 kDa,0.0,2.0,10,0,0,0,,,,", , , , , , , , , ",0.5,routine
+2.0-4.0 kDa,2.0,4.0,7,0,0,0,,,,", , Mcpt3, Rpl41, Mldhr, Sln, Strit1",0.35,routine
+4.0-6.0 kDa,4.0,6.0,10,0,0,1,Mitochondrial markers,,,"Ost4, Tmsb10, Mrln, Tunar, Stmp1 [Mitochondrial markers], Tmsb4x, Tzmp1, Atp5f1e [Mitochondrial markers], Prcd, Pxt1",1.25,routine
+6.0-8.0 kDa,6.0,8.0,108,0,0,1,Mitochondrial markers,,,"Mt1, Krtap19-9b, Tomm5 [Mitochondrial markers], Pln, Smim30, Mt2, Misfa [Mitochondrial markers], Tomm7 [Mitochondrial markers], Cops9, Mt4, Rpl39l, Smim11, Cox14 [Mitochondrial markers], Atp5mk [Mitochondrial markers], Erln, Rpl39, Tnp1, ",6.15,routine
+8.0-10.0 kDa,8.0,10.0,183,0,0,6,Actin family; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Mitochondrial markers; p53 pathway,,,"Cox8c [Mitochondrial markers], , Clc, Gtf2h5, Defb50, Tmem167a, Hsbp1l1 [Heat shock proteins], Hcst, Spag11a, Mzt1, Ndufa1, Romo1, Rpl38, Atp5me [Mitochondrial markers], Defb43, Sprr2f, Sem1, Hopx",13.65,elevated
+10.0-12.0 kDa,10.0,12.0,303,0,1,5,Actin family; Heat shock proteins; Histone family; Lamin family; Mitochondrial markers,,Rbis,"Dbi, Acbd7, Iapp, Mllt11, Gm94, Coxfa4l2 [Mitochondrial markers], S100a6, Defa31, Ccl5, Cox6b1 [Mitochondrial markers], Hrk, Tex54, Spink11, Sertm2, Chchd7, Banf1, Sf3b5, COA4 [Mitochondrial markers]",20.4,elevated
+12.0-14.0 kDa,12.0,14.0,372,0,5,6,Actin family; Cell-cycle CDK/cyclin; Histone family; Mitochondrial markers; Tubulin family; p53 pathway,,"Cdk2ap1, Cdk2ap2, Cdkn2aipnl, Cdkn2b, Rbx1",", , , , Pex39, Slurp1, Emc6, Dnal4, , , , , , Lyrm7, Trpc5os, , , Ghrh",30.6,elevated
+14.0-16.0 kDa,14.0,16.0,358,2,4,5,Actin family; Histone family; Lamin family; Mitochondrial markers; p53 pathway,"H3c1, H3c2","Gskip, Rbp1, Rbp2, Rbp7","Crebl2, H2ac21 [Histone family], Txndc17, Gpha2, Gabarapl1, H2aj [Histone family], Sncb, Batf, Anp32c, Ly6g6c, , Ly6c2, Ly6g6d, Hist2h2aa1 [Histone family], Rsmc, Il13, Tcl1a, Fbxw7-as1",37.65,high
+16.0-18.0 kDa,16.0,18.0,369,1,4,8,Actin family; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; p53 pathway,Tomm20,"Cdkn1a, Cdkn2d, Map3k7cl, Rbm3","MNCb-2990, Rpl32-ps, Bsph1, Trappc2l, Ptrhd1, Vpreb1b, Carhsp1, Slc31a2, Il9, Jpt1, Rps19, Cnih4, Csf2, Cst9, Cox5a [Mitochondrial markers], Cfap144, Vpreb1a, Cda",35.45,high
+18.0-20.0 kDa,18.0,20.0,359,1,5,7,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Mitochondrial markers; Tubulin family,Cox4i1,"Bcl2a1, Bcl2l15, Cdkn2a, Cdkn2c, Rbm8a","Spaca5, Ube2i, Jchain, Il36a, Ncbp2, Czib, Pttg1ip2, Pmp22, Wfdc2, Cyyr1, Spata19 [Mitochondrial markers], Eola1, Ucn3, Ten1, Cdkn2c [Cell-cycle CDK/cyclin], Tmem92, Thy1, Tmem91",35.7,high
+20.0-22.0 kDa,20.0,22.0,471,0,9,8,Actin family; Apoptosis caspase/BCL; Heat shock proteins; Histone family; Lamin family; Mitochondrial markers; NF-kB/Rel; p53 pathway,,"Bcl2l2, Prkrip1, Rbbp9, Rbm18, Rbpms, Rhoa, Rhog, Rhoh, Vegfb","Tmem240, Sat1, Urad, Ssr2, Jpt2, Park7, Itgb3bp, Csn3, Igf2, Faap20, Cenpm, Esm1, Smap, Arl5c, Dctd, Cryab, Morn5, Arf6",39.5,high
+22.0-24.0 kDa,22.0,24.0,464,0,19,9,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; Tubulin family,,"Bcl2l10, Bcl2l11, Bcl7a, Bcl7b, Bcl7c, Cdkn1b, Cdkn3, Mapk1ip1l, Rasl10a, Rasl10b, Rbp4, Rbpms2, Rhob, Rhoc, Rhod, Rhof, Rhoj, Rhoq, Rhox5","Ctf2, Ankub1, Rhoc, Lrrc51, Ap3s2, Gsc2, Rcan2, Cbfb, Btf3, Ccdc28b, Commd3, Tceal5, Tmem125, Angptl8, , Bcl2l11 [Apoptosis caspase/BCL], Il23a, Fbxo36",55.25,high
+24.0-26.0 kDa,24.0,26.0,485,0,6,6,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Lamin family; Mitochondrial markers; p53 pathway,,"Bcl10, Rasl2-9, Rbm24, Rbm38, Rhox13, Tp53inp2","Zfand6, Nme5, Ropn1, Aicda, Ndufs8 [Mitochondrial markers], Coq7 [Mitochondrial markers], Tpd52l2, Cbln2, Tex35, Csprs, Orm3, Mospd1, Evi2a, Cabcoco1, Cinp [Actin family; Cell-cycle CDK/cyclin], Rab21, Rgs1, Capsl",33.5,high
+26.0-28.0 kDa,26.0,28.0,452,0,11,9,AKT pathway; Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Lamin family; MAPK cascade; Mitochondrial markers; Tubulin family; p53 pathway,,"Akt1s1, Bcl2, Bcl2l1, Ccn5, Mapk1ip1, Rasl11a, Rasl11b, Rassf3, Rbm11, Rhov, Tp53rkb","Mpig6b, Mdfi, Lat, Malsu1 [Mitochondrial markers], Clns1a, Tmed4, AI597479, Them4, Mob4, Rnd1, Tirap, Zfyve21, Tspan4, Mpzl3, Rnf166, Scamp5, Xlr3a, Tex56",43.25,high
+28.0-30.0 kDa,28.0,30.0,461,1,7,7,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Histone family; Lamin family; Mitochondrial markers; NF-kB/Rel,Pcna,"Casp14, Ccnq, Fosl1, Pik3ip1, Rasl12, Rell1, Rhou","Crybb1, Hoxb9, Pdc, Rpl8, Hdhd3, Tmem33, Wbp2, Ccdc59, Pip4p2, N4bp2l1, Neurl3, PcgF3, Tspan3, Tmt1b, Kct2, Pdyn, Mlf2, Cfd",40.75,high
+30.0-32.0 kDa,30.0,32.0,392,1,9,6,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Histone family; Lamin family; Mitochondrial markers,Vdac2,"Casp3, Casp6, Ccnb1ip1, Prkab1, Prkab2, Rasd1, Rasd2, Rbm7, Tgfbr3l","Snai2, Rchy1, Fitm2, Mapre1, Fcgr3, Nsa2, , Pip4p1, Plpbp, , Dnajc9, Dcun1d2, Plp1, Coq4 [Mitochondrial markers], Hapstr2, Dcun1d1, Osm, Pnpo",42.6,high
+32.0-34.0 kDa,32.0,34.0,438,1,9,8,AKT pathway; Actin family; Cell-cycle CDK/cyclin; Histone family; Lamin family; Mitochondrial markers; NF-kB/Rel; Tubulin family,Vdac1,"Aktip, Ccnc, Ccnd1, Ccnd2, Ccnd3, Ccng1, Cdk4, Cdk5, Rell2","Zmat3, Gjb1, C1qtnf1, Oser1, Nkx1-2, Ttpa, D17h6s53e, Sh2d6, Dnase1, Mrgprg, Isoc1, Bcdin3d, Pbld1, Elovl3, Hey1, Ssr1, Egfl8, Pir",44.5,high
+34.0-36.0 kDa,34.0,36.0,608,3,13,7,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Histone family; Mitochondrial markers; NF-kB/Rel; p53 pathway,"Gapdh, Rplp0, Tbp","Casp7, Cdk1, Cdk3, Cdk5r1, Fosb, Fosl2, Jun, Junb, Jund, Nfkbia, Nfkbid, Prkra, Rbks","Cd276, Slc39a3, Spry1, Tomm40l [Mitochondrial markers], Dhrs1, Ogn, Pex26, Syp, , Cdk5r1 [Cell-cycle CDK/cyclin], Katnbl1, Zdhhc3, Tas2r143, Plscr2, Ift46, Casp7 [Apoptosis caspase/BCL], Ankra2, Vgll2",59.75,high
+36.0-38.0 kDa,36.0,38.0,510,0,11,9,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; MAPK cascade; Mitochondrial markers; NF-kB/Rel; Tubulin family,,"Bcl2l14, Ccn2, Ccnh, Cdk6, Cdkn1c, Map2k6, Nfkbib, Prkag1, Rassf2, Rassf4, Rbmx2","V1ra11, Ankrd1, Frzb, Alad, Snx20, Ammecr1, Wdr5b, Hoxa1, Crhbp, Lrrc46, Or5k17, Ca11, Tmco5b, Mtnd1, C1galt1c1, Tas2r125, Npbwr1, Ginm1",43.25,high
+38.0-40.0 kDa,38.0,40.0,496,0,20,9,Actin family; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; NF-kB/Rel; Tubulin family,,"Ccn3, Ccn6, Ccndbp1, Ccng2, Ccno, Ccny, Cdk2, Cdk20, Cdk5r2, Cdk7, Cdkl4, Map2k3, Nfkbie, Rassf1, Rassf6, Rassf7, Rbfa, Rbm43, Rbm4b, Rho","Rcn3, Taar8b, Pax4, Borcs6, Rnf167, Ptgr2, Gmpr2, Wdr45b [Actin family], Acmsd, Scamp1, Tas2r123, Elmod1, Gimap4, St3gal4, Cd226, Slc25a43, Fpr-rs3, Rdh10",56.75,high
+40.0-42.0 kDa,40.0,42.0,494,1,20,8,Actin family; Cell-cycle CDK/cyclin; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; Tubulin family; p53 pathway,Actb,"Ccn1, Ccn4, Ccnyl1, Cdk10, Cdkl1, Fos, Hif1an, Mapk1, Mapk11, Mapk14, Prkaca, Prkacb, Prkx, Rbfox3, Rbm4, Rbm48, Rbms2, Rbmxl2, Tp53i13, Vegfd","Ptgdr, Sstr5, Sp6, Plek2, Nans, Cxcr1, Lgals9, Gpr27, Rpf1, Septin3, Spn, Gjd4, Lhx6, Ccr8, Rbm4, Tob1, Pim2, Lrrc69",61.0,high
+42.0-44.0 kDa,42.0,44.0,446,0,21,9,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Histone family; MAPK cascade; Mitochondrial markers; NF-kB/Rel; Tubulin family; p53 pathway,,"Casp4, Ccni, Ccnj, Ccnjl, Cdk9, Map2k1, Mapk12, Mapk13, Mapk3, Mapkapk3, Nfkbil1, Prkar1a, Prkar1b, Rbfox1, Rbms1, Rbmx, Rbmxl1, Rbmy, Rbmyf9, Tp53, Vegfa","Actbl2 [Actin family], Acta2 [Actin family], Foxi3, Art3, Opn5, Actc1 [Actin family], Septin1, Syne4, Gna11, Rnf34, Yy2, Hsd3b3, Fut9, Mapk12 [MAPK cascade], Sstr4, Acta1 [Actin family], Sp5, Chst10",58.25,high
+44.0-46.0 kDa,44.0,46.0,408,0,9,9,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; ER markers; FOXO/SMAD transcription; Histone family; Lamin family; MAPK cascade; Mitochondrial markers,,"Casp1, Ccnb2, Map2k2, Map2k4, Mapk8, Mapkapk2, Prkar2a, Rbm17, Tgfb1","Foxh1, Amt [Mitochondrial markers], Lhx3, Fnta, Npy1r, Vsig1, Lhx9, Mapkapk2 [MAPK cascade], Gna13, Gpr137b, Lef1, Nipal4, Tex9, Mvd, B4galt3, Qtrt1, Syt8, Gna12",40.25,high
+46.0-48.0 kDa,46.0,48.0,457,1,22,10,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; ER markers; FOXO/SMAD transcription; Histone family; Lamin family; Mitochondrial markers; NF-kB/Rel; Tubulin family,Calr,"Bcl2l13, Bcl3, Casp12, Ccna1, Ccna2, Ccne1, Ccne2, Gsk3b, Prkar2b, Pten, Rassf5, Rbbp4, Rbbp7, Rbfox2, Rbm22, Rbm41, Rbms3, Relt, Smad7, Tgfb2, Tgfb3, Vegfc","Sdc3, Serpina1a, Ccdc71, Mppe1, Cers4, Abraxas1, Pdk2 [Mitochondrial markers], Sec14l4, Igsf11, Acnat1, Rtn4rl2, Cers3, Nr2f1, Azi2, Rpl3, Deptor [Actin family], Zc3h10, Aup1",65.5,high
+48.0-50.0 kDa,48.0,50.0,396,3,10,10,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; ER markers; FOXO/SMAD transcription; Histone family; MAPK cascade; Mitochondrial markers; Nuclear receptor PPAR; Tubulin family,"Tuba1c, Tubb2a, Tubb2b","Casp9, Ccnb1, Cdk15, Mapk9, Ppard, Rassf8, Rassf9, Rbm34, Smad3, Smad9","Dph1, Chst9, Rnf150, Kcnj16, Entr1, Krt23, Dok3, Tead4, Tbcel [Tubulin family], Tbx19, Bzw1, Foxd4, Ccnb1 [Cell-cycle CDK/cyclin], Fam117a, Cmas, Pnma8a, Bzw2, Mok",57.3,high
+50.0-52.0 kDa,50.0,52.0,375,3,8,10,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; ER markers; Heat shock proteins; Lamin family; MAPK cascade; Mitochondrial markers; NF-kB/Rel; Tubulin family,"Tuba1a, Tuba1b, Tubb3","Bcl6b, Casp2, Cdk18, Gsk3a, Map2k5, Prkn, Rbm42, Tgfb1i1","Serpina3f, Ccdc91, Rundc3a, Adss2, Cmpk2 [Mitochondrial markers], Cdc25c, Tuba8 [Tubulin family], Eef1g, Zfp36l2, Errfi1, Hlx, Wipf1 [Actin family], Slc39a8, Slc46a1, Tubb6 [Tubulin family], Tgfb1i1, Map2k5 [MAPK cascade], Garin2",53.25,high
+52.0-54.0 kDa,52.0,54.0,399,0,13,11,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; FOXO/SMAD transcription; Heat shock proteins; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; Nuclear receptor PPAR; Tubulin family,,"Cdk14, Cdk8, Foxo4, Map3k8, Mapk10, Ppara, Prkag3, Rasgef1c, Rbm45, Smad1, Smad2, Smad5, Smad6","Chia, Serpinc1, Fezf1, Cpsf7, Gsdma3, Krtap16-1, Rmdn3, Tekt4, Wrap73, Atg4c, Snx8, Mettl17 [Mitochondrial markers], Glra2, Slc36a2, Nr5a1, Fam124b, Cables2, Slc46a2",47.7,high
+54.0-56.0 kDa,54.0,56.0,385,0,10,11,AKT pathway; Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; Tubulin family; p53 pathway,,"Akt1, Akt2, Akt3, Casp8, Cdk16, Mapkapk5, Mdm2, Mdm4, Pik3r3, Rasgef1b","Tmem200a, Etv4, Nab1, Tmem161a, Pnliprp2, F10, Ltv1, Polr1e, Pnma3, Krt24, Scarb2, Fam114a2, Insm1, Pkmyt1, Klf11, Abtb1, Pfkfb4, Wasf2 [Actin family]",42.5,high
+56.0-58.0 kDa,56.0,58.0,371,1,8,9,AKT pathway; Actin family; Cell-cycle CDK/cyclin; ER markers; FOXO/SMAD transcription; Heat shock proteins; Histone family; Mitochondrial markers; Nuclear receptor PPAR,P4hb,"Cdk19, Cdk5rap3, Foxo6, Pparg, Rassf10, Rbck1, Rbpjl, Tgfbr1","Usp14, Irf5, Klc3, Cyp2c70, Traf2, Slc18a1, Slc43a3, Rnf217, Gcm2, Nagpa, Zfp13, Matk, Slc1a4, Sox9, Xiap, Gm4922, Cyp2c55, Trim68",42.3,high
+58.0-60.0 kDa,58.0,60.0,329,1,10,8,Actin family; Cell-cycle CDK/cyclin; ER markers; Histone family; MAPK cascade; Mitochondrial markers; Tubulin family; p53 pathway,Atp5f1a,"Ccnl2, Cdk17, Cdkn2aip, Map2k7, Mapkap1, Prkcsh, Rbbp5, Rbm39, Rbpj, Src","Cct6a, Ccnl2 [Cell-cycle CDK/cyclin], Fto, Cyp19a1, Agfg1, Cct4, Znf513, Hinfp [Histone family], Sntb1, Slc29a4, Rorc, Vrk2, Cyp3a25, Sppl2a, Slc19a1, Wrap53 [p53 pathway], Btd, Tmem121b",42.45,high
+60.0-62.0 kDa,60.0,62.0,307,0,7,9,Actin family; Cell-cycle CDK/cyclin; FOXO/SMAD transcription; Heat shock proteins; Lamin family; MAPK cascade; Mitochondrial markers; NF-kB/Rel; p53 pathway,,"Ccnk, Ccnl1, Mapk15, Rbm46, Rela, Relb, Smad4","Fmo5, Ugt1a9, Slc22a6, Mon1b, Slc16a2, N4bp3, Tmem184c, Ugt1a1, Flvcr2 [Lamin family], Bmpr1a, Vangl1, Hpse, Traf6, Adgrg3, Rbm46, Pank1, Slc1a7, Dhcr24",32.6,high
+62.0-64.0 kDa,62.0,64.0,277,0,3,5,Actin family; Apoptosis caspase/BCL; Mitochondrial markers; Tubulin family; p53 pathway,,"Prkaa1, Prkaa2, Prkag2","C9, Mgat3, Lmod2, Prkaa2, Coasy, Ntn3, Slc1a2, Pigz, Syt14, Slc22a27, Gpr107, Fbxw11, Dll3, Prf1, Ttll2 [Tubulin family], Ccdc183, Gatb [Mitochondrial markers], Zfp82",22.1,elevated
+64.0-66.0 kDa,64.0,66.0,250,0,7,7,Actin family; Cell-cycle CDK/cyclin; Histone family; MAPK cascade; Mitochondrial markers; NF-kB/Rel; p53 pathway,,"Cdkal1, Cdkl2, Map3k7, Mapk4, Rbm47, Rel, Tgfbr2","Arih1, Nr5a2, Rufy4, Slc15a3, Cdkl2 [Cell-cycle CDK/cyclin], Fzd2, Rbm47, Znf354c, Znf879, , Parpbp [Actin family], Slc26a11, Slc13a2, Hnrnpll, Klhl28, Numbl, Fzd5, Traf5",28.25,elevated
+66.0-68.0 kDa,66.0,68.0,237,2,3,6,Actin family; Cell-cycle CDK/cyclin; ER markers; Heat shock proteins; Lamin family; Mitochondrial markers,"Canx, Lmnb1","Cdk5rap1, Cdkl3, Prkcz","Zbtb22, Dcaf8, Frrs1, Gga2, Plk5, Lrfn3, Hrob, Rap1gds1, C8a, Slc13a1, Lrrtm3, St7, Lsr, Cdk5rap1 [Cell-cycle CDK/cyclin; Mitochondrial markers], Enc1, Csrnp3, Ttc39a, Accsl",30.85,high
+68.0-70.0 kDa,68.0,70.0,219,0,7,7,Actin family; FOXO/SMAD transcription; Heat shock proteins; Histone family; Lamin family; MAPK cascade; Mitochondrial markers,,"Foxo1, Map3k2, Prkci, Rasgrp2, Rbm14, Rhobtb3, Rhot2","Cry1, Lrriq4, Nploc4, Cbfa2t3, Ptpn11, Prodh [Mitochondrial markers], Tesk1, Lingo2 [Actin family], Lrrc40, Ankrd13d, Slu7, Etfdh [Mitochondrial markers], Ablim2 [Actin family], Dtx1, Hacl2, Sox13, Ache, Atg16l1",26.7,elevated
+70.0-72.0 kDa,70.0,72.0,224,2,2,7,Actin family; ER markers; FOXO/SMAD transcription; Heat shock proteins; Histone family; MAPK cascade; Mitochondrial markers,"Hspa1a, Hspa8","Foxo3, Map3k3","Chml, Plk3, Eng, Mbd1, Ncbp3, Nop9, Slc6a4, Slc23a2, Zmym5, Hspa1a [Heat shock proteins], Mak, Glce, Rufy2, Il18rap, Epm2aip1 [Actin family], Zap70, Hap1, Fdxacb1",29.45,elevated
+72.0-74.0 kDa,72.0,74.0,198,1,4,5,Actin family; Heat shock proteins; JAK-STAT; Lamin family; Mitochondrial markers,Sdha,"Hif3a, Jakmip1, Raf1, Rhot1","Mpp4, Entrep3, Raver2, Cfap100, Gbp4, Mepce, Trim32, Anks3, Rad21, Fem1aa, Abcg4, Nexn, Hdac10, Ell2, Slc9a9, Bud13, Fbxo21, Avl9",24.65,elevated
+74.0-76.0 kDa,74.0,76.0,181,1,2,6,AKT pathway; Actin family; Heat shock proteins; Lamin family; Mitochondrial markers; Tubulin family,Lmna,"Rasgrp4, Tgfbi","Ckap2, Abcg1, Ptprr, Ttll12 [Tubulin family], Hdc, Zbtb33, Sass6, Dytn, Ints9, Extl1, Rnf6, Rpap3, Syn1, Dars2 [Mitochondrial markers], Mmp2, Gtpbp4, Patz1, Odad1",21.55,elevated
+76.0-78.0 kDa,76.0,78.0,196,0,6,7,AKT pathway; Actin family; Heat shock proteins; MAPK cascade; Mitochondrial markers; NF-kB/Rel; Tubulin family,,"Mapk8ip1, Prkca, Prkcb, Prkcd, Prkch, Prkg1","Clpb [Mitochondrial markers], Foxred2, Wdr48, Atf6b, Gramd1c, Mcmdc2, Sytl4, Ccdc30, Capn13, Pwwp3a, Maco1, Pde4c, Ift70b, Shkbp1, Os9, Hspa12b [Heat shock proteins], Ift70a2, Tubgcp4 [Tubulin family]",24.05,elevated
+78.0-80.0 kDa,78.0,80.0,175,0,5,4,Actin family; Apoptosis caspase/BCL; Mitochondrial markers; NF-kB/Rel,,"Bcl6, Nfkbiz, Prkcg, Rasef, Rhobtb1","Adarb1, Acsl6, Zcchc8, Thop1, Fbln1, Tnfaip2, Med25, Slc3a1, Dvl3, Rnf19b, Fndc7, Caprin1, Sh3kbp1, Cwh43 [Actin family], Cdh13, Tsc22d2, Lhcgr, Rap1gap2",19.25,elevated
+80.0-82.0 kDa,80.0,82.0,179,0,5,8,AKT pathway; Actin family; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; Lamin family; Mitochondrial markers; NF-kB/Rel,,"Ccnt1, Ccnt2, Pik3r2, Prkcq, Rbak","Eps8l1, Yme1l1, Gp1ba, Sh3rf2, C1ra, Nol10, Eif2b5, Fancb, Tprn, Slc44a2, Ski, Cpeb4, Lpo, Rsph4a, P3h2, Lnx1, Lca5, Kif3a",22.45,elevated
+82.0-84.0 kDa,82.0,84.0,183,1,4,6,AKT pathway; Actin family; Heat shock proteins; MAPK cascade; Mitochondrial markers; Tubulin family,Hsp90ab1,"Mapk6, Pik3r1, Prkce, Rhobtb2","Ints10, Map7, Zdhhc8, Cog2, Vps52, Kri1, Ext2, Fign, Capn1, Ddx50, Adarb2, Ngef, Mapk6 [MAPK cascade], Nrg2, Trpv5, Eps8l2, Adgrl4, Tdrd3",24.65,elevated
+84.0-86.0 kDa,84.0,86.0,138,2,3,8,AKT pathway; Actin family; Cell-cycle CDK/cyclin; Heat shock proteins; Histone family; JAK-STAT; Mitochondrial markers; NF-kB/Rel,"Hsp90aa1, Tfrc","Pik3r6, Rbm28, Stat4","Zfp184, Lima1 [Actin family], Dtna, Fam83c, Sytl5, Sox5, Arhgap24, Cdh24, Phtf2, Prss12, Ppp1r3f, Adam11, Dclk1, Glis1, Pcsk1, Zmat1, Haspin, Kank3",27.4,elevated
+86.0-88.0 kDa,86.0,88.0,164,0,4,6,Actin family; Cell-cycle CDK/cyclin; JAK-STAT; MAPK cascade; Mitochondrial markers; NF-kB/Rel,,"Ccnf, Mapk7, Prkg2, Stat1","Hgs, Fhip2a [Actin family], Itgb6, Map7d2, Sgip1 [Actin family], Cog7, Mfsd6, Sh3d19, Senp5, Ampd1, Gfm2 [Mitochondrial markers], Ccpg1, Adam25, Sec23a, Smurf2, Vps51, Mfn2, Htatsf1",18.7,elevated
+88.0-90.0 kDa,88.0,90.0,122,0,4,6,Actin family; JAK-STAT; MAPK cascade; Mitochondrial markers; Nuclear receptor PPAR; p53 pathway,,"Mapk8ip2, Rasal1, Rbsn, Stat3","Vac14, Stat3 [JAK-STAT], Unk, Zw10, Brd2, Pkp2, Cdh11, Zfy2, Prdm4, Lrrc41, Wdr24, L1td1, Mtmr10, Cdhr5, Cdh8, Kat14, Cpt1b, Dclk3",16.6,elevated
+90.0-92.0 kDa,90.0,92.0,116,0,10,7,Actin family; Apoptosis caspase/BCL; Cell-cycle CDK/cyclin; Histone family; JAK-STAT; MAPK cascade; Nuclear receptor PPAR,,"Bcl11a, Bclaf3, Cdk11b, Map3k20, Pik3ap1, Ppargc1a, Rasa4, Rasgrp1, Stat5a, Stat5b","Stat5b [JAK-STAT], Zfx, Elfn2, Cpt1c, Adam8, Fyb1, Rasa4, Adamts4, Rint1 [Actin family], Uhrf2, Bclaf3 [Apoptosis caspase/BCL], Dnai4, Dlgap5, Rrm1, Kank2, Dgkb, Rasgrp1, Skida1",26.05,elevated
+92.0-94.0 kDa,92.0,94.0,128,0,5,7,Actin family; Heat shock proteins; Histone family; JAK-STAT; MAPK cascade; Mitochondrial markers; Tubulin family,,"Hif1a, Map3k11, Rbm5, Stat6, Tgfbr3","Exo1, Taf1c, Avil, Fam171b, Trim71, Arhgap26, Adam9, Cdhr3, Col9a1, Txndc16, Tsr1, Pnisr, Iqub, Ntrk2, Jade2, Afap1l2 [Actin family], Lrrc8b, Cdc5l",19.15,elevated
+94.0-96.0 kDa,94.0,96.0,124,1,2,6,Actin family; Apoptosis caspase/BCL; Heat shock proteins; MAPK cascade; Mitochondrial markers; Tubulin family,Eef2,"Bcl11b, Rasa3","Cdhr1, Wdr75, Micall1, Lrrc8a, Exoc6b, Prickle1, Hspa4 [Heat shock proteins], Esyt2, Nlgn1, Bend3, Tmtc2, Arel1, Ralgds, Ttc7b, Prmt9, Capn3, Faap100, Bcar1",18.7,elevated
+96.0-98.0 kDa,96.0,98.0,125,0,9,6,Actin family; Heat shock proteins; Histone family; MAPK cascade; Mitochondrial markers; NF-kB/Rel,,"Map3k12, Nfkb2, Pik3r5, Prkd2, Rasa2, Rbm12b1, Rbm12b2, Rbm15b, Tgfbrap1","Hnrnpul1, Polk, Ilf3, Pdcd6ip [Actin family], Znf629, Sycp2l, Map3k12 [MAPK cascade], Kansl3, Map10, Ttc7a, Vmn2r26, Tyro3, Ttk, Axin1, Strip2 [Actin family], Tfip11 [Actin family], Slc12a9, Gpr155",24.25,elevated
+98.0-100.0 kDa,98.0,100.0,97,0,2,4,Actin family; Histone family; JAK-STAT; Mitochondrial markers,,"Jakmip3, Rbm25","Dpp9, Whrn, Trpv4, Esf1, Lrrc8d, Aco1, Vav1, Atp6v0a2, Dnm2, Axl, Ar, Il12rb2, Sf3b2, Ccser1, Map7d3, Pml, Cdh1, Epb41l1",10.85,elevated
+100.0-102.0 kDa,100.0,102.0,107,0,3,5,Actin family; Histone family; MAPK cascade; Mitochondrial markers; p53 pathway,,"Pik3c3, Prkd3, Rbbp8","Nfatc2, Cdh4, Esyt3, Clca1, Prkd3, Chsy3, Hk3, Ctnna1, Clca3a1, Dlg1, Ermp1, Pla2g4e, Mctp2, Psmd2, Dsc3, Skor1, Gtf3c2, Smtn",13.6,elevated
+102.0-104.0 kDa,102.0,104.0,114,0,6,5,Actin family; Apoptosis caspase/BCL; MAPK cascade; Mitochondrial markers; Tubulin family,,"Map3k10, Map3k14, Prkd1, Rasip1, Rbm10, Rbm12","Lpin1, Ganc, Prkd1, Cip2a, Slc14a2, Pcdha10, Mcm2, Snd1, Eif4g2, Hace1, Adgre1, Usp20, Cenpc, Dpp8, Grm7, Tcaf3, Dgkq, Kcnq5",18.45,elevated
+104.0-106.0 kDa,104.0,106.0,109,0,5,7,Actin family; Cell-cycle CDK/cyclin; JAK-STAT; Lamin family; Mitochondrial markers; NF-kB/Rel; Tubulin family,,"Cdkl5, Nfkb1, Rb1, Rbm15, Stat2","Ap2a2, Dgkz, Grik3, Ror1, Thbs3, Lig4, Lgr4, Msh2, Ripor3, Tnpo3, Sfswap, Tmtc3, Sik2, Edem3, Gprc6a, , Tbc1d2, Slfn8",18.2,elevated
+106.0-108.0 kDa,106.0,108.0,85,0,3,4,Actin family; Apoptosis caspase/BCL; MAPK cascade; Mitochondrial markers,,"Bclaf1, Map3k13, Rbm19","Bclaf1 [Apoptosis caspase/BCL], Mdga1, Phc1, Kdm7a, Reck, Rbm19, Ptprn, Pld2, Cherp, Ankle2, Ano5, Rgs3, Cfap69, Ankrd24, Gaa, Ano6, Ceacam5, Ppp4r1",11.75,elevated
+108.0-110.0 kDa,108.0,110.0,89,0,0,1,Cell-cycle CDK/cyclin,,,"Iqsec1, Slc8a1, Dlgap4, Drp2, Myo19, Chtf18, Als2cl, Thrap3, Ints4, Gabbr1, , Ipo13, Recql5, Micall2, Hk1, Morc1, Usp4, Ints5",5.2,routine
+110.0-112.0 kDa,110.0,112.0,74,0,1,4,Actin family; Histone family; MAPK cascade; Mitochondrial markers,,Map3k21,"Eml4, Usp37, Ccdc39, Mib1, Ephb6, Map3k21 [MAPK cascade], Mertk, Ern1, Rab3gap1, Ccdc33, Adgrg2, Vps18, Osmr, Tmem132a, Nlrp4f, Srbd1, Col6a2, Dlgap1",8.2,elevated
+112.0-114.0 kDa,112.0,114.0,75,1,2,5,Actin family; Apoptosis caspase/BCL; Histone family; Mitochondrial markers; Nuclear receptor PPAR,Atp1a1,"Ppargc1b, Rbm44","Syne3, Sipa1, Ppargc1b [Nuclear receptor PPAR], Grid1, Atp1a2, Gtf2i, Rbm44, Usp15, Top3a, Ino80d, Ipo11, Ulk1, Nlrp4e, Kansl1l, Zc3hav1, Cep120, Nlrp4a, Llgl1",15.5,elevated
+114.0-116.0 kDa,114.0,116.0,74,0,2,2,Actin family; Apoptosis caspase/BCL,,"Rasal3, Rbm26","Atp4a, Crim1, Smg5, Ano2, Rbm26, Col19a1, Cd101, Tshz2, Crybg3, Pum2, Llgl2, Bicral [Actin family], Card10 [Apoptosis caspase/BCL], Itga9, Sema6a, Tlr13, Dsg4, Dsg1b",8.2,elevated
+116.0-118.0 kDa,116.0,118.0,70,1,0,3,Actin family; Mitochondrial markers; Tubulin family,Vcl,,"Tdrd5, Taok1, Ipo9, Megf11, Myo1d, Usp38, Epha6, Ccdc57, Clec16a, Tmem132e, Gigyf1 [Actin family], Senp7, Kif17, Agbl3, Kl, Mprip [Actin family], Tlr9, Ogdh",10.75,elevated
+118.0-120.0 kDa,118.0,120.0,81,0,4,7,AKT pathway; Actin family; Histone family; Lamin family; MAPK cascade; Mitochondrial markers; p53 pathway,,"Map3k9, Pik3cd, Rbl1, Rbm27","Stk11ip [Actin family], Frmd4b, Kif11, Uba1y, Pelp1, Specc1, Sugp2, Limch1, Ube4a, Kcnh3, U2surp, Nlrp3, Fbh1, Rimbp2, Uspl1, Bub1b [AKT pathway], Herc4, Vars2 [Mitochondrial markers]",15.3,elevated
+120.0-122.0 kDa,120.0,122.0,63,0,1,2,Actin family; Histone family,,Pik3cb,"Znf451, Arhgap30, Klb, Fhip1a [Actin family], Cebpz, Dis3l, Cep131, Sema5b, Kdm4a, Radil, Slc12a1, Adcy4, Ccdc73, Srebf1, Slc12a4, Usp48, Gucy2e, Supt5h",6.15,routine
+122.0-124.0 kDa,122.0,124.0,65,0,1,2,Actin family; JAK-STAT,,Jak3,"Grip1 [Actin family], Fmnl1, Trhde, Pde3b, Itga6, Tdrd7, Ubn1, Dsg2, Slc4a8, Kif1c, Zswim4, Zeb1, Fnip2 [Actin family], Gucy2d, Gucy2g, Lifr, Iqch, Usp8",6.25,routine
+124.0-126.0 kDa,124.0,126.0,46,0,2,1,p53 pathway,,"Pik3ca, Tp53bp2","Ranbp17, Wwc1, Tacc2, Amer1, Slc4a5, Sh3pxd2a, Wdhd1, Adnp, Wdr72, Pik3ca, Srgap3, Gucy2f, Specc1l, Agap2, Pde3a, Zcchc2, Tie1, Ranbp6",6.05,routine
+126.0-128.0 kDa,126.0,128.0,54,0,2,1,Actin family,,"Pik3cg, Rbl2","Pcdh19, Nek10, Catsperb, Agbl1, Bmp2k, Btbd7, Lats1, Slc12a5, Oas3, Hps5, Nrip1 [Actin family], Pik3cg, Sin3b, Otoa, Atp13a2, Znf654, Rtn4, Pum1",6.45,routine
+128.0-130.0 kDa,128.0,130.0,61,0,0,3,Actin family; Lamin family; Mitochondrial markers,,,"Abl2, Polr1b, Trappc9, Cfap70, Itgal, Erc1 [Actin family], Aebp1, Daam2, Trappc11, Ppip5k2, Trpa1, Usp7, Ccdc150, Cep128, Dhx34, Myo1b, Styxl2 [Actin family], Ptch2",5.3,routine
+130.0-132.0 kDa,130.0,132.0,55,0,2,3,Actin family; JAK-STAT; Lamin family,,"Jak2, Rbm20","Tbc1d8, Hipk3 [Actin family], Vwa3a, Rbm20, Fnip1 [Actin family], Fbf1, Irs4, Lamc2 [Lamin family], Tecpr1, Sgo2a, Adcy6, Kcnt2, Znf687, Cacna2d2, Spata31g1, Zbed4, Adar, Hipk2 [Actin family]",8.0,elevated
+132.0-134.0 kDa,132.0,134.0,57,0,1,4,Actin family; Apoptosis caspase/BCL; JAK-STAT; Tubulin family,,Jak1,"Camta2, Grid2ip, Ccar1 [Apoptosis caspase/BCL], Dnaaf9, Cilp, Sorbs2, Catsperg1, Ripor1 [Actin family], Nhsl2, Atp13a1, Trerf1, Wnk4, Ttll4 [Tubulin family], Atp2b2, Smarcc2, Wwc2, Kdm2a, Fndc3b",7.35,elevated
+134.0-136.0 kDa,134.0,136.0,62,0,4,3,Actin family; Apoptosis caspase/BCL; NF-kB/Rel,,"Rasgrf2, Rbp3, Relch, Srcin1","Ctc1, Card11 [Apoptosis caspase/BCL], Wapl, Mn1, Washc5, Dgkh, Nlrp1b, Jag1, Lars1, Smc2, Nlrp1a, Ltbp3, Mtus1, Kcnma1, Gpr158, Rbp3, Vcpip1, Plcb2",11.35,elevated
+136.0-138.0 kDa,136.0,138.0,48,0,1,5,Actin family; Histone family; Lamin family; Mitochondrial markers; Tubulin family,,Rbm33,"Mmrn1, Aff3, Alpk1, Gse1, Adamts16, Cand1, Nphs1, Washc4, Per1, Cgn, Atxn2, Nid1, Zeb2, Dhx30, Nek1, Polrmt [Mitochondrial markers], Uty [Histone family], Polg",7.65,elevated
+138.0-140.0 kDa,138.0,140.0,47,0,0,3,Actin family; Histone family; NF-kB/Rel,,,"Dzip3, Col1a1, Ehmt2 [Histone family], Mecom [Histone family], Impg2, Kcnt1, Nckap5l, Cspp1, Plcb1, Copa, Rtl9, Phka2, Nrcam, Inf2, Erbb2, Ptpro, Atf7ip [Actin family], Stil",4.6,routine
+140.0-142.0 kDa,140.0,142.0,44,0,0,4,Actin family; Histone family; MAPK cascade; Tubulin family,,,"Adcy8, Aff2, Vars1, Sall1, Abcb4, Col15a1, Mms22l, Map4k4 [MAPK cascade], Mybpc3, Abcb1a, Clasp2, Ube2o, Prdm16 [Histone family], Mei1, Magi2, Col20a1, Tnks, Enam",5.2,routine
+142.0-144.0 kDa,142.0,144.0,26,0,1,3,Actin family; Cell-cycle CDK/cyclin; MAPK cascade,,Map3k6,"Tbc1d1, Arid4a, Arhgap29, Dhx8, Sympk, Cdhr2, Ambra1, Npc1, Cracd [Actin family], Grin2d, Tbc1d9, Map3k6 [MAPK cascade], Sorbs1, Bcr, Rrp12, Adgra2, Ppfia2, Smc1a",5.05,routine
+144.0-146.0 kDa,144.0,146.0,43,0,1,2,Actin family; Histone family,,Rasgrf1,"Sfi1, Rasgrf1, Mypn, Mast3, Stk36, Cntnap5b [Actin family], Iars1, Stag1, Smc1b, Setdb1 [Histone family], Aatk, Dennd5b, Pfas, Ssc5d, Adgra3, Cntnap4 [Actin family], Jcad, Flii",5.15,routine
+146.0-148.0 kDa,146.0,148.0,38,0,2,3,Actin family; MAPK cascade; Tubulin family,,"Map3k19, Mapk8ip3","Spata31f1b, Spata31f1c, Spata31f1d, Spag9 [Actin family], Usp42, Cntnap5c [Actin family], Map3k19 [MAPK cascade], Xdh, Simc1 [Actin family], Dennd5a, Aox1, Clspn, Abcb11, Erbb4, Smc4, Aox3, Igsf1, Asxl2",7.15,routine
+148.0-150.0 kDa,148.0,150.0,40,0,2,3,Actin family; Apoptosis caspase/BCL; MAPK cascade,,"Bcl9, Map3k15","Trim66, Pitpnm2, Tbc1d32, Cluh, Myo3b, Cgnl1, Cntnap2 [Actin family], Syngap1, Kank1, Aox4, Znf541, Disp3, Plekhg3, Cfap251, Ttc21a, Rnf123, Cngb1, Abcc4",7.25,elevated
+150.0-152.0 kDa,150.0,152.0,34,0,0,1,Actin family,,,"Kif16b, Phldb1, Kif24, Nphp3, Pds5a, Tnik [Actin family], Carmil3, Kdr, Pnpla7, Caskin1, Mst1r, Usp19, Sik3, Acin1, Ttc21b, Ttc41, Sos1, Lmtk3",2.45,routine
+152.0-154.0 kDa,152.0,154.0,29,0,1,2,Actin family; Histone family,,Pik3r4,"Nup153, Tns2, Mybbp1a, Palld, Npat, Nsd2 [Histone family], Ccdc171, Cpd, Atrnl1 [Actin family], Edc4, Rab3gap2, Ktn1, Pik3r4, Frmpd2, Zmym3, Flt4, Cemip, Abcc12",4.45,routine
+154.0-156.0 kDa,154.0,156.0,25,0,1,2,Actin family; MAPK cascade,,Map3k5,"Kdm6a, CEFIP [Actin family], Map3k5 [MAPK cascade], Zmym2, Cux2, Kiaa0232, Pogz, Iqcn, Nup155, Ylpm1, Fgd6, Rpap1, Arhgap31, Adamts13, Fam135b, Tns3, Insr, Ncapd2",4.25,routine
+156.0-158.0 kDa,156.0,158.0,16,0,1,4,Actin family; Apoptosis caspase/BCL; Histone family; Mitochondrial markers,,Bcl9l,"Med23, Cntnap1 [Actin family], Mia2, Rprd2, Lrpprc [Mitochondrial markers], Bcl9l [Apoptosis caspase/BCL], Nacad, Ncoa1, Atp7b, Wrn, Erbin, Nphp4, Setd5 [Histone family], Usp47, Rfx7, Ninl",5.3,routine
+158.0-160.0 kDa,158.0,160.0,21,0,2,2,Actin family; Cell-cycle CDK/cyclin,,"Ccnb3, Rock1","Atrn [Actin family], Rock1, Ssh2, Nup160, Atp10d, Dcc, Blm, Ncoa2, Synj2, Naip1, Drosha, Ric1, Kif27, Shank2, Ccnb3 [Cell-cycle CDK/cyclin], Ptch1, Naip7, Naip5",5.55,routine
+160.0-162.0 kDa,160.0,162.0,39,0,2,3,Actin family; Histone family; MAPK cascade,,"Map3k1, Rock2","Kif15, Mbd5, Nos1, Smg6, Lmtk2, Rock2, Col4a1, Cntln, Uaca, Cpsf1, Cep162, Prrc2b, Eea1, Med14, Nsd3 [Histone family], Ythdc2, Abcc5, Rusc2",7.2,elevated
+162.0-164.0 kDa,162.0,164.0,25,0,2,2,Cell-cycle CDK/cyclin; MAPK cascade,,"Cdk12, Mapkbp1","Arap1, Fyco1, A2ml1, Znf608, Mug2, Gapvd1, Ptpru, Tex14, Cep164, Rad54l2, Asxl1, Mapkbp1 [MAPK cascade], Neo1, Ptprt, Rims1, Shroom4, Nktr, Wdr7",5.75,routine
+164.0-166.0 kDa,164.0,166.0,33,0,1,4,Actin family; Cell-cycle CDK/cyclin; Histone family; Mitochondrial markers,,Cdk13,"Naip2, Col4a4, Ptprk, Plch2, Camsap2, A2m, Pds5b, Plb1, Cdk13 [Cell-cycle CDK/cyclin], Cps1 [Mitochondrial markers], Shroom2, Megf6, Dennd4b, Abcc6, Mrc1, Gpatch8, Gli2, Pxdn",6.15,routine
+166.0-168.0 kDa,166.0,168.0,26,0,0,0,,,,"Nrxn1, Rapgef2, Atp10b, Adgrl2, Gemin5, Ccdc88b, Kcp, Zfyve16, Talpid3, Fam135a, Lrrc7, Fam193a, Mrc2, Nexmif, Med1, Golga3, Wdr62, Lrrc9",1.3,routine
+168.0-170.0 kDa,168.0,170.0,17,0,0,0,,,,"Shoc1, Ahdc1, Slit2, Atp10a, Topbp1, Dcaf1, Resf1, Tut7, Frmpd1, Abcc3, Clasp1, Nhsl1, Ncapd3, Tulp4, Ccdc18, Arap3, Adgrb2",0.85,routine
+170.0-172.0 kDa,170.0,172.0,16,0,1,2,AKT pathway; Actin family,,Pik3c2g,"Eprs1, Disp1, Aqr, Arhgap35, Pla2r1, Baz1b [AKT pathway], Cep170b, Mast1, Adgrl3, Dip2b [Actin family], Abcc1, Adgrb3, Col11a2, Pik3c2g, Gli3, Rere",3.8,routine
+172.0-174.0 kDa,172.0,174.0,23,0,0,1,Lamin family,,,"Sycp2, Cdc42bpg, Trpm2, Lamc3 [Lamin family], Arhgef12, Slx4, Zmym4, Arhgap5, Synj1, Pcf11, Top2a, Rims2, Rrbp1, Setbp1, Tnn, Synm, Nwd1, Adgrb1",1.9,routine
+174.0-176.0 kDa,174.0,176.0,16,0,0,1,Nuclear receptor PPAR,,,"Abcc9, Eif4g3, Alk, Nisch, Cep170, Pprc1 [Nuclear receptor PPAR], Madd, Kdm5c, Kdm5b, Fhod3, Tarbp1, Col24a1, Efcab6, Tmem131l, Tnrc6c, Camsap1",1.55,routine
+176.0-178.0 kDa,176.0,178.0,16,0,0,1,Lamin family,,,"Eif4g1, Hecw2, Kdm6b, Robo1, Uggt1, Plxnc1, Ino80, Usp54, Arhgef5, Kdm5d, Duox1, Dnmbp, Rimbp3, Lamc1 [Lamin family], Tiam1, Adamts12",1.55,routine
+178.0-180.0 kDa,178.0,180.0,11,0,1,2,Actin family; MAPK cascade,,Map3k4,"Baz1a, Ltbp4, Cttnbp2 [Actin family], Lrp5, Cfap74, Peg3, Thsd7b, Hecw1, Katnip [Actin family], Scrib, Map3k4 [MAPK cascade]",3.55,routine
+180.0-182.0 kDa,180.0,182.0,21,0,0,1,Actin family,,,"Erich3, Alpk3, Samd9l, Smarca2 [Actin family], Lrp6, Depdc5, Mroh2b, Iqgap2, Ankrd26, Akap12, Col11a1, Kiaa1210, Pappa, Tasor, Smarca4 [Actin family], Prex2, Usp32, Mroh1",1.8,routine
+182.0-184.0 kDa,182.0,184.0,15,0,1,0,,,Rb1cc1,"Col18a1, Adamts7, Rb1cc1, Phlpp1, Als2, Thoc2, Siglec1, Abca8b, Abca9, Mtcl2, Dnmt1, Abca6, Thsd7a, Trpm1, Col5a1",2.25,routine
+184.0-186.0 kDa,184.0,186.0,19,0,0,0,,,,"Phrf1, Rreb1, Abca8a, Wiz, Camta1, Tut4, Mdc1, Myo3a, Ehbp1l1, Nrxn2, Prex1, Ccdc7a, Sphkap, Ptpn23, Shank3, Myom1, Topaz1, Rnf17",0.95,routine
+186.0-188.0 kDa,186.0,188.0,14,0,0,1,Histone family,,,"Setd1a [Histone family], Kif21b, Col27a1, Adcy10, Kif14, C3, Eif2ak4, Kif21a, Crocc2, Ltbp1, Ptprv, Pbrm1, Cc2d2a, Plch1",1.45,routine
+188.0-190.0 kDa,188.0,190.0,7,0,0,0,,,,"Adgb, Iqgap1, C5, Itsn2, Mon2, Sipa1l2, ",0.35,routine
+190.0-192.0 kDa,190.0,192.0,17,0,1,0,,,Pik3c2a,"Mroh2a, Bcorl1, Arhgef28, Mast2, Pik3c2a, Btbd8, Peak1, Casz1, Kndc1, Kdm3b, Shprh, Cltc, Rictor, Kif1a, Lrriq1, Tnrc6b, Abca3",2.35,routine
+192.0-194.0 kDa,192.0,194.0,14,0,0,0,,,,"Adamtsl1, Marf1, Scn7a, Kdm5a, Cul7, Tiam2, Bcor, C4a, C4b, Col14a1, Arap2, Cfap43, Unc13a, Wnk3",0.7,routine
+194.0-196.0 kDa,194.0,196.0,16,0,0,0,,,,"Polr1a, Itsn1, Xrn1, Qser1, FAM186A, Gcc2, Tjp1, Cdc42bpb, Tet3, Togaram1, Sipa1l3, Cdc42bpa, Nrap, Kif13a, Ltbp2, Arid2",0.8,routine
+196.0-198.0 kDa,196.0,198.0,20,0,0,3,Actin family; Lamin family; Tubulin family,,,"Abca17, Kif26a, Strc, Chd1, Cep152, Lamb2 [Lamin family], Xirp1 [Actin family], Nup188, Zfp646, Sipa1l1, Zswim8, Lamb1 [Lamin family], Tubgcp6 [Tubulin family], Nup98, Ly75, Nwd2, Trpm3, Ift172",3.25,routine
+198.0-200.0 kDa,198.0,200.0,11,0,1,0,,,Rbbp6,"Patj, Brca1, Ltn1, Focad, Rtl1, Supt6h, Map2, Ubr2, Rbbp6, Rp1l1, Tspoap1",2.05,routine
+200.0-202.0 kDa,200.0,202.0,9,0,0,1,Lamin family,,,"Ubr1, Nalcn, Tanc1, Tns1, Scn11a, Virma, Rai1, Itgb4, Lama4 [Lamin family]",1.2,routine
+202.0-204.0 kDa,202.0,204.0,12,0,0,0,,,,"Tsc2, Arfgef2, Nav1, Brwd3, Wdr90, Nynrin, Tnrc6a, Kif20b, Zc3h13, Parp14, Atad5, Ecpas",0.6,routine
+204.0-206.0 kDa,204.0,206.0,8,0,1,3,Cell-cycle CDK/cyclin; Histone family; p53 pathway,,Cdk5rap2,"Ppl, Kif1b, Nup210 [p53 pathway], Ank1, Kmt2e [Histone family], Tmem131, Zgrf1, Cdk5rap2 [Cell-cycle CDK/cyclin]",4.15,routine
+206.0-208.0 kDa,206.0,208.0,11,0,0,1,Actin family,,,"Ankrd31, Znf142, Plxnb2, Afdn, Notch4, Phip [Actin family], Gbf1, Nes, Agrn, Pdcd11, Plxna3",1.3,routine
+208.0-210.0 kDa,208.0,210.0,14,0,0,2,Histone family; p53 pathway,,,"Ticrr, Plxnb3, Arfgef1, Kat6b [Histone family], Sbf1, Nup210l [p53 pathway], Scn4a, Znf106, Sis, Cfap65, Kiaa1549, Pcsk5, Baz2a, Fer1l6",2.2,routine
+210.0-212.0 kDa,210.0,212.0,21,0,0,0,,,,"Ralgapa2, Cacna1s, Hcfc1, Sbf2, Myo5b, Chd2, Atg2a, Plxna1, Psme4, Myo16, Dennd4c, Ptprf, Plxna2, Cfap44, Plxnd1, Dock2, Nlrc5, Prr12",1.05,routine
+212.0-214.0 kDa,212.0,214.0,13,0,1,1,p53 pathway,,Tp53bp1,"Adamts20, Tet2, Trpm7, Plxna4, Tp53bp1 [p53 pathway], Ubr3, Mylk, Nup214 [p53 pathway], Skt, Vwa8, Greb1l, Mia3, Mtcl1",2.9,routine
+214.0-216.0 kDa,214.0,216.0,14,0,0,2,Histone family; p53 pathway,,,"Ank3, Dlg5, Ptprd, Taf1, Dock5, Pcdh15, Shroom3, Dock1, Setd1b [Histone family], Myo5a, Tcf20, Arhgap21 [p53 pathway], Ccdc88a, Anapc1",2.2,routine
+216.0-218.0 kDa,216.0,218.0,9,0,0,0,,,,"Parp4, Dicer1, Greb1, Polr2a, Thada, Mcm3ap, Exph5, Chd4, Eml6",0.45,routine
+218.0-220.0 kDa,218.0,220.0,9,0,1,2,Actin family; Apoptosis caspase/BCL,,Casp8ap2,"Mical2 [Actin family], Znf638, Mpdz, Znfx1, Casp8ap2 [Apoptosis caspase/BCL], Ak9, Ncoa6, Helz, Heatr5a",3.45,routine
+220.0-222.0 kDa,220.0,222.0,10,0,0,0,,,,"Eml5, Tanc2, Naca, Scn10a, Scn3a, Myh7b, Pcnx3, Arhgef17, Cacna1f, Acan",0.5,routine
+222.0-224.0 kDa,222.0,224.0,14,0,0,1,Actin family,,,"Dscam, Chd5, Myh8, Myh4, Myh7, Tet1, Myh2, Myh1, Triobp [Actin family], Myh6, Mical3 [Actin family], Myh3, Fer1l4, Ttc3",1.45,routine
+224.0-226.0 kDa,224.0,226.0,11,0,0,1,Histone family,,,"Trip12, Dscaml1, Heatr5b, Ptprb, Kat6a [Histone family], Scn8a, Lrrk1, Kif26b, Ckap5, Smchd1, Scn9a",1.3,routine
+226.0-228.0 kDa,226.0,228.0,12,0,0,0,,,,"Fancm, Shank1, Myh9, Ccdc88c, Dock4, Dmbt1, Crocc, Myh11, Otof, Wnk2, Scn5a, Scn2a",0.6,routine
+228.0-230.0 kDa,228.0,230.0,7,0,0,0,,,,"Myh14, Scn1a, Pcm1, Myh10, Prrc2a, Ralgapa1, Arhgap32",0.35,routine
+230.0-232.0 kDa,230.0,232.0,3,0,0,0,,,,"Plxnb1, Atg2b, Tnc",0.15,routine
+232.0-234.0 kDa,232.0,234.0,8,0,0,0,,,,"Evpl, Myo18a, Trpm6, Dock3, Espl1, Dock6, Alpk2, Myof",0.4,routine
+234.0-236.0 kDa,234.0,236.0,9,0,0,1,Actin family,,,"Baz2b, Pcnx2, Rp1, Frem3, Dock9, Cit [Actin family], Numa1, Loxhd1, Fer1l5",1.2,routine
+236.0-238.0 kDa,236.0,238.0,10,0,0,0,,,,"Malrd1, Pkd1l3, Pikfyve, Abca7, Pi4ka, Myo10, Gtf3c1, Dock11, Dysf, Tdrd6",0.5,routine
+238.0-240.0 kDa,238.0,240.0,6,0,0,0,,,,"Knl1, Med13, Myo9b, Dock8, Tecta, Sdk2",0.3,routine
+240.0-242.0 kDa,240.0,242.0,8,0,0,0,,,,"Arfgef3, Cacna1c, Sdk1, Myo7b, Pkdrej, Med12l, Dock7, Med13l",0.4,routine
+242.0-244.0 kDa,242.0,244.0,8,0,0,0,,,,"Arid1a, Ice1, Arid1b, Apc2, Svil, Cad, Asxl3, Nin",0.4,routine
+244.0-246.0 kDa,244.0,246.0,6,0,0,0,,,,"Notch3, Frem1, Snrnp200, Med12, Ints1, Sptb",0.3,routine
+246.0-248.0 kDa,246.0,248.0,8,0,0,0,,,,"Col6a6, Znf318, Cacna1d, Sorl1, Dido1, F5, Hrnr, Ahctf1",0.4,routine
+248.0-250.0 kDa,248.0,250.0,5,0,0,0,,,,"Rttn, Gpr179, Gon4l, Dock10, Unc13c",0.25,routine
+250.0-252.0 kDa,250.0,252.0,6,0,0,0,,,,"Kntc1, Ascc3, Pde4dip, Col6a4, Wnk1, Flg2",0.3,routine
+252.0-254.0 kDa,252.0,254.0,5,0,0,0,,,,"Nav3, Cspg4, Hivep3, Tln2, Abca1",0.25,routine
+254.0-256.0 kDa,254.0,256.0,7,0,0,0,,,,"Sec16a, Ptprz1, Bltp2, Urb1, Myo7a, Plce1, C2cd3",0.35,routine
+256.0-258.0 kDa,256.0,258.0,5,0,0,0,,,,"Ptprq, Cacna1e, Dop1b, Golga4, Catspert",0.25,routine
+258.0-260.0 kDa,258.0,260.0,3,0,0,0,,,,"Cic, Pcnx1, Brwd1",0.15,routine
+260.0-262.0 kDa,260.0,262.0,5,0,0,0,,,,"Abca4, Otogl, Cacna1b, Nav2, Ros1",0.25,routine
+262.0-264.0 kDa,262.0,264.0,4,0,0,1,Histone family,,,"Cacna1h, Pole, Spag17, Ep300 [Histone family]",0.95,routine
+264.0-266.0 kDa,264.0,266.0,5,0,0,1,Histone family,,,"Tasor2, Acaca, Crebbp [Histone family], Notch2, Son",1.0,routine
+266.0-268.0 kDa,266.0,268.0,6,0,0,0,,,,"F8, Rif1, Hivep2, Cnot1, Ttc28, Cacna1a",0.3,routine
+268.0-270.0 kDa,268.0,270.0,4,0,0,0,,,,"Cntrl, Dop1a, Ncor2, Tln1",0.2,routine
+270.0-272.0 kDa,270.0,272.0,7,0,0,0,,,,"Map1b, Ptpn13, Abca2, Ncor1, Bdp1, Notch1, Pkd1l2",0.35,routine
+272.0-274.0 kDa,272.0,274.0,9,0,0,0,,,,"Fasn, Fn1, Cep295, Zfhx2, Prpf8, Zdbf2, Igf2r, Spg11, Tpr",0.45,routine
+274.0-276.0 kDa,274.0,276.0,3,0,0,0,,,,"Ankrd17, Sptbn1, Acacb",0.15,routine
+276.0-278.0 kDa,276.0,278.0,4,0,0,1,Lamin family,,,"Stab1, Cep250, Stab2, Flnb [Lamin family]",0.95,routine
+278.0-280.0 kDa,278.0,280.0,2,0,0,0,,,,"Atrx, Spta1",0.1,routine
+280.0-282.0 kDa,280.0,282.0,4,0,0,1,Lamin family,,,"Polq, Gvin1, Flna [Lamin family], Jmjd1c",0.95,routine
+282.0-284.0 kDa,282.0,284.0,4,0,0,0,,,,"Cul9, Bahcc1, Znf462, Zfyve26",0.2,routine
+284.0-286.0 kDa,284.0,286.0,6,0,0,1,Histone family,,,"Mast4, Nsd1 [Histone family], Sptan1, Lrrk2, Igsf10, Setd2 [Histone family]",1.05,routine
+286.0-288.0 kDa,286.0,288.0,1,0,0,0,,,,Cenpe,0.05,routine
+288.0-290.0 kDa,288.0,290.0,4,0,1,0,,,Mtor,"Hivep1, Mtor, Cep290, Col6a5",1.7,routine
+290.0-292.0 kDa,290.0,292.0,9,0,0,1,Lamin family,,,"Hectd1, Usp9x, Unc79, Epg5, Pkd1l1, Chd8, Flnc [Lamin family], Tep1, Trrap",1.2,routine
+292.0-294.0 kDa,292.0,294.0,5,0,0,0,,,,"Piezo1, Myo9a, Usp9y, Abca12, Gcn1",0.25,routine
+294.0-296.0 kDa,294.0,296.0,4,0,0,1,Histone family,,,"Usp24, Kmt2b [Histone family], Srrm2, Col7a1",0.95,routine
+296.0-298.0 kDa,296.0,298.0,3,0,0,0,,,,"Ankrd11, Megf8, Setx",0.15,routine
+300.0-302.0 kDa,300.0,302.0,5,0,0,0,,,,"Map1a, Atr, Muc6, Zfp292, Nbeal2",0.25,routine
+302.0-304.0 kDa,302.0,304.0,3,0,0,0,,,,"Tenm3, Igfn1, Akap13",0.15,routine
+304.0-306.0 kDa,304.0,306.0,4,0,0,0,,,,"Itpr3, Tg, Chd6, Tenm1",0.2,routine
+306.0-308.0 kDa,306.0,308.0,3,0,0,0,,,,"Tenm2, Itpr2, Tnrc18",0.15,routine
+308.0-310.0 kDa,308.0,310.0,3,0,0,0,,,,"Ubr5, Tenm4, Vwf",0.15,routine
+310.0-312.0 kDa,310.0,312.0,3,0,0,0,,,,"Prrc2c, Apc, Tex15",0.15,routine
+312.0-314.0 kDa,312.0,314.0,4,0,0,0,,,,"Fbn1, Itpr1, Otog, Fbn2",0.2,routine
+314.0-316.0 kDa,314.0,316.0,1,0,0,0,,,,Nipbl,0.05,routine
+316.0-318.0 kDa,316.0,318.0,3,0,0,0,,,,"Celsr2, Lrba, Utp20",0.15,routine
+318.0-320.0 kDa,318.0,320.0,1,0,0,0,,,,Nf1,0.05,routine
+322.0-324.0 kDa,322.0,324.0,1,0,0,0,,,,Chd9,0.05,routine
+324.0-326.0 kDa,324.0,326.0,1,0,0,0,,,,Piezo2,0.05,routine
+326.0-328.0 kDa,326.0,328.0,2,0,0,0,,,,"Nbea, Bod1l",0.1,routine
+328.0-330.0 kDa,328.0,330.0,3,0,0,0,,,,"Zzef1, Mga, Pcnt",0.15,routine
+330.0-332.0 kDa,330.0,332.0,3,0,0,1,Histone family,,,"Celsr1, Ash1l [Histone family], Helz2",0.9,routine
+332.0-334.0 kDa,332.0,334.0,1,0,0,0,,,,Dsp,0.05,routine
+334.0-336.0 kDa,334.0,336.0,2,0,0,0,,,,"Chd7, Adgrg4",0.1,routine
+336.0-338.0 kDa,336.0,338.0,3,0,0,0,,,,"Dmxl1, Kalrn, Ep400",0.15,routine
+338.0-340.0 kDa,338.0,340.0,4,0,0,1,Lamin family,,,"Lama1 [Lamin family], Dmxl2, Fry, Prune2",0.95,routine
+340.0-342.0 kDa,340.0,342.0,2,0,0,0,,,,"Col12a1, Ranbp2",0.1,routine
+342.0-344.0 kDa,342.0,344.0,2,0,0,1,Lamin family,,,"Trank1, Lama2 [Lamin family]",0.85,routine
+344.0-346.0 kDa,344.0,346.0,1,0,0,0,,,,Htt,0.05,routine
+346.0-348.0 kDa,346.0,348.0,3,0,0,0,,,,"Dchs1, Cep350, Trio",0.15,routine
+348.0-350.0 kDa,348.0,350.0,1,0,0,0,,,,Atm,0.05,routine
+350.0-352.0 kDa,350.0,352.0,3,0,0,0,,,,"Frem2, Rev3l, Mki67",0.15,routine
+352.0-354.0 kDa,352.0,354.0,1,0,0,0,,,,Cfap54,0.05,routine
+354.0-356.0 kDa,354.0,356.0,2,0,0,0,,,,"Wdfy4, Speg",0.1,routine
+356.0-358.0 kDa,356.0,358.0,1,0,0,0,,,,Dnah12,0.05,routine
+358.0-360.0 kDa,358.0,360.0,3,0,0,0,,,,"Celsr3, Cplane1, Vps13a",0.15,routine
+360.0-362.0 kDa,360.0,362.0,2,0,0,0,,,,"Alms1, Cfap47",0.1,routine
+364.0-366.0 kDa,364.0,366.0,1,0,0,0,,,,Aspm,0.05,routine
+366.0-368.0 kDa,366.0,368.0,2,0,0,1,Lamin family,,,"Lama3 [Lamin family], Vcan",0.85,routine
+368.0-370.0 kDa,368.0,370.0,2,0,0,0,,,,"Muc4, Cdh23",0.1,routine
+370.0-372.0 kDa,370.0,372.0,2,0,0,0,,,,"Unc80, Brca2",0.1,routine
+376.0-378.0 kDa,376.0,378.0,1,0,0,0,,,,Szt2,0.05,routine
+386.0-388.0 kDa,386.0,388.0,3,0,1,1,NF-kB/Rel,,Reln,"Svep1, Reln [NF-kB/Rel], Csmd1",2.4,routine
+392.0-394.0 kDa,392.0,394.0,2,0,0,0,,,,"Zfhx4, Wdfy3",0.1,routine
+394.0-396.0 kDa,394.0,396.0,1,0,0,0,,,,Myo15a,0.05,routine
+398.0-400.0 kDa,398.0,400.0,3,0,0,2,Actin family; Heat shock proteins,,,"Hspg2 [Heat shock proteins], Spen [Actin family], Cubn",1.65,routine
+404.0-406.0 kDa,404.0,406.0,2,0,0,1,Lamin family,,,"Lama5 [Lamin family], Csmd3",0.85,routine
+406.0-408.0 kDa,406.0,408.0,1,0,0,0,,,,Zfhx3,0.05,routine
+408.0-410.0 kDa,408.0,410.0,2,0,0,0,,,,"Usp34, Smg1",0.1,routine
+412.0-414.0 kDa,412.0,414.0,1,0,0,0,,,,Cmya5,0.05,routine
+418.0-420.0 kDa,418.0,420.0,1,0,0,0,,,,Bsn,0.05,routine
+420.0-422.0 kDa,420.0,422.0,1,0,0,0,,,,Vps13c,0.05,routine
+424.0-426.0 kDa,424.0,426.0,2,0,0,0,,,,"Lyst, Dmd",0.1,routine
+426.0-428.0 kDa,426.0,428.0,1,0,0,0,,,,Ank2,0.05,routine
+428.0-430.0 kDa,428.0,430.0,2,0,0,2,Actin family; Histone family,,,"Xirp2 [Actin family], Kmt2a [Histone family]",1.6,routine
+434.0-436.0 kDa,434.0,436.0,1,0,0,0,,,,Akap9,0.05,routine
+442.0-444.0 kDa,442.0,444.0,1,0,0,0,,,,Fras1,0.05,routine
+444.0-446.0 kDa,444.0,446.0,2,0,0,0,,,,"Vps13b, Pkhd1",0.1,routine
+464.0-466.0 kDa,464.0,466.0,1,0,0,0,,,,Pkhd1l1,0.05,routine
+466.0-468.0 kDa,466.0,468.0,2,0,0,0,,,,"Pkd1, Dnah3",0.1,routine
+470.0-472.0 kDa,470.0,472.0,1,0,1,0,,,Prkdc,Prkdc,1.55,routine
+478.0-480.0 kDa,478.0,480.0,1,0,0,0,,,,Muc2,0.05,routine
+480.0-482.0 kDa,480.0,482.0,1,0,0,0,,,,Fat2,0.05,routine
+482.0-484.0 kDa,482.0,484.0,1,0,0,0,,,,Huwe1,0.05,routine
+486.0-488.0 kDa,486.0,488.0,1,0,0,0,,,,Dnah1,0.05,routine
+492.0-494.0 kDa,492.0,494.0,1,0,0,0,,,,Dync2h1,0.05,routine
+500.0-502.0 kDa,500.0,502.0,1,0,0,0,,,,Stard9,0.05,routine
+502.0-504.0 kDa,502.0,504.0,1,0,0,0,,,,Fat3,0.05,routine
+504.0-506.0 kDa,504.0,506.0,1,0,0,0,,,,Lrp1,0.05,routine
+508.0-510.0 kDa,508.0,510.0,1,0,0,0,,,,Apob,0.05,routine
+510.0-512.0 kDa,510.0,512.0,2,0,0,0,,,,"Dnah2, Dnah17",0.1,routine
+512.0-514.0 kDa,512.0,514.0,1,0,0,0,,,,Lrp1b,0.05,routine
+518.0-520.0 kDa,518.0,520.0,1,0,0,0,,,,Lrp2,0.05,routine
+520.0-522.0 kDa,520.0,522.0,2,0,0,0,,,,"Sacs, Mycbp2",0.1,routine
+526.0-528.0 kDa,526.0,528.0,2,0,0,0,,,,"Herc2, Dnah5",0.1,routine
+532.0-534.0 kDa,532.0,534.0,2,0,0,0,,,,"Dync1h1, Birc6",0.1,routine
+534.0-536.0 kDa,534.0,536.0,2,0,0,0,,,,"Plec, Sspo",0.1,routine
+536.0-538.0 kDa,536.0,538.0,1,0,0,0,,,,Dnhd1,0.05,routine
+540.0-542.0 kDa,540.0,542.0,3,0,0,1,Histone family,,,"Kmt2c [Histone family], Fat4, Dnah8",0.9,routine
+546.0-548.0 kDa,546.0,548.0,1,0,0,0,,,,Hmcn2,0.05,routine
+550.0-552.0 kDa,550.0,552.0,2,0,0,0,,,,"Pclo, Ryr3",0.1,routine
+554.0-556.0 kDa,554.0,556.0,1,0,0,0,,,,Bltp1,0.05,routine
+564.0-566.0 kDa,564.0,566.0,2,0,0,0,,,,"Ryr2, Ryr1",0.1,routine
+568.0-570.0 kDa,568.0,570.0,2,0,0,0,,,,"Abca13, Ush2A",0.1,routine
+572.0-574.0 kDa,572.0,574.0,1,0,0,0,,,,Ubr4,0.05,routine
+578.0-580.0 kDa,578.0,580.0,1,0,0,0,,,,Zan,0.05,routine
+580.0-582.0 kDa,580.0,582.0,1,0,0,0,,,,Hydin,0.05,routine
+584.0-586.0 kDa,584.0,586.0,1,0,0,0,,,,Rnf213,0.05,routine
+600.0-602.0 kDa,600.0,602.0,1,0,0,1,Histone family,,,Kmt2d [Histone family],0.8,routine
+610.0-612.0 kDa,610.0,612.0,1,0,0,0,,,,Hmcn1,0.05,routine
+686.0-688.0 kDa,686.0,688.0,1,0,0,0,,,,Adgrv1,0.05,routine
+692.0-694.0 kDa,692.0,694.0,1,0,0,0,,,,Muc19,0.05,routine
+722.0-724.0 kDa,722.0,724.0,1,0,0,0,,,,Eppk1,0.05,routine
+782.0-784.0 kDa,782.0,784.0,1,0,0,0,,,,Syne2,0.05,routine
+784.0-786.0 kDa,784.0,786.0,1,0,0,1,Actin family,,,Fsip2 [Actin family],0.8,routine
+830.0-832.0 kDa,830.0,832.0,1,0,0,1,Actin family,,,Macf1 [Actin family],0.8,routine
+834.0-836.0 kDa,834.0,836.0,1,0,0,0,,,,Dst,0.05,routine
+966.0-968.0 kDa,966.0,968.0,1,0,0,0,,,,Obscn,0.05,routine
+1008.0-1010.0 kDa,1008.0,1010.0,1,0,0,0,,,,Syne1,0.05,routine
+3906.0-3908.0 kDa,3906.0,3908.0,1,0,0,0,,,,Ttn,0.05,routine

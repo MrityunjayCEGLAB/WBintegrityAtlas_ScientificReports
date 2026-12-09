@@ -1,0 +1,5 @@
+rule	documented_share	ci95_lo	ci95_hi	comparator	comparator_share	threshold_set_on_comparator	note
+high-priority neighbourhood	0.7521739130434782	0.34164269911504425	1.0	all human proteins	0.6732035638194848	False	
+RNA < 1 nTPM	0.4	0.059113300492610835	0.779580854794897	same proteins, other cell lines	0.087309768693561	False	
+denoising autoencoder	0.7434782608695653	0.3986263805537344	0.9803940716911764	same proteins, other cell lines	0.1	True	
+decision table (score or ratio)	0.7434782608695653			same proteins, other cell lines	0.14200249272953885	True	documented combinations flagged 18 of 25; comparison claims flagged by both checks 5.8%; score fitted on the documented claims, so its documented share is in-sample

@@ -1,0 +1,41 @@
+Claim: MAP3K1 (runs at 167.8 kDa on SDS-PAGE, measured; theoretical 164.47 kDa) in HaCaT; neighbourhood priority (gel-mass atlas): routine
+  RNA in this line: 6.3 nTPM (percentile among 1206 lines: 50%)
+  Implausibility score (trained): 0.45 (flag threshold 0.72) -> no flag
+    (model: held-out AUC 0.84; flags 10% of unselected claims and 44% of documented impossible protein-cell line combinations; LR+ 4.4)
+  Neural expected expression in this line: 4.9 nTPM; observed/expected 1.24 (flag below 0.46) -> no flag
+    (denoising autoencoder trained on all HPA cell lines without the documented claims; flags 10% of unselected claims and 72% of documented impossible combinations)
+  Verdict: no concern from the expression checks
+
+Band at 37.09 kDa: effective candidate number 1128 (whole proteome) -> 108 (weighted by expression in HaCaT)
+Top 10 expressed proteins that could give this band:
+  ANXA2           36.75 kDa  delta  -0.34     4095.0 nTPM  share  12.8%
+  GAPDH           36.96 kDa  delta  -0.13     3157.4 nTPM  share  10.4%
+  RPL6            37.11 kDa  delta  +0.02     1797.4 nTPM  share   6.0%
+  RPLP0           36.01 kDa  delta  -1.08     2434.5 nTPM  share   4.5%
+  NPM1            36.27 kDa  delta  -0.82     1327.0 nTPM  share   3.1%
+  MT-CO1          34.60 kDa  delta  -2.49    20345.6 nTPM  share   3.0%
+  ANXA1           37.90 kDa  delta  +0.81     1068.3 nTPM  share   2.6%
+  UBC             37.81 kDa  delta  +0.72      979.6 nTPM  share   2.5%
+  HNRNPA1         35.75 kDa  delta  -1.34      979.6 nTPM  share   1.3%
+  SET             38.43 kDa  delta  +1.34      938.0 nTPM  share   1.3%
+
+Evidence profile
+  Mass crowding:      neighbourhood routine; 2070 other proteins within +/-10% of 37.1 kDa; proportional ECN (sigma 3%) 1259 (6.1% of the proteome)
+  Runs on SDS-PAGE:   measured (PUMBA) 167.8 kDa (+2% vs theoretical); by cell line: HEK293 167.4, K562 167.8 kDa ([ ] = the claimed line)
+  Band entered:       37.1 kDa - OUTSIDE +/-10% of the theoretical/reference apparent mass: ask how the band position is explained (modification, processing, isoform, gel %)
+  Tissue expression:  detected (>=1 nTPM) in 49 of 51 tissues; highest in retina (24.8), bone marrow (22.6), tonsil (22.6) nTPM [HPA tissue consensus; RNA is not protein]
+  In skin: MAP3K1 18.9 nTPM; most expressed proteins that could give a band at 37.1 kDa: RPLP0 (36.0 kDa, 3157 nTPM), GAPDH (37.0 kDa, 1648 nTPM), RPL6 (37.1 kDa, 1511 nTPM), MT-CO1 (34.6 kDa, 25267 nTPM), ANXA2 (36.8 kDa, 1023 nTPM)
+  Antibody tier:      T1 catalogued, not tested for WB in HPA/YCharOS (applies to the protein, not to the antibody used)
+  Detected forms:     modification sites phosphorylation 13; MS-detected isoforms none [experimental evidence only]
+  Protein existence:  UniProt PE1 (evidence at protein level)
+  Shared sequence:    WDR87 (333.2 kDa; HPA antigen) (* = within +/-10% of the band; potential, not demonstrated, cross-reactivity)
+  Antibodies:         506 catalogued for MAP3K1 (rank 229 when compared with the 2,070 proteins within +/-10% of 37.1 kDa); 120 in the Antibody Registry; 1,979 of 2,070 neighbours have >=1 antibody, 1,521 have >=100
+                      common markers with antibodies in the window: GAPDH (2,879), RPLP0 (358), VDAC2 (339); most antibody-rich neighbours: MS4A1 (5,225), JUN (4,237), CD28 (3,411), FCGR3A (2,923), GAPDH (2,879)
+  Antibody evidence:  HPA 0 of 0 antibodies WB-verified; YCharOS knockout test: none [vendor images not used]
+  Known fragments:    95.2 kDa (MT), 69.6 kDa (MT) [M = MEROPS, T = TopFIND, U = UniProt; * = within +/-10% of the band]
+  WB-validated:       none in HPA, YCharOS, ENCODE or PCRP - ask how the antibody used was validated
+  Overall status:     CONTRADICTED - band position contradicts the claim
+  Ask for:            uncropped blot with ladder; band mass labelled; antibody catalogue/clone and RRID; knockout/knockdown or orthogonal specificity control;
+                      positive/negative control lysates; number of replicates
+
+Evidence-prioritisation aid only - not evidence of misidentification or misconduct.

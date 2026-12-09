@@ -1,0 +1,1733 @@
+rank	gene	protein_name	uniprot	implausibility_score	score_flag	observed_nTPM	expected_nTPM	observed_over_expected	ratio_flag	pubmed_articles	documented_claims	literature_check	literature_sources_verbatim	cellosaurus_truncating_variants	genetic_flag	flagged_by
+1	LILRB5	Leukocyte immunoglobulin-like receptor subfamily B member 5	O75023	1	yes	0			no	24	0				no	score
+2	UBR4	E3 ubiquitin-protein ligase UBR4	Q5T4S7	0.995	yes	1.3			no	239	0				no	score
+3	CTNNB1	Catenin beta-1	P35222	0.991	yes	1.2	145	0.01	yes	8546	0			gene deletion (Homozygous)	yes	score + ratio + genetic
+4	BTBD6	BTB/POZ domain-containing protein 6	Q96KE9	0.987	yes	0	12.5	0.07	yes	21	0				no	score + ratio
+5	PRDX2	Peroxiredoxin-2	P32119	0.986	yes	1.3	29.6	0.07	yes	499	0				no	score + ratio
+6	MFSD1	Lysosomal dipeptide transporter MFSD1	Q9H3U5	0.981	yes	0.4	31	0.04	yes	21	0				no	score + ratio
+7	PHYKPL	5-phosphohydroxy-L-lysine phospho-lyase	Q8IUZ5	0.979	yes	0.3	10.8	0.11	yes	27	0				no	score + ratio
+8	DNASE2	Deoxyribonuclease-2-alpha	O00115	0.978	yes	0.6	19.7	0.08	yes	63	0				no	score + ratio
+9	HSPBAP1	HSPB1-associated protein 1	Q96EW2	0.978	yes	0.1			no	19	0				no	score
+10	GLMP	Glycosylated lysosomal membrane protein	Q8WWB7	0.976	yes	0	23.7	0.04	yes	21	0				no	score + ratio
+11	SCPEP1	Retinoid-inducible serine carboxypeptidase	Q9HB40	0.976	yes	0.2	10.8	0.1	yes	71	0				no	score + ratio
+12	NBPF11	NBPF family member NBPF11	Q86T75	0.975	yes	0.3			no	15	0				no	score
+13	ZNF747	Zinc finger protein 747	Q9BV97	0.974	yes	0.2	6.3	0.16	yes	22	0				no	score + ratio
+14	TMEM168	Transmembrane protein 168	Q9H0V1	0.97	yes	0.9	16.4	0.11	yes	21	0				no	score + ratio
+15	CPLANE2	Ciliogenesis and planar polarity effector 2	Q9BU20	0.965	yes	0.4			no	15	0				no	score
+16	H2BC11	Histone H2B type 1-J	P06899	0.964	yes	0	4.2	0.19	yes	120	0				no	score + ratio
+17	BOLA1	BolA-like protein 1	Q9Y3E2	0.963	yes	0.5	13.7	0.1	yes	37	0				no	score + ratio
+18	H2AC11	Histone H2A type 1	P0C0S8	0.963	yes	0	2.4	0.3	yes	76	0				no	score + ratio
+19	STPG1	O(6)-methylguanine-induced apoptosis 2	Q5TH74	0.961	yes	0	2.4	0.3	yes	8	0				no	score + ratio
+20	ZNF773	Zinc finger protein 773	Q6PK81	0.961	yes	0.6	4.2	0.31	yes	12	0				no	score + ratio
+21	HTATIP2	Protein HTATIP2	Q9BUP3	0.96	yes	0.5	68.8	0.02	yes	126	0				no	score + ratio
+22	EHBP1L1	EH domain-binding protein 1-like protein 1	Q8N3D4	0.96	yes	0.8	27.1	0.07	yes	39	0				no	score + ratio
+23	H2AJ	Histone H2A.J	Q9BTM1	0.959	yes	0.3	19.7	0.06	yes	57	0				no	score + ratio
+24	SLC9B2	Sodium/hydrogen exchanger 9B2	Q86UD5	0.958	yes	0	3.2	0.24	yes	24	0				no	score + ratio
+25	FAM83G	Protein FAM83G	A6ND36	0.956	yes	0.2	7.7	0.14	yes	0	0				no	score + ratio
+26	KBTBD7	Kelch repeat and BTB domain-containing protein 7	Q8WVZ9	0.954	yes	0.2	2	0.4	yes	59	0				no	score + ratio
+27	POGLUT3	Protein O-glucosyltransferase 3	Q7Z4H8	0.952	yes	0.3	13.1	0.09	yes	36	0				no	score + ratio
+28	DTX3	E3 ubiquitin-protein ligase DTX3	Q8N9I9	0.952	yes	0	6	0.14	yes	37	0				no	score + ratio
+29	BDH1	D-beta-hydroxybutyrate dehydrogenase, mitochondrial	Q02338	0.952	yes	0	2.4	0.3	yes	47	0				no	score + ratio
+30	ZNF256	Zinc finger protein 256	Q9Y2P7	0.95	yes	0	3.2	0.24	yes	9	0				no	score + ratio
+31	IFI30	Gamma-interferon-inducible lysosomal thiol reductase	P13284	0.947	yes	0.9	35.4	0.05	yes	76	0				no	score + ratio
+32	PRMT9	Protein arginine N-methyltransferase 9	Q6P2P2	0.947	yes	0.9			no	29	0				no	score
+33	NR4A1	Nuclear receptor subfamily 4immunitygroup A member 1	P22736	0.946	yes	0.2	3.4	0.27	yes	711	0				no	score + ratio
+34	MMACHC	Cyanocobalamin reductase / alkylcobalamin dealkylase	Q9Y4U1	0.945	yes	0.8	4.9	0.31	yes	196	0				no	score + ratio
+35	ZNF772	Zinc finger protein 772	Q68DY9	0.945	yes	0.1	2	0.37	yes	10	0				no	score + ratio
+36	GNE	Bifunctional UDP-N-acetylglucosamine 2-epimerase/N-acetylmannosamine k	Q9Y223	0.944	yes	1.2	10.3	0.19	yes	160	0				no	score + ratio
+37	PAQR7	Membrane progestin receptor alpha	Q86WK9	0.943	yes	0.3	6	0.18	yes	49	0				no	score + ratio
+38	ACSF2	Medium-chain acyl-CoA ligase ACSF2, mitochondrial	Q96CM8	0.942	yes	0.6	9.4	0.16	yes	35	0				no	score + ratio
+39	MYD88	Myeloid differentiation primary response protein MyD88	Q99836	0.942	yes	1.5	8.5	0.26	yes	1727	0				no	score + ratio
+40	ZNF10	Zinc finger protein 10	P21506	0.942	yes	0.6	4.2	0.31	yes	45	0				no	score + ratio
+41	PSMB8	Proteasome subunit beta type-8	P28062	0.941	yes	0.1	8.5	0.11	yes	179	0				no	score + ratio
+42	TMEM216	Transmembrane protein 216	Q9P0N5	0.941	yes	0.8	4.7	0.32	yes	27	0				no	score + ratio
+43	PRXL2A	Peroxiredoxin-like 2A	Q9BRX8	0.94	yes	0.5	24.8	0.06	yes	48	0				no	score + ratio
+44	TRAF5	TNF receptor-associated factor 5	O00463	0.94	yes	0.2	4.4	0.22	yes	162	0				no	score + ratio
+45	ENKD1	Enkurin domain-containing protein 1	Q9H0I2	0.939	yes	0.8	5.4	0.28	yes	41	0				no	score + ratio
+46	H2AC25	Histone H2A type 3	Q7L7L0	0.939	yes	0	1.8	0.35	yes	70	0				no	score + ratio
+47	TTC5	Tetratricopeptide repeat protein 5	Q8N0Z6	0.938	yes	1			no	37	0				no	score
+48	UBE2L6	Ubiquitin/ISG15-conjugating enzyme E2 L6	O14933	0.937	yes	1.2	37.1	0.06	yes	104	0				no	score + ratio
+49	NPDC1	Neural proliferation differentiation and control protein 1	Q9NQX5	0.934	yes	0.7	19.7	0.08	yes	32	0				no	score + ratio
+50	FKBP14	Peptidyl-prolyl cis-trans isomerase FKBP14	Q9NWM8	0.933	yes	0.7	8.5	0.18	yes	55	0				no	score + ratio
+51	SAMD10	Sterile alpha motif domain-containing protein 10	Q9BYL1	0.933	yes	0.3	5.2	0.21	yes	9	0				no	score + ratio
+52	GCAT	2-amino-3-ketobutyrate coenzyme A ligase, mitochondrial	O75600	0.932	yes	1.5	7.7	0.28	yes	42	0				no	score + ratio
+53	ZNF518B	Zinc finger protein 518B	Q9C0D4	0.931	yes	0	1.8	0.35	yes	21	0				no	score + ratio
+54	SGK3	Serine/threonine-protein kinase Sgk3	Q96BR1	0.93	yes	0.6	2.8	0.42	yes	101	0				no	score + ratio
+55	RSC1A1	Regulatory solute carrier protein family 1 member 1	Q92681	0.93	yes	0.1	1.1	0.52	no	0	0				no	score
+56	GALC	Galactocerebrosidase	P54803	0.929	yes	0	0.4	0.74	no	91	0				no	score
+57	HYI	Putative hydroxypyruvate isomerase	Q5T013	0.927	yes	0.1	18	0.06	yes	19	0				no	score + ratio
+58	OXCT1	Succinyl-CoA:3-ketoacid coenzyme A transferase 1, mitochondrial	P55809	0.927	yes	1.7	14.3	0.18	yes	81	0				no	score + ratio
+59	DNAJC15	DnaJ homolog subfamily C member 15	Q9Y5T4	0.926	yes	0	0.8	0.55	no	40	0				no	score
+60	ZBTB42	Zinc finger and BTB domain-containing protein 42	B2RXF5	0.926	yes	0.4	1.6	0.55	no	15	0				no	score
+61	GPR19	Probable G protein-coupled receptor 19	Q15760	0.923	yes	0	1.7	0.37	yes	26	0				no	score + ratio
+62	TMEM25	Transmembrane protein 25	Q86YD3	0.923	yes	0.1	1.3	0.48	no	26	0				no	score
+63	MAP3K6	Mitogen-activated protein kinase kinase kinase 6	O95382	0.92	yes	0.5	4.2	0.28	yes	37	0				no	score + ratio
+64	IFT74	Intraflagellar transport protein 74 homolog	Q96LB3	0.92	yes	1.5	7	0.31	yes	86	0				no	score + ratio
+65	C5orf63	Glutaredoxin-like protein C5orf63	A6NC05	0.92	yes	0	1.7	0.37	yes	3	0				no	score + ratio
+66	ARHGEF19	Rho guanine nucleotide exchange factor 19	Q8IW93	0.92	yes	0.3	2.2	0.4	yes	21	0				no	score + ratio
+67	SH3BP1	SH3 domain-binding protein 1	Q9Y3L3	0.92	yes	0.5	2	0.5	no	45	0				no	score
+68	ZFP69	Zinc finger protein 69 homolog	Q49AA0	0.919	yes	0.4	1.5	0.57	no	12	0				no	score
+69	SLC10A7	Sodium/bile acid cotransporter 7	Q0GE19	0.918	yes	1.4	3.6	0.52	no	30	0				no	score
+70	CCDC126	Coiled-coil domain-containing protein 126	Q96EE4	0.917	yes	1.2	2.8	0.57	no	12	0				no	score
+71	KLHL26	Kelch-like protein 26	Q53HC5	0.917	yes	1.5			no	39	0				no	score
+72	RIOX1	Ribosomal oxygenase 1	Q9H6W3	0.916	yes	2	8.1	0.32	yes	63	0				no	score + ratio
+73	TIGD2	Tigger transposable element-derived protein 2	Q4W5G0	0.916	yes	1.3	3.4	0.52	no	14	0				no	score
+74	ZNF30	Zinc finger protein 30	P17039	0.916	yes	0.5	1.8	0.52	no	12	0				no	score
+75	TSPAN13	Tetraspanin-13	O95857	0.915	yes	0.9	18	0.1	yes	35	0				no	score + ratio
+76	APOC1	Apolipoprotein C-I	P02654	0.915	yes	0.1	5.2	0.18	yes	264	0				no	score + ratio
+77	CTH	Cystathionine gamma-lyase	P32929	0.915	yes	0.6	3	0.4	yes	123	0				no	score + ratio
+78	ARID5B	AT-rich interactive domain-containing protein 5B	Q14865	0.914	yes	0.5	5.7	0.22	yes	166	0				no	score + ratio
+79	ALDH6A1	Methylmalonate-semialdehyde/malonate-semialdehyde dehydrogenase [acyla	Q02252	0.914	yes	1.4	4.2	0.46	yes	56	0				no	score + ratio
+80	RAB3A	Ras-related protein Rab-3A	P20336	0.912	yes	0.4	1.4	0.59	no	105	0				no	score
+81	EHHADH	Peroxisomal bifunctional enzyme	Q08426	0.911	yes	0.3	8.9	0.13	yes	103	0				no	score + ratio
+82	INPP4B	Inositol polyphosphate 4-phosphatase type II	O15327	0.911	yes	0	2.7	0.27	yes	82	0				no	score + ratio
+83	MDK	Midkine	P21741	0.91	yes	1.4	55.2	0.04	yes	238	0				no	score + ratio
+84	CRYBG1	Beta/gamma crystallin domain-containing protein 1	Q9Y4K1	0.91	yes	0.1	6.3	0.15	yes	67	0				no	score + ratio
+85	PEX11G	Peroxisomal membrane protein 11C	Q96HA9	0.909	yes	0.1	1.3	0.48	no	13	0				no	score
+86	MXD1	Max dimerization protein 1	Q05195	0.909	yes	1	2.5	0.57	no	187	0				no	score
+87	RPP25	Ribonuclease P protein subunit p25	Q9BUL9	0.908	yes	0.1	2.5	0.31	yes	42	0				no	score + ratio
+88	ARHGAP45	Rho GTPase-activating protein 45	Q92619	0.908	yes	0.1	2.2	0.34	yes	56	0				no	score + ratio
+89	TUBGCP5	Gamma-tubulin complex component 5	Q96RT8	0.908	yes	2.8			no	58	0				no	score
+90	L2HGDH	L-2-hydroxyglutarate dehydrogenase, mitochondrial	Q9H9P8	0.907	yes	2.2	7.4	0.39	yes	101	0				no	score + ratio
+91	CILK1	Serine/threonine-protein kinase ICK	Q9UPZ9	0.907	yes	1.4	3.4	0.55	no	68	0				no	score
+92	TESK2	Dual specificity testis-specific protein kinase 2	Q96S53	0.907	yes	0.2	0.7	0.71	no	29	0				no	score
+93	APH1B	Gamma-secretase subunit APH-1B	Q8WW43	0.906	yes	0.7	4.4	0.31	yes	52	0				no	score + ratio
+94	ABCA7	Phospholipid-transporting ATPase ABCA7	Q8IZY2	0.906	yes	0.7	2.4	0.5	no	180	0				no	score
+95	ZNF549	Zinc finger protein 549	Q6P9A3	0.905	yes	0.4	1.7	0.52	no	11	0				no	score
+96	C17orf100	Uncharacterized protein C17orf100	A8MU93	0.905	yes	0.6	1.7	0.59	no	2	0				no	score
+97	ZNF22	Zinc finger protein 22	P17026	0.904	yes	1.5	13.7	0.17	yes	41	0				no	score + ratio
+98	KLHDC8B	Kelch domain-containing protein 8B	Q8IXV7	0.903	yes	0.2	4	0.24	yes	20	0				no	score + ratio
+99	GSAP	Gamma-secretase-activating protein	A4D1B5	0.903	yes	0	2.5	0.28	yes	26	0				no	score + ratio
+100	DGKA	Diacylglycerol kinase alpha	P23743	0.903	yes	1.2	4	0.44	yes	72	0				no	score + ratio
+101	TXNDC16	Thioredoxin domain-containing protein 16	Q9P2K2	0.903	yes	1.1	2.2	0.65	no	30	0				no	score
+102	BDH2	Dehydrogenase/reductase SDR family member 6	Q9BUT1	0.902	yes	1.1	7	0.26	yes	49	0				no	score + ratio
+103	H2BC9	Histone H2B type 1-H	Q93079	0.902	yes	0	1.3	0.44	yes	69	0				no	score + ratio
+104	EHD3	EH domain-containing protein 3	Q9NZN3	0.902	yes	0	1.2	0.46	yes	62	0				no	score + ratio
+105	IRAK1BP1	Interleukin-1 receptor-associated kinase 1-binding protein 1	Q5VVH5	0.902	yes	0.6			no	16	0				no	score
+106	MANBA	Beta-mannosidase	O00462	0.901	yes	0.6	2.5	0.46	yes	57	0				no	score + ratio
+107	SLC27A5	Long-chain fatty acid transport protein 5	Q9Y2P5	0.9	yes	0.8	8.5	0.19	yes	32	0				no	score + ratio
+108	CYBRD1	Plasma membrane ascorbate-dependent reductase CYBRD1	Q53TN4	0.9	yes	0.1	3.6	0.24	yes	78	0				no	score + ratio
+109	PPM1N	Probable protein phosphatase 1N	Q8N819	0.9	yes	0.7	3.4	0.39	yes	6	0				no	score + ratio
+110	PDE4A	3',5'-cyclic-AMP phosphodiesterase 4A	P27815	0.899	yes	0.2	3.8	0.25	yes	178	0				no	score + ratio
+111	SLC25A42	Mitochondrial coenzyme A transporter SLC25A42	Q86VD7	0.899	yes	0.9	2	0.65	no	20	0				no	score
+112	HDAC5	Histone deacetylase 5	Q9UQL6	0.898	yes	2.1	8.9	0.31	yes	341	0				no	score + ratio
+113	CMBL	Carboxymethylenebutenolidase homolog	Q96DG6	0.897	yes	0.2	7.4	0.14	yes	50	0				no	score + ratio
+114	FAM50B	Protein FAM50B	Q9Y247	0.897	yes	0	6	0.14	yes	32	0				no	score + ratio
+115	TMEM150A	Transmembrane protein 150A	Q86TG1	0.897	yes	1.4	7.4	0.28	yes	22	0				no	score + ratio
+116	FAM13A	Protein FAM13A	O94988	0.897	yes	0.8	4.9	0.31	yes	114	0				no	score + ratio
+117	DHRS1	Dehydrogenase/reductase SDR family member 1	Q96LJ7	0.897	yes	1.2	4.2	0.42	yes	36	0				no	score + ratio
+118	SLC31A2	Protein SLC31A2	O15432	0.897	yes	0.3	1.8	0.46	yes	34	0				no	score + ratio
+119	AUNIP	Aurora kinase A- and ninein-interacting protein	Q9H7T9	0.897	yes	2.1	5.2	0.5	no	30	0				no	score
+120	ARL4D	ADP-ribosylation factor-like protein 4D	P49703	0.896	yes	0.6	18.9	0.08	yes	24	0				no	score + ratio
+121	ZNF785	Zinc finger protein 785	A8K8V0	0.896	yes	1.3	8.1	0.25	yes	16	0				no	score + ratio
+122	TM7SF2	Delta(14)-sterol reductase TM7SF2	O76062	0.896	yes	1.2	6.3	0.3	yes	31	0				no	score + ratio
+123	FBXO6	F-box only protein 6	Q9NRD1	0.896	yes	0.5	3.2	0.35	yes	68	0				no	score + ratio
+124	MINDY1	Ubiquitin carboxyl-terminal hydrolase MINDY-1	Q8N5J2	0.895	yes	1.6	4.7	0.46	yes	32	0				no	score + ratio
+125	ZNF221	Zinc finger protein 221	Q9UK13	0.895	yes	0	0.8	0.55	no	15	0				no	score
+126	IFIT5	Interferon-induced protein with tetratricopeptide repeats 5	Q13325	0.894	yes	1.4	9.4	0.23	yes	83	0				no	score + ratio
+127	ATPAF2	ATP synthase mitochondrial F1 complex assembly factor 2	Q8N5M1	0.894	yes	3.4	10.3	0.39	yes	46	0				no	score + ratio
+128	BBS5	BBSome complex member BBS5	Q8N3I7	0.894	yes	0.9	3.4	0.44	yes	67	0				no	score + ratio
+129	MDP1	Magnesium-dependent phosphatase 1	Q86V88	0.894	yes	2	4.9	0.5	no	18	0				no	score
+130	DGKE	Diacylglycerol kinase epsilon	P52429	0.894	yes	0.7	2.2	0.52	no	104	0				no	score
+131	JMJD7	Bifunctional peptidase and (3S)-lysyl hydroxylase JMJD7	P0C870	0.893	yes	1.8	6	0.4	yes	26	0				no	score + ratio
+132	FAM234B	Protein FAM234B	A2RU67	0.893	yes	1.2	2.4	0.65	no	25	0				no	score
+133	KIAA0586	Protein TALPID3	Q9BVV6	0.893	yes	2.7			no	58	0				no	score
+134	H1-0	Histone H1.0	P07305	0.892	yes	2.4	18.9	0.17	yes	208	0				no	score + ratio
+135	ABHD8	Protein ABHD8	Q96I13	0.892	yes	1.7	8.1	0.3	yes	17	0				no	score + ratio
+136	PXYLP1	2-phosphoxylose phosphatase 1	Q8TE99	0.892	yes	0.9	4	0.39	yes	14	0				no	score + ratio
+137	ATXN7L1	Ataxin-7-like protein 1	Q9ULK2	0.892	yes	1.2	3.6	0.48	no	32	0				no	score
+138	MEST	Mesoderm-specific transcript homolog protein	Q5EB52	0.891	yes	0.8	6.3	0.25	yes	89	0				no	score + ratio
+139	FAM76A	Protein FAM76A	Q8TAV0	0.891	yes	2.8			no	17	0				no	score
+140	IGFBP4	Insulin-like growth factor-binding protein 4	P22692	0.89	yes	0.7	11.3	0.14	yes	129	0				no	score + ratio
+141	TRAF3IP2	E3 ubiquitin ligase TRAF3IP2	O43734	0.89	yes	2	12.5	0.22	yes	170	0				no	score + ratio
+142	LOXL3	Lysyl oxidase homolog 3	P58215	0.89	yes	0.2	1.5	0.48	no	64	0				no	score
+143	KPTN	KICSTOR complex protein kaptin	Q9Y664	0.89	yes	2.4	5.4	0.52	no	35	0				no	score
+144	ALKBH1	Nucleic acid dioxygenase ALKBH1	Q13686	0.89	yes	2			no	105	0				no	score
+145	LRRK1	Leucine-rich repeat serine/threonine-protein kinase 1	Q38SD2	0.889	yes	0.3	4.2	0.25	yes	75	0				no	score + ratio
+146	STEAP1	STEAP1 protein	Q9UHE8	0.889	yes	0.1	2.5	0.31	yes	110	0				no	score + ratio
+147	ICAM5	Intercellular adhesion molecule 5	Q9UMF0	0.889	yes	0	0.7	0.59	no	80	0				no	score
+148	WDTC1	WD and tetratricopeptide repeats protein 1	Q8N5D0	0.888	yes	2.8	6.3	0.52	no	60	0				no	score
+149	GFOD1	Glucose-fructose oxidoreductase domain-containing protein 1	Q9NXC2	0.888	yes	0.4	0.8	0.81	no	33	0				no	score
+150	MANSC1	MANSC domain-containing protein 1	Q9H8J5	0.887	yes	0.1	1.6	0.42	yes	11	0				no	score + ratio
+151	EPOR	Erythropoietin receptor	P19235	0.887	yes	0.7	2.1	0.55	no	260	0				no	score
+152	AGAP9	Arf-GAP with GTPase, ANK repeat and PH domain-containing protein 9	Q5VTM2	0.886	yes	1.4	11.3	0.19	yes	6	0				no	score + ratio
+153	APOLD1	Apolipoprotein L domain-containing protein 1	Q96LR9	0.886	yes	0.4	1.7	0.52	no	19	0				no	score
+154	CTSF	Cathepsin F	Q9UBX1	0.886	yes	0	0.9	0.52	no	54	0				no	score
+155	FRAT1	Proto-oncogene FRAT1	Q92837	0.886	yes	0.1	0.8	0.62	no	64	0				no	score
+156	ZNF436	Zinc finger protein 436	Q9C0F3	0.886	yes	1.4			no	30	0				no	score
+157	ZNF619	Zinc finger protein 619	Q8N2I2	0.886	yes	1			no	7	0				no	score
+158	PRTFDC1	Phosphoribosyltransferase domain-containing protein 1	Q9NRG1	0.885	yes	0.1	6	0.16	yes	34	0				no	score + ratio
+159	CDKN2A	Cyclin-dependent kinase inhibitor 2A	P42771	0.885	yes	0.2	4.2	0.23	yes	4326	0			gene deletion (Homozygous)	yes	score + ratio + genetic
+160	FAM221A	Protein FAM221A	A4D161	0.885	yes	0	1.8	0.35	yes	12	0				no	score + ratio
+161	CASP9	Caspase-9	P55211	0.885	yes	2.8	7.4	0.46	yes	2912	0				no	score + ratio
+162	RTTN	Rotatin	Q86VV8	0.885	yes	1.1	2.7	0.57	no	41	0				no	score
+163	CORO1A	Coronin-1A	P31146	0.885	yes	0.8	2	0.62	no	98	0				no	score
+164	HENMT1	Small RNA 2'-O-methyltransferase	Q5T8I9	0.885	yes	0	0.4	0.71	no	20	0				no	score
+165	ETV2	ETS translocation variant 2	O00321	0.885	yes	0.2			no	67	0				no	score
+166	PLEKHG5	Pleckstrin homology domain-containing family G member 5	O94827	0.884	yes	0.7	5.2	0.27	yes	35	0				no	score + ratio
+167	STAT5A	Signal transducer and activator of transcription 5A	P42229	0.884	yes	0.1	2.4	0.32	yes	763	0				no	score + ratio
+168	KAZALD1	Kazal-type serine protease inhibitor domain-containing protein 1	Q96I82	0.884	yes	0.2	1	0.59	no	23	0				no	score
+169	MRFAP1L1	MORF4 family-associated protein 1-like 1	Q96HT8	0.884	yes	9.4			no	25	0				no	score
+170	ASB13	Ankyrin repeat and SOCS box protein 13	Q8WXK3	0.882	yes	1.8	11.3	0.23	yes	29	0				no	score + ratio
+171	RPS6KL1	Ribosomal protein S6 kinase-like 1	Q9Y6S9	0.882	yes	0	1.4	0.42	yes	12	0				no	score + ratio
+172	LIN52	Protein lin-52 homolog	Q52LA3	0.882	yes	2.7			no	41	0				no	score
+173	ZNF34	Zinc finger protein 34	Q8IZ26	0.882	yes	1.5			no	22	0				no	score
+174	TGFB1I1	Transforming growth factor beta-1-induced transcript 1 protein	O43294	0.881	yes	0	6	0.14	yes	178	0				no	score + ratio
+175	DNAAF3	Dynein axonemal assembly factor 3	Q8N9W5	0.881	yes	0	2.1	0.32	yes	23	0				no	score + ratio
+176	PLAG1	Zinc finger protein PLAG1	Q6DJT9	0.881	yes	0	0.3	0.77	no	248	0				no	score
+177	MECR	Enoyl-[acyl-carrier-protein] reductase, mitochondrial	Q9BV79	0.881	yes	2.1			no	38	0				no	score
+178	SPATA7	Spermatogenesis-associated protein 7	Q9P0W8	0.881	yes	1.1			no	56	0				no	score
+179	ZNF331	Zinc finger protein 331	Q9NQX6	0.88	yes	0.9	2.2	0.59	no	56	0				no	score
+180	TBCK	TBC domain-containing protein kinase-like protein	Q8TEA7	0.879	yes	1.6	4.7	0.46	yes	55	0				no	score + ratio
+181	KIAA0513	Uncharacterized protein KIAA0513	O60268	0.879	yes	0.8	2.8	0.48	no	22	0				no	score
+182	BEX2	Protein BEX2	Q9BXY8	0.878	yes	0	4.2	0.19	yes	37	0				no	score + ratio
+183	FKBP7	Peptidyl-prolyl cis-trans isomerase FKBP7	Q9Y680	0.878	yes	0.6	4.9	0.27	yes	37	0				no	score + ratio
+184	ARG2	Arginase-2, mitochondrial	P78540	0.878	yes	0.9	2.1	0.62	no	191	0				no	score
+185	NPL	N-acetylneuraminate lyase	Q9BXD5	0.878	yes	0	0.6	0.62	no	19	0				no	score
+186	HSD17B6	17-beta-hydroxysteroid dehydrogenase type 6	O14756	0.878	yes	0.1	0.6	0.68	no	34	0				no	score
+187	ACTR10	Actin-related protein 10	Q9NZ32	0.878	yes	1.7			no	53	0				no	score
+188	CAMK2D	Calcium/calmodulin-dependent protein kinase type II subunit delta	Q13557	0.877	yes	2	13.7	0.2	yes	214	0				no	score + ratio
+189	RAB3D	Ras-related protein Rab-3D	O95716	0.877	yes	1.1	4.4	0.39	yes	75	0				no	score + ratio
+190	AGFG2	Arf-GAP domain and FG repeat-containing protein 2	O95081	0.877	yes	1.8	6	0.4	yes	33	0				no	score + ratio
+191	SMDT1	Essential MCU regulator, mitochondrial	Q9H4I9	0.877	yes	1.5	2.8	0.65	no	49	0				no	score
+192	TECPR2	Tectonin beta-propeller repeat-containing protein 2	O15040	0.877	yes	2.2			no	39	0				no	score
+193	FBLIM1	Filamin-binding LIM protein 1	Q8WUP2	0.876	yes	0.4	4.2	0.27	yes	78	0				no	score + ratio
+194	NMB	Neuromedin-B	P08949	0.876	yes	1.6	7.7	0.3	yes	37	0				no	score + ratio
+195	ZNF470	Zinc finger protein 470	Q6ECI4	0.876	yes	0	0.7	0.59	no	14	0				no	score
+196	NBPF3	NBPF family member NBPF3	Q9H094	0.876	yes	0.2	0.9	0.62	no	29	0				no	score
+197	PMEL	Melanocyte protein PMEL	P40967	0.875	yes	0.7	2.1	0.55	no	713	0				no	score
+198	DENND2D	DENN domain-containing protein 2D	Q9H6A0	0.874	yes	0	4.2	0.19	yes	29	0				no	score + ratio
+199	TMEM17	Transmembrane protein 17	Q86X19	0.874	yes	0.6	2.5	0.46	yes	14	0				no	score + ratio
+200	USP53	Ubiquitin carboxyl-terminal hydrolase 53	Q70EK8	0.874	yes	1.2	2.7	0.59	no	64	0				no	score
+201	SYNE3	Nesprin-3	Q6ZMZ3	0.874	yes	0	0.3	0.77	no	52	0				no	score
+202	ACACA	Acetyl-CoA carboxylase 1	Q13085	0.873	yes	3.8	19.7	0.23	yes	347	0				no	score + ratio
+203	INPP1	Inositol polyphosphate 1-phosphatase	P49441	0.873	yes	1.7	8.1	0.3	yes	38	0				no	score + ratio
+204	FNDC10	Fibronectin type III domain-containing protein 10	F2Z333	0.873	yes	0.2	2.8	0.31	yes	5	0				no	score + ratio
+205	IFNLR1	Interferon lambda receptor 1	Q8IU57	0.873	yes	0	1.6	0.39	yes	84	0				no	score + ratio
+206	EMB	Embigin	Q6PCB8	0.873	yes	0.2	1.3	0.52	no	19	0				no	score
+207	IFI6	Interferon alpha-inducible protein 6	P09912	0.872	yes	2.4	18.9	0.17	yes	74	0				no	score + ratio
+208	IFT122	Intraflagellar transport protein 122 homolog	Q9HBG6	0.872	yes	0.7	2.5	0.48	no	51	0				no	score
+209	FRRS1	Ferric reductase 1	Q6ZNA5	0.872	yes	0.8	2.4	0.55	no	8	0				no	score
+210	ICAM1	Intercellular adhesion molecule 1	P05362	0.871	yes	0.4	25.9	0.05	yes	2181	0				no	score + ratio
+211	ACSS1	Acetyl-coenzyme A synthetase 2-like, mitochondrial	Q9NUB1	0.871	yes	0.3	3.6	0.28	yes	46	0				no	score + ratio
+212	KHK	Ketohexokinase	P50053	0.871	yes	0.9	4.9	0.32	yes	48	0				no	score + ratio
+213	TMEM106A	Transmembrane protein 106A	Q96A25	0.871	yes	0.2	2.7	0.32	yes	16	0				no	score + ratio
+214	FBXO16	F-box only protein 16	Q8IX29	0.871	yes	0.8	4	0.37	yes	20	0				no	score + ratio
+215	NIPAL3	NIPA-like protein 3	Q6P499	0.871	yes	3	9.4	0.39	yes	22	0				no	score + ratio
+216	STK38L	Serine/threonine-protein kinase 38-like	Q9Y2H1	0.871	yes	3.2	9.8	0.39	yes	103	0				no	score + ratio
+217	CCDC125	Coiled-coil domain-containing protein 125	Q86Z20	0.871	yes	1.4	4.2	0.46	yes	8	0				no	score + ratio
+218	SECTM1	Secreted and transmembrane protein 1	Q8WVN6	0.871	yes	0	1.2	0.46	yes	32	0				no	score + ratio
+219	SLC25A35	Solute carrier family 25 member 35	Q3KQZ1	0.871	yes	1.7	4.9	0.46	yes	13	0				no	score + ratio
+220	AASDH	Beta-alanine-activating enzyme	Q4L235	0.871	yes	2.4			no	24	0				no	score
+221	FKBP1B	Peptidyl-prolyl cis-trans isomerase FKBP1B	P68106	0.87	yes	0.1	1.7	0.4	yes	49	0				no	score + ratio
+222	LNP1	Leukemia NUP98 fusion partner 1	A1A4G5	0.87	yes	0.7	2.8	0.44	yes	8	0				no	score + ratio
+223	MICB	MHC class I polypeptide-related sequence B	Q29980	0.87	yes	0	0.8	0.55	no	447	0				no	score
+224	ZNF846	Zinc finger protein 846	Q147U1	0.87	yes	1	1.7	0.74	no	9	0				no	score
+225	SIRT4	NAD-dependent protein lipoamidase sirtuin-4, mitochondrial	Q9Y6E7	0.87	yes	0.1			no	157	0				no	score
+226	VCPKMT	Protein N-lysine methyltransferase METTL21D	Q9H867	0.87	yes	2			no	21	0				no	score
+227	PC	Pyruvate carboxylase, mitochondrial	P11498	0.869	yes	1.4	4	0.48	no	180	0				no	score
+228	LMTK3	Serine/threonine-protein kinase LMTK3	Q96Q04	0.869	yes	0	0.9	0.52	no	55	0				no	score
+229	LDLRAP1	Low density lipoprotein receptor adapter protein 1	Q5SW96	0.868	yes	2.7	7.7	0.42	yes	146	0				no	score + ratio
+230	MAST1	Microtubule-associated serine/threonine-protein kinase 1	Q9Y2H9	0.868	yes	0	1.3	0.44	yes	43	0				no	score + ratio
+231	PTK2B	Protein-tyrosine kinase 2-beta	Q14289	0.868	yes	1.1	3.2	0.5	no	408	0				no	score
+232	CARD16	Caspase recruitment domain-containing protein 16	Q5EG05	0.868	yes	0	0.9	0.52	no	28	0				no	score
+233	CCDC15	Coiled-coil domain-containing protein 15	Q0P6D6	0.868	yes	0.7	1.1	0.81	no	21	0				no	score
+234	HERC3	Probable E3 ubiquitin-protein ligase HERC3	Q15034	0.868	yes	1.8	2.4	0.84	no	42	0				no	score
+235	ENTPD5	Nucleoside diphosphate phosphatase ENTPD5	O75356	0.868	yes	3			no	54	0				no	score
+236	SIX1	Homeobox protein SIX1	Q15475	0.867	yes	0.2	2.1	0.39	yes	327	0				no	score + ratio
+237	SLC43A1	Large neutral amino acids transporter small subunit 3	O75387	0.867	yes	0.4	1.4	0.59	no	43	0				no	score
+238	MAST4	Microtubule-associated serine/threonine-protein kinase 4	O15021	0.867	yes	0.5	0.8	0.81	no	44	0				no	score
+239	GAMT	Guanidinoacetate N-methyltransferase	Q14353	0.866	yes	2.7	46.3	0.08	yes	102	0				no	score + ratio
+240	IFITM2	Interferon-induced transmembrane protein 2	Q01629	0.866	yes	1.1	9.4	0.2	yes	106	0				no	score + ratio
+241	ALDH4A1	Delta-1-pyrroline-5-carboxylate dehydrogenase, mitochondrial	P30038	0.866	yes	2.7	15	0.23	yes	75	0				no	score + ratio
+242	PLTP	Phospholipid transfer protein	P55058	0.866	yes	0.4	3.4	0.32	yes	190	0				no	score + ratio
+243	SOCS7	Suppressor of cytokine signaling 7	O14512	0.866	yes	2.7	9.8	0.34	yes	45	0				no	score + ratio
+244	ABCA5	Cholesterol transporter ABCA5	Q8WWZ7	0.866	yes	0.4	1.2	0.65	no	48	0				no	score
+245	SLC25A33	Solute carrier family 25 member 33	Q9BSK2	0.866	yes	2	3.2	0.71	no	28	0				no	score
+246	CLEC11A	C-type lectin domain family 11 member A	Q9Y240	0.865	yes	0.1	2.4	0.32	yes	42	0				no	score + ratio
+247	CRACR2A	EF-hand calcium-binding domain-containing protein 4B	Q9BSW2	0.865	yes	0	1.1	0.48	no	52	0				no	score
+248	TENT5A	Terminal nucleotidyltransferase 5A	Q96IP4	0.865	yes	0.6	2	0.55	no	51	0				no	score
+249	DEF6	Differentially expressed in FDCP 6 homolog	Q9H4E7	0.865	yes	0	0.2	0.81	no	44	0				no	score
+250	B4GAT1	Beta-1,4-glucuronyltransferase 1	O43505	0.864	yes	3.4	20.7	0.2	yes	58	0				no	score + ratio
+251	ELAPOR2	Endosome/lysosome-associated apoptosis and autophagy regulator family 	A8MWY0	0.864	yes	0	1.3	0.44	yes	15	0				no	score + ratio
+252	EPS8L1	Epidermal growth factor receptor kinase substrate 8-like protein 1	Q8TE68	0.864	yes	0	1.1	0.48	no	29	0				no	score
+253	USP2	Ubiquitin carboxyl-terminal hydrolase 2	O75604	0.863	yes	0	1.4	0.42	yes	210	0				no	score + ratio
+254	BORCS5	BLOC-1-related complex subunit 5	Q969J3	0.863	yes	1.8			no	30	0				no	score
+255	FBXO27	F-box only protein 27	Q8NI29	0.862	yes	0.7	6.3	0.23	yes	20	0				no	score + ratio
+256	GALNT6	Polypeptide N-acetylgalactosaminyltransferase 6	Q8NCL4	0.862	yes	0.3	1.3	0.57	no	43	0				no	score
+257	DIXDC1	Dixin	Q155Q3	0.861	yes	0.6	6.7	0.21	yes	55	0				no	score + ratio
+258	ATXN3	Ataxin-3	P54252	0.861	yes	2.8			no	689	0				no	score
+259	ZSWIM3	Zinc finger SWIM domain-containing protein 3	Q96MP5	0.861	yes	1.4			no	11	0				no	score
+260	FAM229B	Protein FAM229B	Q4G0N7	0.86	yes	1.6	7.4	0.31	yes	3	0				no	score + ratio
+261	CCDC106	Coiled-coil domain-containing protein 106	Q9BWC9	0.86	yes	2	6	0.42	yes	33	0				no	score + ratio
+262	YIPF1	Protein YIPF1	Q9Y548	0.86	yes	3	7.7	0.46	yes	30	0				no	score + ratio
+263	DKK1	Dickkopf-related protein 1	O94907	0.859	yes	0.1	3.4	0.25	yes	1301	0				no	score + ratio
+264	FAM131A	Protein FAM131A	Q6UXB0	0.859	yes	2.2	6.7	0.42	yes	12	0				no	score + ratio
+265	ZNF879	Zinc finger protein 879	B4DU55	0.859	yes	0	1	0.5	no	11	0				no	score
+266	C15orf61	Uncharacterized protein C15orf61	A6NNL5	0.859	yes	1.6			no	12	0				no	score
+267	THAP9	DNA transposase THAP9	Q9H5L6	0.859	yes	0.8			no	25	0				no	score
+268	USP38	Ubiquitin carboxyl-terminal hydrolase 38	Q8NB14	0.859	yes	1.6			no	46	0				no	score
+269	HSD17B8	(3R)-3-hydroxyacyl-CoA dehydrogenase	Q92506	0.858	yes	0.7	5.7	0.25	yes	49	0				no	score + ratio
+270	CC2D2B	Protein CC2D2B	Q6DHV5	0.858	yes	1.5	3.8	0.52	no	16	0				no	score
+271	DMAC2L	ATP synthase subunit s, mitochondrial	Q99766	0.858	yes	3.4			no	32	0				no	score
+272	BST2	Bone marrow stromal antigen 2	Q10589	0.857	yes	1	18.9	0.1	yes	570	0				no	score + ratio
+273	COPZ2	Coatomer subunit zeta-2	Q9P299	0.857	yes	0.1	4.7	0.19	yes	18	0				no	score + ratio
+274	STAMBPL1	AMSH-like protease	Q96FJ0	0.857	yes	1.4	8.9	0.24	yes	54	0				no	score + ratio
+275	PORCN	Protein-serine O-palmitoleoyltransferase porcupine	Q9H237	0.857	yes	1.7	6.7	0.35	yes	164	0				no	score + ratio
+276	EVI5L	EVI5-like protein	Q96CN4	0.857	yes	2.7	4.7	0.65	no	37	0				no	score
+277	KHDC1	KH homology domain-containing protein 1	Q4VXA5	0.857	yes	0.7	1.6	0.65	no	11	0				no	score
+278	NUDT4B	Diphosphoinositol polyphosphate phosphohydrolase NUDT4B	A0A024RBG1	0.857	yes	1.5	2.5	0.71	no	5	0				no	score
+279	CENPV	Centromere protein V	Q7Z7K6	0.856	yes	0.8	3.8	0.39	yes	82	0				no	score + ratio
+280	LMLN	Leishmanolysin-like peptidase	Q96KR4	0.856	yes	1.5	3.8	0.52	no	22	0				no	score
+281	PACRG	Parkin coregulated gene protein	Q96M98	0.856	yes	0.1	1	0.55	no	63	0				no	score
+282	FAM43A	Protein FAM43A	Q8N2R8	0.856	yes	0.3	1.2	0.59	no	12	0				no	score
+283	EIF2B2	Translation initiation factor eIF2B subunit beta	P49770	0.856	yes	2.7			no	101	0				no	score
+284	BEX4	Protein BEX4	Q9NWD9	0.855	yes	0	2.4	0.3	yes	21	0				no	score + ratio
+285	DGAT2	Diacylglycerol O-acyltransferase 2	Q96PD7	0.855	yes	1	3.6	0.44	yes	133	0				no	score + ratio
+286	DPF1	Zinc finger protein neuro-d4	Q92782	0.855	yes	0.6	1.5	0.65	no	45	0				no	score
+287	FANCE	Fanconi anemia group E protein	Q9HB96	0.855	yes	2.4	3.8	0.71	no	89	0				no	score
+288	ATG2B	Autophagy-related protein 2 homolog B	Q96BY7	0.855	yes	2.4			no	119	0				no	score
+289	FHOD1	FH1/FH2 domain-containing protein 1	Q9Y613	0.854	yes	3.2	18.9	0.21	yes	118	0				no	score + ratio
+290	VPS35L	VPS35 endosomal protein-sorting factor-like	Q7Z3J2	0.854	yes	2.8	12.5	0.28	yes	48	0				no	score + ratio
+291	CA11	Carbonic anhydrase-related protein 11	O75493	0.854	yes	0.8	4	0.37	yes	27	0				no	score + ratio
+292	SPINT1	Kunitz-type protease inhibitor 1	O43278	0.854	yes	0.4	2.7	0.39	yes	201	0				no	score + ratio
+293	ARHGEF37	Rho guanine nucleotide exchange factor 37	A1IGU5	0.854	yes	0.2	1.8	0.42	yes	11	0				no	score + ratio
+294	ABAT	4-aminobutyrate aminotransferase, mitochondrial	P80404	0.854	yes	0.2	1.5	0.48	no	60	0				no	score
+295	CYB5R2	NADH-cytochrome b5 reductase 2	Q6BCY4	0.854	yes	0	0.5	0.68	no	29	0				no	score
+296	PKIG	cAMP-dependent protein kinase inhibitor gamma	Q9Y2B9	0.853	yes	2.7	23.7	0.15	yes	23	0				no	score + ratio
+297	CPT1A	Carnitine O-palmitoyltransferase 1, liver isoform	P50416	0.853	yes	3.4	16.4	0.25	yes	373	0				no	score + ratio
+298	GCHFR	GTP cyclohydrolase 1 feedback regulatory protein	P30047	0.853	yes	1.3	8.1	0.25	yes	42	0				no	score + ratio
+299	CABYR	Calcium-binding tyrosine phosphorylation-regulated protein	O75952	0.853	yes	0.6	3.4	0.37	yes	37	0				no	score + ratio
+300	RIBC2	RIB43A-like with coiled-coils protein 2	Q9H4K1	0.853	yes	0	1.1	0.48	no	21	0				no	score
+301	GPR3	G protein-coupled receptor 3	P46089	0.853	yes	0.4	1.5	0.57	no	48	0				no	score
+302	RFESD	Rieske domain-containing protein	Q8TAC1	0.853	yes	0.5	0.8	0.84	no	9	0				no	score
+303	DNAJC16	DnaJ homolog subfamily C member 16	Q9Y2G8	0.853	yes	3.2			no	68	0				no	score
+304	MYO18A	Unconventional myosin-XVIIIa	Q92614	0.852	yes	3	10.8	0.34	yes	182	0				no	score + ratio
+305	RAPGEFL1	Rap guanine nucleotide exchange factor-like 1	Q9UHV5	0.852	yes	1.7	4.7	0.48	no	11	0				no	score
+306	ASAP3	Arf-GAP with SH3 domain, ANK repeat and PH domain-containing protein 3	Q8TDY4	0.852	yes	0.3	1.4	0.55	no	34	0				no	score
+307	CD302	CD302 antigen	Q8IX05	0.852	yes	0	0.7	0.59	no	26	0				no	score
+308	SUSD6	Sushi domain-containing protein 6	Q92537	0.852	yes	2.7	4.9	0.62	no	21	0				no	score
+309	LRFN3	Leucine-rich repeat and fibronectin type-III domain-containing protein	Q9BTN0	0.852	yes	1.7	3.2	0.65	no	14	0				no	score
+310	HOXA10	Homeobox protein Hox-A10	P31260	0.851	yes	0.1	17.2	0.06	yes	376	0				no	score + ratio
+311	TTYH2	Protein tweety homolog 2	Q9BSA4	0.851	yes	0.1	2.2	0.34	yes	25	0				no	score + ratio
+312	USP18	Ubl carboxyl-terminal hydrolase 18	Q9UMW8	0.851	yes	1.5	4.9	0.42	yes	254	0				no	score + ratio
+313	ZFP28	Zinc finger protein 28 homolog	Q8NHY6	0.851	yes	0	0.6	0.62	no	11	0				no	score
+314	DHRS4	Dehydrogenase/reductase SDR family member 4	Q9BTZ2	0.85	yes	4.9	15.7	0.35	yes	62	0				no	score + ratio
+315	MFAP2	Microfibrillar-associated protein 2	P55001	0.85	yes	0	1.1	0.48	no	50	0				no	score
+316	PPFIA3	Liprin-alpha-3	O75145	0.85	yes	1.1	3.4	0.48	no	46	0				no	score
+317	CEP128	Centrosomal protein 128	Q6ZU80	0.85	yes	2.5	4	0.71	no	42	0				no	score
+318	ABLIM3	Actin-binding LIM protein 3	O94929	0.849	yes	0	10.3	0.09	yes	35	0				no	score + ratio
+319	ARHGEF35	Rho guanine nucleotide exchange factor 35	A5YM69	0.849	yes	0	6.7	0.13	yes	10	0				no	score + ratio
+320	VWA1	von Willebrand factor A domain-containing protein 1	Q6PCB0	0.849	yes	0.4	3	0.35	yes	33	0				no	score + ratio
+321	YPEL3	Protein yippee-like 3	P61236	0.849	yes	2	6.3	0.4	yes	32	0				no	score + ratio
+322	RELL2	RELT-like protein 2	Q8NC24	0.849	yes	1.6	4.4	0.48	no	20	0				no	score
+323	TBRG1	Transforming growth factor beta regulator 1	Q3YBR2	0.849	yes	1.7	3.8	0.57	no	0	0				no	score
+324	AP4S1	AP-4 complex subunit sigma-1	Q9Y587	0.849	yes	2.5	3.8	0.74	no	30	0				no	score
+325	FOXO4	Forkhead box protein O4	P98177	0.849	yes	1.4	2	0.81	no	240	0				no	score
+326	ATG14	Beclin 1-associated autophagy-related key regulator	Q6ZNE5	0.849	yes	3			no	180	0				no	score
+327	ZFYVE26	Zinc finger FYVE domain-containing protein 26	Q68DK2	0.849	yes	3			no	62	0				no	score
+328	SPINT2	Kunitz-type protease inhibitor 2	O43291	0.848	yes	2	65.8	0.04	yes	353	0				no	score + ratio
+329	AGPAT1	1-acyl-sn-glycerol-3-phosphate acyltransferase alpha	Q99943	0.848	yes	0.1	7.4	0.13	yes	77	0				no	score + ratio
+330	PARP12	Protein mono-ADP-ribosyltransferase PARP12	Q9H0J9	0.848	yes	2.4	17.2	0.18	yes	52	0				no	score + ratio
+331	TLE2	Transducin-like enhancer protein 2	Q04725	0.848	yes	0.2	2	0.4	yes	35	0				no	score + ratio
+332	DHRS2	Dehydrogenase/reductase SDR family member 2, mitochondrial	Q13268	0.848	yes	0.1	1.3	0.48	no	86	0				no	score
+333	THEMIS2	Protein THEMIS2	Q5TEJ8	0.848	yes	0.2	0.3	0.92	no	30	0				no	score
+334	DMKN	Dermokine	Q6E0U4	0.847	yes	0.2	4	0.24	yes	38	0				no	score + ratio
+335	RNLS	Renalase	Q5VYX0	0.847	yes	0.1	3	0.27	yes	92	0				no	score + ratio
+336	HERC5	E3 ISG15--protein ligase HERC5	Q9UII4	0.847	yes	0.4	2.2	0.44	yes	151	0				no	score + ratio
+337	ACP6	Lysophosphatidic acid phosphatase type 6	Q9NPH0	0.846	yes	2.5	7.4	0.42	yes	32	0				no	score + ratio
+338	PDIK1L	Serine/threonine-protein kinase PDIK1L	Q8N165	0.846	yes	2.4	3.8	0.71	no	25	0				no	score
+339	DNMBP	Dynamin-binding protein	Q6XZF7	0.845	yes	2.2	15	0.2	yes	82	0				no	score + ratio
+340	HELQ	Helicase POLQ-like	Q8TDG4	0.845	yes	2.1			no	50	0				no	score
+341	ZNF688	Zinc finger protein 688	P0C7X2	0.845	yes	3.2			no	18	0				no	score
+342	PLEK2	Pleckstrin-2	Q9NYT0	0.844	yes	0.1	8.5	0.11	yes	46	0				no	score + ratio
+343	LIMA1	LIM domain and actin-binding protein 1	Q9UHB6	0.844	yes	3.6	24.8	0.18	yes	249	0				no	score + ratio
+344	TCF4	Transcription factor 4	P15884	0.844	yes	0.2	2.7	0.32	yes	317	0				no	score + ratio
+345	NFIA	Nuclear factor 1 A-type	Q12857	0.844	yes	0.7	4	0.34	yes	163	0				no	score + ratio
+346	VWA5A	von Willebrand factor A domain-containing protein 5A	O00534	0.844	yes	0.1	1.8	0.39	yes	33	0				no	score + ratio
+347	VDR	Vitamin D3 receptor	P11473	0.844	yes	1	3.6	0.44	yes	2492	0				no	score + ratio
+348	KLF9	Krueppel-like factor 9	Q13886	0.844	yes	0.7	2	0.57	no	184	0				no	score
+349	CRIP1	Cysteine-rich protein 1	P50238	0.843	yes	0.3	4	0.26	yes	44	0				no	score + ratio
+350	DHRS4L2	Dehydrogenase/reductase SDR family member 4-like 2	Q6PKH6	0.843	yes	4	11.3	0.4	yes	22	0				no	score + ratio
+351	ZNF296	Zinc finger protein 296	Q8WUU4	0.843	yes	0.4	2	0.48	no	22	0				no	score
+352	ZNF211	Zinc finger protein 211	Q13398	0.843	yes	2.2	2.7	0.88	no	14	0				no	score
+353	CGN	Cingulin	Q9P2M7	0.842	yes	0.5	2.1	0.48	no	114	0				no	score
+354	TRIB2	Tribbles homolog 2	Q92519	0.842	yes	1	1	1	no	145	0				no	score
+355	TMEM131L	Transmembrane protein 131-like	A2VDJ0	0.841	yes	2.2	4.9	0.55	no	42	0				no	score
+356	ARL10	ADP-ribosylation factor-like protein 10	Q8N8L6	0.841	yes	1.1	2.4	0.62	no	21	0				no	score
+357	NEURL2	Neuralized-like protein 2	Q9BR09	0.841	yes	1.2	2.5	0.62	no	15	0				no	score
+358	ZNF404	Zinc finger protein 404	Q494X3	0.841	yes	0	0.5	0.68	no	9	0				no	score
+359	PAFAH2	Platelet-activating factor acetylhydrolase 2, cytoplasmic	Q99487	0.841	yes	3.2			no	17	0				no	score
+360	MAP3K7CL	MAP3K7 C-terminal-like protein	P57077	0.84	yes	1.1	10.3	0.18	yes	23	0				no	score + ratio
+361	FAM167B	Protein FAM167B	Q9BTA0	0.84	yes	0	1	0.5	no	7	0				no	score
+362	VAMP4	Vesicle-associated membrane protein 4	O75379	0.84	yes	2.8	6	0.55	no	81	0				no	score
+363	SYCE2	Synaptonemal complex central element protein 2	Q6PIF2	0.84	yes	0.5	1.6	0.57	no	19	0				no	score
+364	GALT	Galactose-1-phosphate uridylyltransferase	P07902	0.84	yes	1.6	2.8	0.68	no	150	0				no	score
+365	CAMTA2	Calmodulin-binding transcription activator 2	O94983	0.839	yes	3.6	6.7	0.59	no	33	0				no	score
+366	PANK4	4'-phosphopantetheine phosphatase	Q9NVE7	0.839	yes	0	0.6	0.62	no	69	0				no	score
+367	IKZF2	Zinc finger protein Helios	Q9UKS7	0.839	yes	0.4	0.5	0.96	no	170	0				no	score
+368	NLGN2	Neuroligin-2	Q8NFZ4	0.838	yes	1.3	7.7	0.26	yes	44	0				no	score + ratio
+369	EMP1	Epithelial membrane protein 1	P54849	0.838	yes	0.9	6	0.27	yes	51	0				no	score + ratio
+370	NLRC5	Protein NLRC5	Q86WI3	0.838	yes	0.8	3.4	0.42	yes	154	0				no	score + ratio
+371	GTF2IRD2	General transcription factor II-I repeat domain-containing protein 2A	Q86UP8	0.838	yes	1.2	3.2	0.52	no	26	0				no	score
+372	CPEB4	Cytoplasmic polyadenylation element-binding protein 4	Q17RY0	0.838	yes	2.8	4.9	0.65	no	118	0				no	score
+373	RAMP1	Receptor activity-modifying protein 1	O60894	0.838	yes	0	0.5	0.65	no	188	0				no	score
+374	SDCBP2	Syntenin-2	Q9H190	0.838	yes	0.6	1.2	0.74	no	38	0				no	score
+375	GCH1	GTP cyclohydrolase 1	P30793	0.838	yes	1	1.5	0.81	no	263	0				no	score
+376	TRAPPC6B	Trafficking protein particle complex subunit 6B	Q86SZ2	0.838	yes	4.7			no	36	0				no	score
+377	RPP21	Ribonuclease P protein subunit p21	Q9H633	0.837	yes	0.3	8.1	0.14	yes	22	0				no	score + ratio
+378	ATF7IP2	Activating transcription factor 7-interacting protein 2	Q5U623	0.837	yes	0.1	2.4	0.32	yes	21	0				no	score + ratio
+379	QPCT	Glutaminyl-peptide cyclotransferase	Q16769	0.837	yes	0	1.4	0.42	yes	63	0				no	score + ratio
+380	GSTM2	Glutathione S-transferase Mu 2	P28161	0.837	yes	0.1	1.1	0.52	no	83	0				no	score
+381	PRDM2	PR domain zinc finger protein 2	Q13029	0.837	yes	4.7	8.5	0.59	no	158	0				no	score
+382	BBS9	Protein PTHB1	Q3SYG4	0.837	yes	1.7	3	0.68	no	69	0				no	score
+383	NFATC4	Nuclear factor of activated T-cells, cytoplasmic 4	Q14934	0.837	yes	0	0.4	0.71	no	111	0				no	score
+384	CHST7	Carbohydrate sulfotransferase 7	Q9NS84	0.836	yes	0.5	3.4	0.34	yes	22	0				no	score + ratio
+385	DEPDC7	DEP domain-containing protein 7	Q96QD5	0.836	yes	0.5	3.2	0.35	yes	26	0				no	score + ratio
+386	DIRAS1	GTP-binding protein Di-Ras1	O95057	0.836	yes	0	1.4	0.42	yes	32	0				no	score + ratio
+387	TSHZ1	Teashirt homolog 1	Q6ZSZ6	0.836	yes	2	4.9	0.5	no	31	0				no	score
+388	CDKN2B	Cyclin-dependent kinase 4 inhibitor B	P42772	0.836	yes	0	0.9	0.52	no	1113	0				no	score
+389	SPA17	Sperm surface protein Sp17	Q15506	0.836	yes	1.4	3.6	0.52	no	91	0				no	score
+390	RHEBL1	GTPase RhebL1	Q8TAI7	0.836	yes	1	2.7	0.55	no	27	0				no	score
+391	TUBA4A	Tubulin alpha-4A chain	P68366	0.835	yes	2.7	63	0.06	yes	290	0				no	score + ratio
+392	CTHRC1	Collagen triple helix repeat-containing protein 1	Q96CG8	0.835	yes	0.5	2.7	0.4	yes	170	0				no	score + ratio
+393	ANGEL1	RNA 2',3'-cyclic phosphatase ANGEL1	Q9UNK9	0.835	yes	4.2	7.4	0.62	no	33	0				no	score
+394	TBCCD1	TBCC domain-containing protein 1	Q9NVR7	0.835	yes	4.4			no	22	0				no	score
+395	CYP2S1	Cytochrome P450 2S1	Q96SQ9	0.834	yes	0	4.7	0.18	yes	80	0				no	score + ratio
+396	TNFRSF25	Tumor necrosis factor receptor superfamily member 25	Q93038	0.834	yes	0	0.9	0.52	no	177	0				no	score
+397	TMEM52	Transmembrane protein 52	Q8NDY8	0.834	yes	0	0.8	0.57	no	3	0				no	score
+398	ATOSA	Atos homolog protein A	Q32MH5	0.834	yes	2.5	4	0.71	no	14	0				no	score
+399	DHX58	ATP-dependent RNA helicase DHX58	Q96C10	0.833	yes	0.6	5.2	0.26	yes	104	0				no	score + ratio
+400	BMP4	Bone morphogenetic protein 4	P12644	0.833	yes	0.2	1.7	0.44	yes	1397	0				no	score + ratio
+401	MYH14	Myosin-14	Q7Z406	0.833	yes	0	1.1	0.48	no	187	0				no	score
+402	TTC39B	Tetratricopeptide repeat protein 39B	Q5VTQ0	0.833	yes	0.5	1	0.74	no	32	0				no	score
+403	C9orf72	Guanine nucleotide exchange factor C9orf72	Q96LT7	0.833	yes	2	2.8	0.77	no	1450	0				no	score
+404	ADCK1	AarF domain-containing protein kinase 1	Q86TW2	0.833	yes	3	4	0.81	no	33	0				no	score
+405	EPSTI1	Epithelial-stromal interaction protein 1	Q96J88	0.833	yes	0	0.2	0.84	no	42	0				no	score
+406	BBOF1	Basal body-orientation factor 1	Q8ND07	0.832	yes	1	4	0.4	yes	11	0				no	score + ratio
+407	MAMSTR	MEF2-activating motif and SAP domain-containing transcriptional regula	Q6ZN01	0.832	yes	0.3	0.8	0.71	no	11	0				no	score
+408	MKRN3	E3 ubiquitin-protein ligase makorin-3	Q13064	0.832	yes	0	0.4	0.71	no	140	0				no	score
+409	CGRRF1	Cell growth regulator with RING finger domain protein 1	Q99675	0.832	yes	3.2			no	29	0				no	score
+410	IFI16	Gamma-interferon-inducible protein 16	Q16666	0.831	yes	1.4	35.4	0.07	yes	375	0				no	score + ratio
+411	HOXA7	Homeobox protein Hox-A7	P31268	0.831	yes	0	4.4	0.18	yes	89	0				no	score + ratio
+412	DYNC2H1	Cytoplasmic dynein 2 heavy chain 1	Q8NCM8	0.831	yes	0.5	2.2	0.46	yes	131	0				no	score + ratio
+413	DPH1	2-(3-amino-3-carboxypropyl)histidine synthase subunit 1	Q9BZG8	0.831	yes	5.2			no	66	0				no	score
+414	C6orf132	Uncharacterized protein C6orf132	Q5T0Z8	0.83	yes	0	1.6	0.39	yes	20	0				no	score + ratio
+415	PTPRH	Receptor-type tyrosine-protein phosphatase H	Q9HD43	0.83	yes	0	1	0.5	no	30	0				no	score
+416	RGS16	Regulator of G protein signaling 16	O15492	0.83	yes	0.1	0.5	0.74	no	50	0				no	score
+417	METTL4	N(6)-adenine-specific methyltransferase METTL4	Q8N3J2	0.83	yes	4.2			no	28	0				no	score
+418	ANK3	Ankyrin-3	Q12955	0.829	yes	0.4	2.1	0.46	yes	241	0				no	score + ratio
+419	FGFBP3	Fibroblast growth factor-binding protein 3	Q8TAT2	0.829	yes	0.3	0.8	0.71	no	8	0				no	score
+420	FBXO33	F-box only protein 33	Q7Z6M2	0.829	yes	3.6			no	28	0				no	score
+421	SLC9A1	Sodium/hydrogen exchanger 1	P19634	0.828	yes	4	9.8	0.46	yes	491	0				no	score + ratio
+422	AQP3	Aquaporin-3	Q92482	0.828	yes	0.3	1.4	0.55	no	374	0				no	score
+423	TRAPPC9	Trafficking protein particle complex subunit 9	Q96Q05	0.828	yes	3.4	7	0.55	no	97	0				no	score
+424	SLC45A4	Polyamine-transporter SLC45A4	Q5BKX6	0.828	yes	1.6	2.8	0.68	no	21	0				no	score
+425	TMEM117	Transmembrane protein 117	Q9H0C3	0.828	yes	0.7	1.3	0.74	no	18	0				no	score
+426	H2AC14	Histone H2A type 1-J	Q99878	0.828	yes	0	0.2	0.81	no	71	0				no	score
+427	SNX18	Sorting nexin-18	Q96RF0	0.828	yes	2.5	3.4	0.81	no	74	0				no	score
+428	CEP76	Centrosomal protein of 76 kDa	Q8TAP6	0.828	yes	3.4			no	52	0				no	score
+429	ERBB3	Receptor tyrosine-protein kinase erbB-3	P21860	0.827	yes	0.2	2.2	0.37	yes	1057	0				no	score + ratio
+430	RHOD	Rho-related GTP-binding protein RhoD	O00212	0.826	yes	0.1	4.9	0.18	yes	75	0				no	score + ratio
+431	LPIN2	Phosphatidate phosphatase LPIN2	Q92539	0.826	yes	3.6	13.7	0.31	yes	63	0				no	score + ratio
+432	TRIM46	Tripartite motif-containing protein 46	Q7Z4K8	0.826	yes	0.1	1	0.55	no	31	0				no	score
+433	SLX4IP	Protein SLX4IP	Q5VYV7	0.826	yes	2			no	36	0				no	score
+434	CLCN4	H(+)/Cl(-) exchange transporter 4	P51793	0.825	yes	0.5	3.4	0.34	yes	54	0				no	score + ratio
+435	TMEM182	Transmembrane protein 182	Q6ZP80	0.825	yes	2.1	5.4	0.48	no	13	0				no	score
+436	HPSE	Heparanase	Q9Y251	0.825	yes	0.5	1.7	0.55	no	383	0				no	score
+437	AGMAT	Guanidino acid hydrolase, mitochondrial	Q9BSE5	0.825	yes	0.1	0.7	0.65	no	45	0				no	score
+438	ATP7A	Copper-transporting ATPase 1	Q04656	0.825	yes	2.4	4.2	0.65	no	508	0				no	score
+439	DBP	D site-binding protein	Q10586	0.825	yes	2.4	4.2	0.65	no	103	0				no	score
+440	PPM1K	Protein phosphatase Mn(2+)-dependent 1K	Q8N3J5	0.825	yes	1.7	3.2	0.65	no	54	0				no	score
+441	CDA	Cytidine deaminase	P32320	0.825	yes	0	0.4	0.74	no	108	0				no	score
+442	RARG	Retinoic acid receptor gamma	P13631	0.824	yes	2.5	11.9	0.27	yes	112	0				no	score + ratio
+443	ZNF385A	Zinc finger protein 385A	Q96PM9	0.824	yes	1.8	8.1	0.31	yes	35	0				no	score + ratio
+444	NRIP3	Nuclear receptor-interacting protein 3	Q9NQ35	0.824	yes	0.1	1.5	0.44	yes	20	0				no	score + ratio
+445	PGF	Placenta growth factor	P49763	0.824	yes	0.1	1	0.55	no	1723	0				no	score
+446	FRAT2	GSK-3-binding protein FRAT2	O75474	0.824	yes	2.4	4.4	0.62	no	22	0				no	score
+447	CNKSR1	Connector enhancer of kinase suppressor of ras 1	Q969H4	0.824	yes	0	0.2	0.81	no	51	0				no	score
+448	DNAJA4	DnaJ homolog subfamily A member 4	Q8WW22	0.824	yes	0	0	0.96	no	54	0				no	score
+449	FAM227B	Protein FAM227B	Q96M60	0.824	yes	1			no	11	0				no	score
+450	TTLL5	Tubulin polyglutamylase TTLL5	Q6EMB2	0.824	yes	5.2			no	51	0				no	score
+451	FNDC4	Fibronectin type III domain-containing protein 4	Q9H6D8	0.823	yes	0	1.4	0.42	yes	32	0				no	score + ratio
+452	MYO1D	Unconventional myosin-Id	O94832	0.823	yes	0.8	3.2	0.44	yes	140	0				no	score + ratio
+453	NOTCH2NLR	Notch homolog 2 N-terminal-like protein R	A0A096LNW5	0.823	yes	0	0.9	0.52	no	4	0				no	score
+454	ALDH1L2	Mitochondrial 10-formyltetrahydrofolate dehydrogenase	Q3SY69	0.823	yes	0	0.7	0.59	no	52	0				no	score
+455	ZNF850	Zinc finger protein 850	A8MQ14	0.823	yes	1	2.4	0.59	no	9	0				no	score
+456	OSR2	Protein odd-skipped-related 2	Q8N2R0	0.823	yes	0.6	1.3	0.71	no	31	0				no	score
+457	ZNF829	Zinc finger protein 829	Q3KNS6	0.823	yes	0.1	0.5	0.71	no	18	0				no	score
+458	ARL15	ADP-ribosylation factor-like protein 15	Q9NXU5	0.823	yes	2.2	3.4	0.74	no	51	0				no	score
+459	ZNF821	Zinc finger protein 821	O75541	0.823	yes	1.2	1.8	0.77	no	18	0				no	score
+460	TF	Serotransferrin	P02787	0.823	yes	1.2	1.7	0.81	no	450	0				no	score
+461	S1PR2	Sphingosine 1-phosphate receptor 2	O95136	0.823	yes	1.3	1.7	0.84	no	194	0				no	score
+462	EML2	Echinoderm microtubule-associated protein-like 2	O95834	0.822	yes	4	13.7	0.34	yes	47	0				no	score + ratio
+463	CDKL1	Cyclin-dependent kinase-like 1	Q00532	0.822	yes	2.4	6.7	0.44	yes	32	0				no	score + ratio
+464	SARM1	NAD(+) hydrolase SARM1	Q6SZW1	0.822	yes	0.4	1.6	0.55	no	154	0				no	score
+465	LCA5	Lebercilin	Q86VQ0	0.822	yes	0.5	1.6	0.57	no	53	0				no	score
+466	FUZ	Protein fuzzy homolog	Q9BT04	0.822	yes	1.6	3.2	0.62	no	27	0				no	score
+467	KCNK6	Potassium channel subfamily K member 6	Q9Y257	0.822	yes	0.8	1.8	0.65	no	26	0				no	score
+468	GRAMD1C	Protein Aster-C	Q8IYS0	0.822	yes	0.2	0.6	0.74	no	20	0				no	score
+469	CRISPLD1	Cysteine-rich secretory protein LCCL domain-containing 1	Q9H336	0.821	yes	0	2.2	0.31	yes	16	0				no	score + ratio
+470	ADAMTSL4	ADAMTS-like protein 4	Q6UY14	0.821	yes	0.3	3	0.32	yes	75	0				no	score + ratio
+471	SIM2	Single-minded homolog 2	Q14190	0.821	yes	0	0.6	0.62	no	88	0				no	score
+472	P2RX4	P2X purinoceptor 4	Q99571	0.82	yes	3.2	13.7	0.28	yes	208	0				no	score + ratio
+473	SERPINB9	Serpin B9	P50453	0.82	yes	0	1.8	0.35	yes	143	0				no	score + ratio
+474	STK33	Serine/threonine-protein kinase 33	Q9BYT3	0.82	yes	0	1.6	0.39	yes	66	0				no	score + ratio
+475	MARCHF1	E3 ubiquitin-protein ligase MARCHF1	Q8TCQ1	0.82	yes	0.6	2.2	0.5	no	59	0				no	score
+476	LEKR1	Protein LEKR1	Q6ZMV7	0.82	yes	0	0.9	0.52	no	16	0				no	score
+477	INKA1	PAK4-inhibitor INKA1	Q96EL1	0.82	yes	0.2	0.8	0.65	no	22	0				no	score
+478	RCAN3	Calcipressin-3	Q9UKA8	0.82	yes	2.7	4.4	0.68	no	35	0				no	score
+479	ALKBH4	Alpha-ketoglutarate-dependent dioxygenase alkB homolog 4	Q9NXW9	0.82	yes	3.2			no	33	0				no	score
+480	NOL9	Polynucleotide 5'-hydroxyl-kinase NOL9	Q5SY16	0.82	yes	3.2			no	114	0				no	score
+481	ADA	Adenosine deaminase	P00813	0.819	yes	2.2	14.3	0.21	yes	345	0				no	score + ratio
+482	ARHGAP24	Rho GTPase-activating protein 24	Q8N264	0.819	yes	0.2	4.2	0.23	yes	59	0				no	score + ratio
+483	SELENBP1	Methanethiol oxidase	Q13228	0.819	yes	0	1.8	0.35	yes	142	0				no	score + ratio
+484	ACBD7	Acyl-CoA-binding domain-containing protein 7	Q8N6N7	0.819	yes	1	3.4	0.46	yes	11	0				no	score + ratio
+485	COQ10A	Coenzyme Q-binding protein COQ10 homolog A, mitochondrial	Q96MF6	0.819	yes	3	6.7	0.52	no	25	0				no	score
+486	ABCB9	ABC-type oligopeptide transporter ABCB9	Q9NP78	0.819	yes	2.7	5.7	0.55	no	60	0				no	score
+487	CLEC2D	C-type lectin domain family 2 member D	Q9UHP7	0.819	yes	0.9	1.8	0.68	no	64	0				no	score
+488	TIAM1	Rho guanine nucleotide exchange factor TIAM1	Q13009	0.819	yes	0.6	0.7	0.96	no	314	0				no	score
+489	KDM5B	Lysine-specific demethylase 5B	Q9UGL1	0.818	yes	2.8	6.7	0.5	no	254	0				no	score
+490	FBXO10	F-box only protein 10	Q9UK96	0.818	yes	1.8	2.8	0.74	no	47	0				no	score
+491	FANCM	Fanconi anemia group M protein	Q8IYD8	0.818	yes	2			no	192	0				no	score
+492	HCFC2	Host cell factor 2	Q9Y5Z7	0.818	yes	1.3			no	50	0				no	score
+493	HOXA1	Homeobox protein Hox-A1	P49639	0.817	yes	0.3	4.4	0.24	yes	123	0				no	score + ratio
+494	ACADSB	Short/branched chain specific acyl-CoA dehydrogenase, mitochondrial	P45954	0.817	yes	3.2	6.7	0.55	no	86	0				no	score
+495	NOD1	Nucleotide-binding oligomerization domain-containing protein 1	Q9Y239	0.817	yes	2.4	5.2	0.55	no	516	0				no	score
+496	CARD6	Caspase recruitment domain-containing protein 6	Q9BX69	0.817	yes	0.3	0.7	0.77	no	20	0				no	score
+497	ZNF582	Zinc finger protein 582	Q96NG8	0.817	yes	0	0.2	0.81	no	36	0				no	score
+498	LYPD3	Ly6/PLAUR domain-containing protein 3	O95274	0.817	yes	0	0.1	0.88	no	64	0				no	score
+499	FBXO42	F-box only protein 42	Q6P3S6	0.817	yes	5.2			no	41	0				no	score
+500	TANGO6	Transport and Golgi organization protein 6 homolog	Q9C0B7	0.817	yes	3			no	28	0				no	score
+501	DOC2A	Double C2-like domain-containing protein alpha	Q14183	0.816	yes	0.1	2.2	0.34	yes	40	0				no	score + ratio
+502	TWIST1	Twist-related protein 1	Q15672	0.816	yes	0	0.9	0.52	no	1471	0				no	score
+503	PGBD1	PiggyBac transposable element-derived protein 1	Q96JS3	0.816	yes	1.8	3	0.71	no	44	0				no	score
+504	CALHM2	Calcium homeostasis modulator protein 2	Q9HA72	0.816	yes	1.4	2.2	0.74	no	19	0				no	score
+505	BRMS1L	Breast cancer metastasis-suppressor 1-like protein	Q5PSV4	0.816	yes	3.2	3.8	0.88	no	46	0				no	score
+506	UBE2D4	Ubiquitin-conjugating enzyme E2 D4	Q9Y2X8	0.816	yes	2.4			no	52	0				no	score
+507	FOSB	Protein FosB	P53539	0.815	yes	0.6	5.2	0.26	yes	171	0				no	score + ratio
+508	RAPGEF2	Rap guanine nucleotide exchange factor 2	Q9Y4G8	0.815	yes	3.2	7.4	0.5	no	86	0				no	score
+509	MCOLN2	Mucolipin-2	Q8IZK6	0.815	yes	0	0.6	0.62	no	45	0				no	score
+510	OFD1	Centriole and centriolar satellite protein OFD1	O75665	0.815	yes	3.2	5.7	0.62	no	170	0				no	score
+511	ZNF285	Zinc finger protein 285	Q96NJ3	0.815	yes	0	0.5	0.65	no	10	0				no	score
+512	SMIM22	Small integral membrane protein 22	K7EJ46	0.815	yes	0.1	0.5	0.71	no	3	0				no	score
+513	LIPT2	Octanoyl-[acyl-carrier-protein]:protein N-octanoyltransferase LIPT2, m	A6NK58	0.815	yes	1.6	2.4	0.77	no	14	0				no	score
+514	GALNT3	Polypeptide N-acetylgalactosaminyltransferase 3	Q14435	0.815	yes	0.3	0.6	0.81	no	89	0				no	score
+515	NOMO3	BOS complex subunit NOMO3	P69849	0.815	yes	0.9			no	54	0				no	score
+516	SLC46A1	Proton-coupled folate transporter	Q96NT5	0.814	yes	2.1	6.3	0.42	yes	160	0				no	score + ratio
+517	THRA	Thyroid hormone receptor alpha	P10827	0.814	yes	3.6	9.8	0.42	yes	222	0				no	score + ratio
+518	GPRC5D	G protein-coupled receptor family C group 5 member D	Q9NZD1	0.814	yes	0	1	0.5	no	51	0				no	score
+519	PLA2G4A	Cytosolic phospholipase A2	P47712	0.814	yes	0.1	0.8	0.62	no	313	0				no	score
+520	SPATA25	Spermatogenesis-associated protein 25	Q9BR10	0.814	yes	1	2.2	0.62	no	7	0				no	score
+521	FSTL4	Follistatin-related protein 4	Q6MZW2	0.814	yes	0.7	1.3	0.74	no	17	0				no	score
+522	GRK4	G protein-coupled receptor kinase 4	P32298	0.814	yes	1.7			no	129	0				no	score
+523	DLL3	Delta-like protein 3	Q9NYJ7	0.813	yes	0	0.8	0.55	no	187	0				no	score
+524	ACOT4	Peroxisomal succinyl-coenzyme A thioesterase	Q8N9L9	0.813	yes	0	0.1	0.88	no	17	0				no	score
+525	ATP8B2	Phospholipid-transporting ATPase ID	P98198	0.812	yes	1.5	6	0.35	yes	33	0				no	score + ratio
+526	SMKR1	Small lysine-rich protein 1	H3BMG3	0.812	yes	0.4	2.7	0.39	yes	1	0				no	score + ratio
+527	BRME1	Break repair meiotic recombinase recruitment factor 1	Q0VDD7	0.812	yes	0.3	1.1	0.62	no	26	0				no	score
+528	PDE5A	cGMP-specific 3',5'-cyclic phosphodiesterase	O76074	0.812	yes	1.4	1.3	1.04	no	598	0				no	score
+529	ARMCX1	Armadillo repeat-containing X-linked protein 1	Q9P291	0.811	yes	0	1.8	0.35	yes	31	0				no	score + ratio
+530	CFAP300	Cilia- and flagella-associated protein 300	Q9BRQ4	0.811	yes	0	1.8	0.35	yes	19	0				no	score + ratio
+531	RIGI	Antiviral innate immune response receptor RIG-I	O95786	0.811	yes	0.6	3	0.4	yes	1348	0				no	score + ratio
+532	THNSL2	Threonine synthase-like 2	Q86YJ6	0.811	yes	0	1.5	0.4	yes	18	0				no	score + ratio
+533	PLCXD2	PI-PLC X domain-containing protein 2	Q0VAA5	0.811	yes	0.3	2.1	0.42	yes	11	0				no	score + ratio
+534	LAMA4	Laminin subunit alpha-4	Q16363	0.811	yes	0	0.9	0.52	no	142	0				no	score
+535	SYT17	Synaptotagmin-17	Q9BSW7	0.811	yes	0.1	0.8	0.62	no	26	0				no	score
+536	MEIS1	Homeobox protein Meis1	O00470	0.811	yes	0.4	1.2	0.65	no	318	0				no	score
+537	PPP1R12B	Protein phosphatase 1 regulatory subunit 12B	O60237	0.811	yes	2	2.2	0.92	no	71	0				no	score
+538	ZNF891	Zinc finger protein 891	A8MT65	0.811	yes	1			no	11	0				no	score
+539	ANGPTL4	Angiopoietin-related protein 4	Q9BY76	0.81	yes	0.2	8.1	0.13	yes	550	0				no	score + ratio
+540	TGFB2	Transforming growth factor beta-2 proprotein	P61812	0.81	yes	0.1	6.7	0.14	yes	786	0				no	score + ratio
+541	HOXA11	Homeobox protein Hox-A11	P31270	0.81	yes	0	1.3	0.44	yes	180	0				no	score + ratio
+542	ZIK1	Zinc finger protein interacting with ribonucleoprotein K	Q3SY52	0.81	yes	0	0.8	0.55	no	9	0				no	score
+543	SH3PXD2A	SH3 and PX domain-containing protein 2A	Q5TCZ1	0.81	yes	1.6	3.4	0.59	no	124	0				no	score
+544	HPDL	4-hydroxyphenylpyruvate dioxygenase-like protein	Q96IR7	0.81	yes	0.2	0.9	0.62	no	20	0				no	score
+545	TNFRSF1B	Tumor necrosis factor receptor superfamily member 1B	P20333	0.81	yes	0	0.5	0.65	no	665	0				no	score
+546	ZNF354C	Zinc finger protein 354C	Q86Y25	0.81	yes	0	0.5	0.68	no	25	0				no	score
+547	KCTD14	BTB/POZ domain-containing protein KCTD14	Q9BQ13	0.809	yes	0	3.2	0.24	yes	11	0				no	score + ratio
+548	HSPA2	Heat shock-related 70 kDa protein 2	P54652	0.809	yes	0.7	4	0.34	yes	301	0				no	score + ratio
+549	PHETA2	Sesquipedalian-2	Q6ICB4	0.809	yes	0	1.3	0.44	yes	22	0				no	score + ratio
+550	GPX7	Protein peroxidase GPX7	Q96SL4	0.809	yes	0	1	0.5	no	58	0				no	score
+551	SLC9A7	Sodium/hydrogen exchanger 7	Q96T83	0.809	yes	1.8	3.8	0.59	no	31	0				no	score
+552	PPP1R13B	Apoptosis-stimulating of p53 protein 1	Q96KQ4	0.809	yes	1.6	3	0.65	no	108	0				no	score
+553	COL9A2	Collagen alpha-2(IX) chain	Q14055	0.809	yes	0.1	0.4	0.77	no	78	0				no	score
+554	FST	Follistatin	P19883	0.809	yes	0.1	0.4	0.77	no	182	0				no	score
+555	IL1B	Interleukin-1 beta	P01584	0.809	yes	0	0.1	0.88	no	5588	0				no	score
+556	TRNAU1AP	tRNA selenocysteine 1-associated protein 1	Q9NX07	0.809	yes	2.8			no	32	0				no	score
+557	SCARB1	Scavenger receptor class B member 1	Q8WTV0	0.808	yes	4	37.1	0.13	yes	881	0				no	score + ratio
+558	MLPH	Melanophilin	Q9BV36	0.808	yes	0.2	4	0.24	yes	85	0				no	score + ratio
+559	IGF2BP1	Insulin-like growth factor 2 mRNA-binding protein 1	Q9NZI8	0.808	yes	0	2.5	0.28	yes	599	0				no	score + ratio
+560	H3-7	Histone H3-7	Q5TEC6	0.808	yes	0.1	1.7	0.4	yes	55	0				no	score + ratio
+561	NPAS1	Neuronal PAS domain-containing protein 1	Q99742	0.808	yes	0.5	2.2	0.46	yes	14	0				no	score + ratio
+562	MAML3	Mastermind-like protein 3	Q96JK9	0.808	yes	0.2	0.5	0.81	no	55	0				no	score
+563	DFFB	DNA fragmentation factor subunit beta	O76075	0.808	yes	1.5	2	0.84	no	126	0				no	score
+564	ZNF2	Zinc finger protein 2	Q9BSG1	0.808	yes	2.4			no	25	0				no	score
+565	ZC2HC1C	Zinc finger C2HC domain-containing protein 1C	Q53FD0	0.807	yes	0.4	1.5	0.57	no	20	0				no	score
+566	MAST3	Microtubule-associated serine/threonine-protein kinase 3	O60307	0.807	yes	2.2	4	0.65	no	36	0				no	score
+567	PIGH	Phosphatidylinositol N-acetylglucosaminyltransferase subunit H	Q14442	0.807	yes	5.2	8.1	0.68	no	34	0				no	score
+568	CDADC1	dCTP deaminase	Q9BWV3	0.807	yes	1.3			no	15	0				no	score
+569	IFIT1	Antiviral innate immune response effector IFIT1	P09914	0.806	yes	0.6	3.6	0.35	yes	242	0				no	score + ratio
+570	ZYG11A	Protein zyg-11 homolog A	Q6WRX3	0.806	yes	0	1.8	0.35	yes	24	0				no	score + ratio
+571	ITPRIPL1	Inositol 1,4,5-trisphosphate receptor-interacting protein-like 1	Q6GPH6	0.806	yes	0	1.6	0.39	yes	20	0				no	score + ratio
+572	ANKEF1	Ankyrin repeat and EF-hand domain-containing protein 1	Q9NU02	0.806	yes	0.9	2.8	0.5	no	18	0				no	score
+573	SRD5A3	Polyprenal reductase	Q9H8P0	0.806	yes	3.2	7	0.52	no	41	0				no	score
+574	JARID2	Protein Jumonji	Q92833	0.806	yes	3.6	5.4	0.71	no	119	0				no	score
+575	ZNF614	Zinc finger protein 614	Q8N883	0.806	yes	2.8	3.6	0.84	no	15	0				no	score
+576	WDR25	WD repeat-containing protein 25	Q64LD2	0.806	yes	3	3.4	0.92	no	20	0				no	score
+577	HOXA6	Homeobox protein Hox-A6	P31267	0.805	yes	0.1	2.1	0.35	yes	26	0				no	score + ratio
+578	FAAH	Fatty-acid amide hydrolase 1	O00519	0.805	yes	0.2	2.2	0.37	yes	186	0				no	score + ratio
+579	KIAA1549L	UPF0606 protein KIAA1549L	Q6ZVL6	0.805	yes	0	0.8	0.57	no	18	0				no	score
+580	GRHL1	Grainyhead-like protein 1 homolog	Q9NZI5	0.805	yes	0.5	1.5	0.59	no	42	0				no	score
+581	MCMDC2	Minichromosome maintenance domain-containing protein 2	Q4G0Z9	0.805	yes	1.6	3.2	0.62	no	7	0				no	score
+582	FZD3	Frizzled-3	Q9NPG1	0.805	yes	1.1	1.5	0.84	no	57	0				no	score
+583	PTPN4	Tyrosine-protein phosphatase non-receptor type 4	P29074	0.805	yes	2.2			no	55	0				no	score
+584	TNFSF12	Tumor necrosis factor ligand superfamily member 12	O43508	0.804	yes	0	2.8	0.26	yes	516	0				no	score + ratio
+585	TTC39C	Tetratricopeptide repeat protein 39C	Q8N584	0.804	yes	3.2	8.1	0.46	yes	16	0				no	score + ratio
+586	AKR1E2	1,5-anhydro-D-fructose reductase	Q96JD6	0.804	yes	0	0.5	0.65	no	15	0				no	score
+587	VAX2	Ventral anterior homeobox 2	Q9UIW0	0.804	yes	0	0.5	0.65	no	30	0				no	score
+588	DNAJC18	DnaJ homolog subfamily C member 18	Q9H819	0.804	yes	1.5	2.2	0.77	no	25	0				no	score
+589	FAM241A	Uncharacterized protein FAM241A	Q8N8J7	0.804	yes	2.7	3.6	0.81	no	24	0				no	score
+590	H2AC20	Histone H2A type 2-C	Q16777	0.804	yes	1.7	2.2	0.84	no	223	0				no	score
+591	CTAGE4	cTAGE family member 4	Q8IX94	0.803	yes	0	3	0.25	yes	8	0				no	score + ratio
+592	DENND2B	DENN domain-containing protein 2B	P78524	0.803	yes	2.5	11.9	0.27	yes	35	0				no	score + ratio
+593	LRFN1	Leucine-rich repeat and fibronectin type III domain-containing protein	Q9P244	0.803	yes	0.3	3.4	0.3	yes	22	0				no	score + ratio
+594	PINK1	Serine/threonine-protein kinase PINK1, mitochondrial	Q9BXM7	0.803	yes	4.4	15	0.34	yes	512	0				no	score + ratio
+595	ICAM2	Intercellular adhesion molecule 2	P13598	0.803	yes	0	1.5	0.4	yes	300	0				no	score + ratio
+596	CTNNBIP1	Beta-catenin-interacting protein 1	Q9NSA3	0.803	yes	5.7	15	0.42	yes	154	0				no	score + ratio
+597	GLCCI1	Glucocorticoid-induced transcript 1 protein	Q86VQ1	0.803	yes	1.5	3.8	0.52	no	72	0				no	score
+598	ARMCX4	Armadillo repeat-containing X-linked protein 4	Q5H9R4	0.803	yes	0	0.4	0.71	no	22	0				no	score
+599	RNF157	E3 ubiquitin ligase RNF157	Q96PX1	0.802	yes	0.6	9.4	0.16	yes	21	0				no	score + ratio
+600	CTF1	Cardiotrophin-1	Q16619	0.802	yes	0.1	1.5	0.44	yes	64	0				no	score + ratio
+601	CLCN5	H(+)/Cl(-) exchange transporter 5	P51795	0.802	yes	1.7	3.2	0.65	no	115	0				no	score
+602	PITPNC1	Cytoplasmic phosphatidylinositol transfer protein 1	Q9UKF7	0.802	yes	1.1	2.2	0.65	no	35	0				no	score
+603	IGSF9	Protein turtle homolog A	Q9P2J2	0.802	yes	0	0.4	0.71	no	23	0				no	score
+604	MGP	Matrix Gla protein	P08493	0.802	yes	0	0.4	0.74	no	153	0				no	score
+605	WDR7	WD repeat-containing protein 7	Q9Y4E6	0.802	yes	2.5	3.2	0.84	no	60	0				no	score
+606	BCDIN3D	RNA 5'-monophosphate methyltransferase	Q7Z5W3	0.802	yes	2.4			no	28	0				no	score
+607	EPM2A	Laforin, isoform 9	B3EWF7	0.802	yes	1.5			no	101	0				no	score
+608	MACO1	Macoilin	Q8N5G2	0.802	yes	3.4			no	82	0				no	score
+609	METTL27	Methyltransferase-like protein 27	Q8N6F8	0.801	yes	0.7	4.7	0.3	yes	15	0				no	score + ratio
+610	AK7	Adenylate kinase 7	Q96M32	0.801	yes	0.2	1.4	0.5	no	24	0				no	score
+611	TJP3	Tight junction protein ZO-3	O95049	0.801	yes	0	0.5	0.65	no	53	0				no	score
+612	SAMD13	Sterile alpha motif domain-containing protein 13	Q5VXD3	0.801	yes	0.4	0.9	0.74	no	12	0				no	score
+613	NMNAT2	Nicotinamide/nicotinic acid mononucleotide adenylyltransferase 2	Q9BZQ4	0.801	yes	0	0.3	0.77	no	63	0				no	score
+614	SLC12A6	Solute carrier family 12 member 6	Q9UHW9	0.801	yes	2.4	3.2	0.81	no	105	0				no	score
+615	TNFRSF11A	Tumor necrosis factor receptor superfamily member 11A	Q9Y6Q6	0.8	yes	0	2	0.34	yes	1382	0				no	score + ratio
+616	CCL28	C-C motif chemokine 28	Q9NRJ3	0.8	yes	0.1	1.8	0.39	yes	56	0				no	score + ratio
+617	SLC39A4	Zinc transporter ZIP4	Q6P5W5	0.8	yes	0	1	0.5	no	141	0				no	score
+618	CPVL	Probable serine carboxypeptidase CPVL	Q9H3G5	0.8	yes	0.2	1.3	0.52	no	118	0				no	score
+619	NAPB	Beta-soluble NSF attachment protein	Q9H115	0.8	yes	3.4	6	0.62	no	38	0				no	score
+620	PLPP6	Polyisoprenoid diphosphate/phosphate phosphohydrolase PLPP6	Q8IY26	0.8	yes	3	5.4	0.62	no	26	0				no	score
+621	DLK2	Protein delta homolog 2	Q6UY11	0.8	yes	0.8	1.6	0.71	no	18	0				no	score
+622	COA7	Cytochrome c oxidase assembly factor 7	Q96BR5	0.8	yes	6.3			no	52	0				no	score
+623	ANO9	Anoctamin-9	A1A5B4	0.799	yes	0	1	0.5	no	29	0				no	score
+624	N4BP2	NEDD4-binding protein 2	Q86UW6	0.799	yes	1.3	1.7	0.84	no	60	0				no	score
+625	PLCD1	1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase delta-1	P51178	0.799	yes	1	1.4	0.84	no	157	0				no	score
+626	RAB30	Ras-related protein Rab-30	Q15771	0.799	yes	2.4	3	0.84	no	30	0				no	score
+627	BSPRY	B box and SPRY domain-containing protein	Q5W0U4	0.799	yes	0	0	1	no	21	0				no	score
+628	GAN	Gigaxonin	Q9H2C0	0.799	yes	1.4			no	107	0				no	score
+629	SLC43A3	Equilibrative nucleobase transporter 1	Q8NBI5	0.798	yes	1.1	15	0.13	yes	31	0				no	score + ratio
+630	MYL9	Myosin regulatory light polypeptide 9	P24844	0.798	yes	0.5	9.4	0.14	yes	104	0				no	score + ratio
+631	SKIC2	Superkiller complex protein 2	Q15477	0.798	yes	0	2.8	0.26	yes	132	0				no	score + ratio
+632	HNMT	Histamine N-methyltransferase	P50135	0.798	yes	0.5	4.2	0.28	yes	83	0				no	score + ratio
+633	TICAM2	TIR domain-containing adapter molecule 2	Q86XR7	0.798	yes	0	2.1	0.32	yes	53	0				no	score + ratio
+634	LARGE2	Xylosyl- and glucuronyltransferase LARGE2	Q8N3Y3	0.798	yes	0	0.3	0.77	no	29	0				no	score
+635	XYLT1	Xylosyltransferase 1	Q86Y38	0.798	yes	0	0.3	0.77	no	65	0				no	score
+636	OSBP2	Oxysterol-binding protein 2	Q969R2	0.798	yes	1.5	1.6	0.96	no	55	0				no	score
+637	RALGAPA1	Ral GTPase-activating protein subunit alpha-1	Q6GYQ0	0.798	yes	3.6	3.4	1.04	no	67	0				no	score
+638	TRABD2A	Metalloprotease TIKI1	Q86V40	0.797	yes	0	1.6	0.39	yes	9	0				no	score + ratio
+639	PLBD1	Lysosomal leucine aminopeptidase	Q6P4A8	0.797	yes	0.1	1.5	0.44	yes	22	0				no	score + ratio
+640	FAM117A	Protein FAM117A	Q9C073	0.797	yes	2.4	5.2	0.55	no	20	0				no	score
+641	ISG20	Interferon-stimulated gene 20 kDa protein	Q96AZ6	0.797	yes	2	4.4	0.55	no	85	0				no	score
+642	SLC2A3	Solute carrier family 2, facilitated glucose transporter member 3	P11169	0.797	yes	0.5	1.7	0.55	no	396	0				no	score
+643	ZNF74	Zinc finger protein 74	Q16587	0.797	yes	2.7	5.7	0.55	no	27	0				no	score
+644	AHRR	Aryl hydrocarbon receptor repressor	A9YTQ3	0.797	yes	0.6	1.7	0.59	no	102	0				no	score
+645	GLT8D2	Glycosyltransferase 8 domain-containing protein 2	Q9H1C3	0.797	yes	0.1	0.7	0.65	no	27	0				no	score
+646	MDFI	MyoD family inhibitor	Q99750	0.797	yes	0.1	0.5	0.71	no	57	0				no	score
+647	TMC7	Transmembrane channel-like protein 7	Q7Z402	0.797	yes	0.4	0.9	0.74	no	15	0				no	score
+648	HAUS5	HAUS augmin-like complex subunit 5	O94927	0.797	yes	2.7	3.8	0.77	no	64	0				no	score
+649	IGIP	IgA-inducing protein homolog	A6NJ69	0.797	yes	1.5			no	7	0				no	score
+650	SUSD1	Sushi domain-containing protein 1	Q6UWL2	0.796	yes	1.8	10.8	0.24	yes	21	0				no	score + ratio
+651	ETV1	ETS translocation variant 1	P50549	0.796	yes	0.5	3.8	0.31	yes	198	0				no	score + ratio
+652	B3GALNT1	UDP-GalNAc:beta-1,3-N-acetylgalactosaminyltransferase 1	O75752	0.796	yes	0.5	3.6	0.32	yes	40	0				no	score + ratio
+653	LRIG3	Leucine-rich repeats and immunoglobulin-like domains protein 3	Q6UXM1	0.796	yes	1.4	6	0.34	yes	67	0				no	score + ratio
+654	ABR	Active breakpoint cluster region-related protein	Q12979	0.796	yes	0.3	2.5	0.37	yes	74	0				no	score + ratio
+655	MMP17	Matrix metalloproteinase-17	Q9ULZ9	0.796	yes	0.1	1.5	0.44	yes	50	0				no	score + ratio
+656	SLC2A10	Solute carrier family 2, facilitated glucose transporter member 10	O95528	0.796	yes	0.1	1.4	0.46	yes	78	0				no	score + ratio
+657	PARD6A	Partitioning defective 6 homolog alpha	Q9NPB6	0.796	yes	1.2	3.2	0.52	no	140	0				no	score
+658	ZNF232	Zinc finger protein 232	Q9UNY5	0.796	yes	1.8	3.8	0.59	no	19	0				no	score
+659	HARBI1	Putative nuclease HARBI1	Q96MB7	0.796	yes	3.2			no	11	0				no	score
+660	CABLES1	CDK5 and ABL1 enzyme substrate 1	Q8TDN4	0.795	yes	2.4	10.3	0.3	yes	78	0				no	score + ratio
+661	C6orf141	Uncharacterized protein C6orf141	Q5SZD1	0.795	yes	0	1.1	0.48	no	15	0				no	score
+662	FOXO1	Forkhead box protein O1	Q12778	0.795	yes	1	2.5	0.57	no	2111	0				no	score
+663	S1PR5	Sphingosine 1-phosphate receptor 5	Q9H228	0.795	yes	0	0.7	0.59	no	41	0				no	score
+664	KCNC3	Voltage-gated potassium channel KCNC3	Q14003	0.795	yes	0	0.6	0.62	no	39	0				no	score
+665	PDE4B	3',5'-cyclic-AMP phosphodiesterase 4B	Q07343	0.795	yes	0.1	0.2	0.92	no	242	0				no	score
+666	NIPAL2	NIPA-like protein 2	Q9H841	0.795	yes	1	1.1	0.96	no	13	0				no	score
+667	IRF6	Interferon regulatory factor 6	O14896	0.795	yes	0	0	1	no	344	0				no	score
+668	VPS13D	Intermembrane lipid transfer protein VPS13D	Q5THJ4	0.795	yes	3.6			no	83	0				no	score
+669	MARCHF2	E3 ubiquitin-protein ligase MARCHF2	Q9P0N8	0.794	yes	4.7	15.7	0.34	yes	60	0				no	score + ratio
+670	NAGA	Alpha-N-acetylgalactosaminidase	P17050	0.794	yes	5.7	15	0.42	yes	147	0				no	score + ratio
+671	SLC38A5	Sodium-coupled neutral amino acid transporter 5	Q8WUX1	0.794	yes	0.1	1.5	0.44	yes	46	0				no	score + ratio
+672	PFKFB2	6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2	O60825	0.794	yes	2.4	5.7	0.5	no	117	0				no	score
+673	DDN	Dendrin	O94850	0.794	yes	0	0.6	0.62	no	18	0				no	score
+674	RCN3	Reticulocalbin-3	Q96D15	0.794	yes	0.9	2.1	0.62	no	30	0				no	score
+675	CRPPA	D-ribitol-5-phosphate cytidylyltransferase	A4D126	0.794	yes	0.4	1	0.71	no	37	0				no	score
+676	CSTA	Cystatin-A	P01040	0.794	yes	0	0.3	0.77	no	232	0				no	score
+677	NR4A2	Nuclear receptor subfamily 4 group A member 2	P43354	0.794	yes	0.6	1.1	0.77	no	566	0				no	score
+678	RFX3	Transcription factor RFX3	P48380	0.794	yes	1.4	2	0.81	no	60	0				no	score
+679	TRERF1	Transcriptional-regulating factor 1	Q96PN7	0.794	yes	2	2.5	0.84	no	46	0				no	score
+680	CEP135	Centrosomal protein of 135 kDa	Q66GS9	0.794	yes	3			no	82	0				no	score
+681	DDX24	ATP-dependent RNA helicase DDX24	Q9GZR7	0.794	yes	0.4			no	206	0				no	score
+682	MCAM	Cell surface glycoprotein MUC18	P43121	0.793	yes	0.7	15.7	0.1	yes	569	0				no	score + ratio
+683	F2RL1	Proteinase-activated receptor 2	P55085	0.793	yes	0.4	10.8	0.12	yes	467	0				no	score + ratio
+684	CEP126	Centrosomal protein of 126 kDa	Q9P2H0	0.793	yes	0.2	1.1	0.57	no	26	0				no	score
+685	GBGT1	Globoside alpha-1,3-N-acetylgalactosaminyltransferase 1	Q8N5D6	0.793	yes	0	0.8	0.57	no	21	0				no	score
+686	CDC42BPG	Serine/threonine-protein kinase MRCK gamma	Q6DT37	0.793	yes	0.2	0.8	0.68	no	33	0				no	score
+687	NBPF1	NBPF family member NBPF1	Q3BBV0	0.793	yes	1.6	2.8	0.68	no	33	0				no	score
+688	KBTBD8	Kelch repeat and BTB domain-containing protein 8	Q8NFY9	0.793	yes	0.6	0.8	0.88	no	26	0				no	score
+689	HOXA5	Homeobox protein Hox-A5	P20719	0.792	yes	0.8	10.8	0.16	yes	191	0				no	score + ratio
+690	ATP8B1	Phospholipid-transporting ATPase IC	O43520	0.792	yes	0.8	5.2	0.3	yes	192	0				no	score + ratio
+691	MAML2	Mastermind-like protein 2	Q8IZL2	0.792	yes	1.2	3.6	0.48	no	106	0				no	score
+692	GMPR	GMP reductase 1	P36959	0.792	yes	0.2	1.4	0.5	no	37	0				no	score
+693	ACER2	Alkaline ceramidase 2	Q5QJU3	0.792	yes	0.5	1.5	0.59	no	38	0				no	score
+694	ZNF681	Zinc finger protein 681	Q96N22	0.792	yes	0.1	0.5	0.74	no	6	0				no	score
+695	KRT17	Keratin, type I cytoskeletal 17	Q04695	0.792	yes	0.5	0.8	0.81	no	265	0				no	score
+696	SH3BGRL2	SH3 domain-binding glutamic acid-rich-like protein 2	Q9UJC5	0.791	yes	0.6	2.1	0.52	no	42	0				no	score
+697	G2E3	G2/M phase-specific E3 ubiquitin-protein ligase	Q7L622	0.791	yes	6	10.3	0.62	no	32	0				no	score
+698	ZCCHC4	rRNA N(6)-adenosine-methyltransferase ZCCHC4	Q9H5U6	0.791	yes	3.4			no	27	0				no	score
+699	ZNF81	Zinc finger protein 81	P51508	0.791	yes	2.5			no	20	0				no	score
+700	PSTPIP2	Proline-serine-threonine phosphatase-interacting protein 2	Q9H939	0.79	yes	0.3	2.2	0.4	yes	46	0				no	score + ratio
+701	IL22RA1	Interleukin-22 receptor subunit alpha-1	Q8N6P7	0.79	yes	0	1.2	0.46	yes	63	0				no	score + ratio
+702	CHRNB1	Acetylcholine receptor subunit beta	P11230	0.79	yes	2.1	4.2	0.59	no	46	0				no	score
+703	GLCE	D-glucuronyl C5-epimerase	O94923	0.79	yes	3.2	5.7	0.62	no	49	0				no	score
+704	SIDT2	SID1 transmembrane family member 2	Q8NBJ9	0.79	yes	4.2	6.7	0.68	no	45	0				no	score
+705	COL17A1	Collagen alpha-1(XVII) chain	Q9UMD9	0.79	yes	0	0.3	0.77	no	157	0				no	score
+706	MX2	Interferon-induced GTP-binding protein Mx2	P20592	0.79	yes	0	0.2	0.84	no	147	0				no	score
+707	ZNF615	Zinc finger protein 615	Q8N8J6	0.79	yes	2	2.2	0.92	no	11	0				no	score
+708	CDC42EP5	Cdc42 effector protein 5	Q6NZY7	0.789	yes	0	0.8	0.57	no	15	0				no	score
+709	CASP1	Caspase-1	P29466	0.789	yes	0.2	1	0.59	no	418	0				no	score
+710	FYCO1	FYVE and coiled-coil domain-containing protein 1	Q9BQS8	0.789	yes	3.6	6.3	0.62	no	106	0				no	score
+711	MBLAC1	Metallo-beta-lactamase domain-containing protein 1	A4D2B0	0.789	yes	1.7	2.8	0.71	no	8	0				no	score
+712	FLI1	Friend leukemia integration 1 transcription factor	Q01543	0.789	yes	0	0.2	0.81	no	222	0				no	score
+713	TAPT1	Transmembrane anterior posterior transformation protein 1 homolog	Q6NXT6	0.789	yes	2.8	3.4	0.88	no	37	0				no	score
+714	PSTK	L-seryl-tRNA(Sec) kinase	Q8IV42	0.789	yes	1.7			no	12	0				no	score
+715	RAB2B	Ras-related protein Rab-2B	Q8WUD1	0.789	yes	4.7			no	46	0				no	score
+716	ZNF26	Zinc finger protein 26	P17031	0.789	yes	1.3			no	17	0				no	score
+717	ZNF277	Zinc finger protein 277	Q9NRM2	0.788	yes	3.6	10.3	0.4	yes	35	0				no	score + ratio
+718	ARHGAP42	Rho GTPase-activating protein 42	A6NI28	0.788	yes	0.8	3	0.46	yes	37	0				no	score + ratio
+719	DCN	Decorin	P07585	0.788	yes	0.5	1.5	0.59	no	948	0				no	score
+720	OCEL1	Occludin/ELL domain-containing protein 1	Q9H607	0.788	yes	2.8	5.2	0.62	no	13	0				no	score
+721	TMEM38A	Trimeric intracellular cation channel type A	Q9H6F2	0.788	yes	1.3	1.5	0.92	no	19	0				no	score
+722	FRS3	Fibroblast growth factor receptor substrate 3	O43559	0.788	yes	2.5			no	35	0				no	score
+723	SCGB3A2	Secretoglobin family 3A member 2	Q96PL1	0.787	yes	1.3	4.7	0.4	yes	38	0				no	score + ratio
+724	NCOA3	Nuclear receptor coactivator 3	Q9Y6Q9	0.787	yes	4.9	11.9	0.46	yes	667	0				no	score + ratio
+725	FBXO4	F-box only protein 4	Q9UKT5	0.787	yes	3.2	7.4	0.5	no	78	0				no	score
+726	RTP4	Receptor-transporting protein 4	Q96DX8	0.787	yes	0	0.9	0.52	no	17	0				no	score
+727	LOXL4	Lysyl oxidase homolog 4	Q96JB6	0.786	yes	0	2.2	0.31	yes	107	0				no	score + ratio
+728	HOXC11	Homeobox protein Hox-C11	O43248	0.786	yes	0	0.9	0.52	no	60	0				no	score
+729	BEX1	Protein BEX1	Q9HBH7	0.786	yes	0	0.7	0.59	no	35	0				no	score
+730	POU2AF1	POU domain class 2-associating factor 1	Q16633	0.786	yes	0.5	1.5	0.59	no	136	0				no	score
+731	SLFNL1	Schlafen-like protein 1	Q499Z3	0.786	yes	0.4	1.1	0.68	no	10	0				no	score
+732	KLHL3	Kelch-like protein 3	Q9UH77	0.786	yes	0	0.2	0.81	no	93	0				no	score
+733	ZFP69B	Zinc finger protein 69 homolog B	Q9UJL9	0.786	yes	1.2	1.4	0.92	no	13	0				no	score
+734	DNAL1	Dynein axonemal light chain 1	Q4LDG9	0.786	yes	5.2			no	20	0				no	score
+735	DTD2	D-aminoacyl-tRNA deacylase 2	Q96FN9	0.786	yes	4.2			no	11	0				no	score
+736	LMCD1	LIM and cysteine-rich domains protein 1	Q9NZU5	0.785	yes	1.1	22.6	0.09	yes	51	0				no	score + ratio
+737	FLT3LG	Fms-related tyrosine kinase 3 ligand	P49771	0.785	yes	2	4.4	0.55	no	75	0				no	score
+738	RTN2	Reticulon-2	O75298	0.785	yes	2.1	4.4	0.57	no	34	0				no	score
+739	POLE2	DNA polymerase epsilon subunit 2	P56282	0.785	yes	5.2	9.4	0.59	no	68	0				no	score
+740	PAIP2B	Polyadenylate-binding protein-interacting protein 2B	Q9ULR5	0.785	yes	0.4	0.9	0.74	no	12	0				no	score
+741	SH2D2A	SH2 domain-containing protein 2A	Q9NP31	0.785	yes	0	0.4	0.74	no	64	0				no	score
+742	ZNF235	Zinc finger protein 235	Q14590	0.785	yes	1.6	1.7	0.96	no	16	0				no	score
+743	IFITM1	Interferon-induced transmembrane protein 1	P13164	0.784	yes	2.7	12.5	0.27	yes	115	0				no	score + ratio
+744	ASDURF	ASNSD1 upstream open reading frame protein	L0R819	0.784	yes	1.5	4	0.5	no	4	0				no	score
+745	SEMA4F	Semaphorin-4F	O95754	0.784	yes	1.8	4.4	0.52	no	41	0				no	score
+746	CDIN1	CDAN1-interacting nuclease 1	Q9Y2V0	0.784	yes	3.4	5.7	0.65	no	31	0				no	score
+747	ZNF471	Zinc finger protein 471	Q9BX82	0.784	yes	0.3	0.8	0.71	no	25	0				no	score
+748	IGFLR1	IGF-like family receptor 1	Q9H665	0.784	yes	1.7	2.7	0.74	no	3	0				no	score
+749	SDR42E1	Short-chain dehydrogenase/reductase family 42E member 1	Q8WUS8	0.784	yes	0	0.3	0.77	no	15	0				no	score
+750	SERPINI1	Neuroserpin	Q99574	0.784	yes	0.8	0.5	1.19	no	67	0				no	score
+751	FCSK	L-fucose kinase	Q8N0W3	0.784	yes	3.2			no	24	0				no	score
+752	KLHL28	Kelch-like protein 28	Q9NXS3	0.784	yes	3.6			no	18	0				no	score
+753	TCF7	Transcription factor 7	P36402	0.783	yes	1.2	6.7	0.28	yes	235	0				no	score + ratio
+754	POLR3G	DNA-directed RNA polymerase III subunit RPC7	O15318	0.783	yes	4	13.1	0.35	yes	44	0				no	score + ratio
+755	DDX60L	Probable ATP-dependent RNA helicase DDX60-like	Q5H9U9	0.783	yes	1.4	5.4	0.37	yes	30	0				no	score + ratio
+756	TMEM238	Transmembrane protein 238	C9JI98	0.783	yes	0.5	1.3	0.65	no	2	0				no	score
+757	SUSD3	Sushi domain-containing protein 3	Q96L08	0.783	yes	0	0.4	0.74	no	17	0				no	score
+758	KDM7A	Lysine-specific demethylase 7A	Q6ZMT4	0.783	yes	0.8	1.2	0.84	no	45	0				no	score
+759	TOGARAM1	TOG array regulator of axonemal microtubules protein 1	Q9Y4F4	0.783	yes	2.4			no	19	0				no	score
+760	LRMDA	Leucine-rich melanocyte differentiation-associated protein	Q9H2I8	0.782	yes	0.1	5.2	0.18	yes	19	0				no	score + ratio
+761	THBD	Thrombomodulin	P07204	0.782	yes	0	2.7	0.27	yes	762	0				no	score + ratio
+762	TCEA3	Transcription elongation factor A protein 3	O75764	0.782	yes	0.1	1.8	0.39	yes	26	0				no	score + ratio
+763	DEPTOR	DEP domain-containing mTOR-interacting protein	Q8TB45	0.782	yes	0.5	1.7	0.55	no	168	0				no	score
+764	ETV7	Transcription factor ETV7	Q9Y603	0.782	yes	0	0.7	0.59	no	56	0				no	score
+765	PTPRN2	Receptor-type tyrosine-protein phosphatase N2	Q92932	0.782	yes	0	0.4	0.74	no	135	0				no	score
+766	FBXO48	F-box only protein 48	Q5FWF7	0.782	yes	0.7			no	13	0				no	score
+767	TCEANC2	Transcription elongation factor A N-terminal and central domain-contai	Q96MN5	0.782	yes	2.1			no	20	0				no	score
+768	ADRB2	Beta-2 adrenergic receptor	P07550	0.781	yes	0.1	1.8	0.39	yes	1312	0				no	score + ratio
+769	COLEC11	Collectin-11	Q9BWP8	0.781	yes	0.3	1.1	0.62	no	61	0				no	score
+770	CYP1A1	Cytochrome P450 1A1	P04798	0.781	yes	0.2	0.9	0.62	no	1642	0				no	score
+771	XK	Endoplasmic reticulum membrane adapter protein XK	P51811	0.781	yes	0	0.5	0.65	no	84	0				no	score
+772	KDF1	Keratinocyte differentiation factor 1	Q8NAX2	0.781	yes	0	0.4	0.74	no	15	0				no	score
+773	STAP2	Signal-transducing adaptor protein 2	Q9UGK3	0.78	yes	1.3	15	0.14	yes	47	0				no	score + ratio
+774	APOBEC3G	DNA dC->dU-editing enzyme APOBEC-3G	Q9HC16	0.78	yes	0.1	4	0.22	yes	909	0				no	score + ratio
+775	LAYN	Layilin	Q6UX15	0.78	yes	0	2.8	0.26	yes	39	0				no	score + ratio
+776	LBH	Protein LBH	Q53QV2	0.78	yes	1	6.7	0.26	yes	39	0				no	score + ratio
+777	ANKRD13A	Ankyrin repeat domain-containing protein 13A	Q8IZ07	0.78	yes	5.4	19.7	0.31	yes	61	0				no	score + ratio
+778	OPN3	Opsin-3	Q9H1Y3	0.78	yes	1.6	7	0.32	yes	65	0				no	score + ratio
+779	UBXN11	UBX domain-containing protein 11	Q5T124	0.78	yes	4.4	12.5	0.4	yes	35	0				no	score + ratio
+780	NAGPA	N-acetylglucosamine-1-phosphodiester alpha-N-acetylglucosaminidase	Q9UK23	0.78	yes	3.6	9.8	0.42	yes	35	0				no	score + ratio
+781	LY6K	Lymphocyte antigen 6K	Q17RY6	0.78	yes	0.2	1.4	0.5	no	33	0				no	score
+782	SLC40A1	Ferroportin	Q9NP59	0.78	yes	0.1	1	0.55	no	209	0				no	score
+783	PAK6	Serine/threonine-protein kinase PAK 6	Q9NQU5	0.78	yes	0.2	0.7	0.71	no	75	0				no	score
+784	JAK2	Tyrosine-protein kinase JAK2	O60674	0.78	yes	2.4	3.4	0.77	no	5770	0				no	score
+785	SLC37A2	Glucose-6-phosphate exchanger SLC37A2	Q8TED4	0.78	yes	0.4	0.8	0.77	no	14	0				no	score
+786	H2BC26	Histone H2B type 3-B	Q8N257	0.78	yes	0	0.2	0.81	no	89	0				no	score
+787	VIPR1	Vasoactive intestinal polypeptide receptor 1	P32241	0.78	yes	0	0.2	0.81	no	154	0				no	score
+788	RUNX3	Runt-related transcription factor 3	Q13761	0.78	yes	0.1	0.2	0.88	no	684	0				no	score
+789	ADCK5	Uncharacterized aarF domain-containing protein kinase 5	Q3MIX3	0.78	yes	1.7			no	19	0				no	score
+790	PBX1	Pre-B-cell leukemia transcription factor 1	P40424	0.779	yes	0.8	5.4	0.28	yes	391	0				no	score + ratio
+791	OR2A7	Olfactory receptor 2A7	Q96R45	0.779	yes	0	2.1	0.32	yes	5	0				no	score + ratio
+792	NBPF26	NBPF family member NBPF26	B4DH59	0.779	yes	3.6	10.3	0.4	yes	11	0				no	score + ratio
+793	CLDN23	Claudin-23	Q96B33	0.779	yes	0	1.3	0.44	yes	24	0				no	score + ratio
+794	HOXB13	Homeobox protein Hox-B13	Q92826	0.779	yes	0	0.8	0.57	no	268	0				no	score
+795	PER1	Period circadian protein homolog 1	O15534	0.779	yes	3	5.7	0.59	no	383	0				no	score
+796	ZFP37	Zinc finger protein 37 homolog	Q9Y6Q3	0.779	yes	0.5	1.5	0.59	no	11	0				no	score
+797	ZNF229	Zinc finger protein 229	Q9UJW7	0.779	yes	0	0.5	0.68	no	12	0				no	score
+798	ACOT1	Acyl-coenzyme A thioesterase 1	Q86TX2	0.779	yes	2.1	3	0.77	no	55	0				no	score
+799	GID4	Glucose-induced degradation protein 4 homolog	Q8IVV7	0.779	yes	3.8			no	33	0				no	score
+800	HLA-C	HLA class I histocompatibility antigen, C alpha chain	P10321	0.778	yes	0.3	10.3	0.11	yes	1126	0				no	score + ratio
+801	SORBS2	Sorbin and SH3 domain-containing protein 2	O94875	0.778	yes	0.3	3.4	0.3	yes	112	0				no	score + ratio
+802	ICAM3	Intercellular adhesion molecule 3	P32942	0.778	yes	3.8	12.5	0.35	yes	344	0				no	score + ratio
+803	MX1	Interferon-induced GTP-binding protein Mx1	P20591	0.778	yes	0.7	3.6	0.37	yes	653	0				no	score + ratio
+804	SLC17A9	Voltage-gated purine nucleotide uniporter SLC17A9	Q9BYT1	0.778	yes	0	1.6	0.39	yes	39	0				no	score + ratio
+805	SEMA4A	Semaphorin-4A	Q9H3S1	0.778	yes	0.1	0.5	0.74	no	76	0				no	score
+806	EHF	ETS homologous factor	Q9NZC4	0.778	yes	0.1	0.1	1	no	94	0				no	score
+807	ZNF433	Zinc finger protein 433	Q8N7K0	0.778	yes	1.2	1	1.09	no	14	0				no	score
+808	HOXB2	Homeobox protein Hox-B2	P14652	0.777	yes	0.1	7.4	0.13	yes	94	0				no	score + ratio
+809	PTGES3L	Putative protein PTGES3L	E9PB15	0.777	yes	0.8	1.6	0.71	no	6	0				no	score
+810	IRAK4	Interleukin-1 receptor-associated kinase 4	Q9NWZ3	0.777	yes	2.7	3.8	0.77	no	395	0				no	score
+811	EPHB3	Ephrin type-B receptor 3	P54753	0.777	yes	0.2	0.3	0.92	no	66	0				no	score
+812	NT5C3B	7-methylguanosine phosphate-specific 5'-nucleotidase	Q969T7	0.776	yes	3.2	8.1	0.46	yes	15	0				no	score + ratio
+813	FBXW7	F-box/WD repeat-containing protein 7	Q969H0	0.776	yes	4.7	8.9	0.57	no	953	0				no	score
+814	NPM2	Nucleoplasmin-2	Q86SE8	0.776	yes	0	0.7	0.59	no	27	0				no	score
+815	KIF3A	Kinesin-like protein KIF3A	Q9Y496	0.776	yes	4.2	7	0.65	no	146	0				no	score
+816	NYNRIN	Protein NYNRIN	Q9P2P1	0.776	yes	0	0.5	0.68	no	30	0				no	score
+817	VSTM2L	V-set and transmembrane domain-containing protein 2-like protein	Q96N03	0.776	yes	0	0.4	0.71	no	14	0				no	score
+818	RPGR	X-linked retinitis pigmentosa GTPase regulator	Q92834	0.776	yes	2.4	3.2	0.81	no	400	0				no	score
+819	DDHD1	Phospholipase DDHD1	Q8NEL9	0.776	yes	3.2	4	0.84	no	43	0				no	score
+820	FDXACB1	Ferredoxin-fold anticodon-binding domain-containing protein 1	Q9BRP7	0.776	yes	1.1	1.3	0.92	no	13	0				no	score
+821	CIPC	CLOCK-interacting pacemaker	Q9C0C6	0.776	yes	5.2			no	23	0				no	score
+822	KCNMB3	Calcium-activated potassium channel subunit beta-3	Q9NPA1	0.775	yes	0.7	1.8	0.59	no	24	0				no	score
+823	RAMP2	Receptor activity-modifying protein 2	O60895	0.775	yes	0	0.7	0.59	no	161	0				no	score
+824	ASTE1	Single-strand DNA endonuclease ASTE1	Q2TB18	0.775	yes	3.4			no	14	0				no	score
+825	CLDN3	Claudin-3	O15551	0.774	yes	0.1	3.4	0.25	yes	281	0				no	score + ratio
+826	SIPA1	Signal-induced proliferation-associated protein 1	Q96FS4	0.774	yes	4.2	19.7	0.25	yes	89	0				no	score + ratio
+827	FUT8	Alpha-(1,6)-fucosyltransferase	Q9BYC5	0.774	yes	5.4	13.1	0.46	yes	128	0				no	score + ratio
+828	CORO6	Coronin-6	Q6QEF8	0.774	yes	0	0.8	0.55	no	25	0				no	score
+829	ABCG2	Broad substrate specificity ATP-binding cassette transporter ABCG2	Q9UNQ0	0.774	yes	0.1	0.9	0.57	no	3179	0				no	score
+830	ARHGAP44	Rho GTPase-activating protein 44	Q17R89	0.774	yes	0	0.7	0.59	no	34	0				no	score
+831	PLA2G12A	Group XIIA secretory phospholipase A2	Q9BZM1	0.774	yes	4.7	8.1	0.62	no	27	0				no	score
+832	CHAD	Chondroadherin	O15335	0.774	yes	0	0.5	0.65	no	18	0				no	score
+833	TVP23C	Golgi apparatus membrane protein TVP23 homolog C	Q96ET8	0.774	yes	2.1	3.6	0.68	no	13	0				no	score
+834	POU2F2	POU domain, class 2, transcription factor 2	P09086	0.774	yes	0.3	0.7	0.77	no	223	0				no	score
+835	SLC7A8	Large neutral amino acids transporter small subunit 2	Q9UHI5	0.774	yes	0.1	0.4	0.81	no	78	0				no	score
+836	RNF43	E3 ubiquitin-protein ligase RNF43	Q68DV7	0.774	yes	0.1	0.3	0.84	no	150	0				no	score
+837	OVOL2	Transcription factor Ovo-like 2	Q9BRP0	0.774	yes	0	0.1	0.88	no	63	0				no	score
+838	PRRT3	Proline-rich transmembrane protein 3	Q5FWE3	0.774	yes	0.7	0.9	0.88	no	15	0				no	score
+839	DAPP1	Dual adapter for phosphotyrosine and 3-phosphotyrosine and 3-phosphoin	Q9UN19	0.774	yes	0	0	1	no	37	0				no	score
+840	ESRP1	Epithelial splicing regulatory protein 1	Q6NXG1	0.774	yes	0.1	0	1.09	no	125	0				no	score
+841	ZNF16	Zinc finger protein 16	P17020	0.774	yes	3.4			no	29	0				no	score
+842	RAB42	Ras-related protein Rab-42	Q8N4Z0	0.773	yes	0.1	4	0.22	yes	8	0				no	score + ratio
+843	STING1	Stimulator of interferon genes protein	Q86WV6	0.773	yes	1.1	3.4	0.48	no	2107	0				no	score
+844	GUCA1B	Guanylyl cyclase-activating protein 2	Q9UMX6	0.773	yes	0.2	0.8	0.65	no	53	0				no	score
+845	BORCS6	BLOC-1-related complex subunit 6	Q96GS4	0.773	yes	3.8	6	0.68	no	26	0				no	score
+846	GALNT4	Polypeptide N-acetylgalactosaminyltransferase 4	Q8N4A0	0.773	yes	1.7	2.8	0.71	no	37	0				no	score
+847	CRY2	Cryptochrome-2	Q49AN0	0.773	yes	3.6			no	230	0				no	score
+848	ZNF543	Zinc finger protein 543	Q08ER8	0.773	yes	1.7			no	13	0				no	score
+849	SERF1A	Small EDRK-rich factor 1	O75920	0.772	yes	0.6	3.2	0.39	yes	30	0				no	score + ratio
+850	EPOP	Elongin BC and Polycomb repressive complex 2-associated protein	A6NHQ4	0.772	yes	2.7	5.2	0.59	no	20	0				no	score
+851	FAM135A	Protein FAM135A	Q9P2D6	0.772	yes	2.7	4.9	0.62	no	43	0				no	score
+852	MAP3K5	Mitogen-activated protein kinase kinase kinase 5	Q99683	0.772	yes	2.1	4	0.62	no	612	0				no	score
+853	CCT6B	Probable T-complex protein 1 subunit zeta-2	Q92526	0.772	yes	0.4	1.1	0.68	no	65	0				no	score
+854	DAAM1	Disheveled-associated activator of morphogenesis 1	Q9Y4D1	0.772	yes	3.2	3.4	0.96	no	97	0				no	score
+855	CCDC69	Coiled-coil domain-containing protein 69	A6NI79	0.772	yes	0.5	0.3	1.14	no	19	0				no	score
+856	ZBTB25	Zinc finger and BTB domain-containing protein 25	P24278	0.772	yes	4			no	36	0				no	score
+857	MT1A	Metallothionein-1A	P04731	0.771	yes	0	4.2	0.19	yes	129	0				no	score + ratio
+858	RHOBTB1	Rho-related BTB domain-containing protein 1	O94844	0.771	yes	0.9	7.7	0.22	yes	39	0				no	score + ratio
+859	ADORA2A	Adenosine receptor A2a	P29274	0.771	yes	0.5	3.6	0.32	yes	511	0				no	score + ratio
+860	LIPH	Lipase member H	Q8WWY8	0.771	yes	0.1	1.8	0.39	yes	58	0				no	score + ratio
+861	TRPS1	Zinc finger transcription factor Trps1	Q9UHF7	0.771	yes	1	3.4	0.46	yes	330	0				no	score + ratio
+862	C4orf33	UPF0462 protein C4orf33	Q8N1A6	0.771	yes	4	8.1	0.55	no	13	0				no	score
+863	AKAP6	A-kinase anchor protein 6	Q13023	0.771	yes	0.3	1.2	0.59	no	54	0				no	score
+864	NFAT5	Nuclear factor of activated T-cells 5	O94916	0.771	yes	2.8	5.4	0.59	no	272	0				no	score
+865	MCC	Colorectal mutant cancer protein	P23508	0.771	yes	0.5	1.4	0.62	no	101	0				no	score
+866	LRRC37B	Leucine-rich repeat-containing protein 37B	Q96QE4	0.771	yes	2.4	3.8	0.71	no	19	0				no	score
+867	ANKH	Mineralization regulator ANKH	Q9HCJ1	0.771	yes	3	4.4	0.74	no	128	0				no	score
+868	NRROS	Transforming growth factor beta activator LRRC33	Q86YC3	0.771	yes	0	0.3	0.77	no	20	0				no	score
+869	PRRG2	Transmembrane gamma-carboxyglutamic acid protein 2	O14669	0.771	yes	0.2	0.5	0.77	no	18	0				no	score
+870	DOP1A	Protein DOP1A	Q5JWR5	0.771	yes	2.8	3.6	0.84	no	29	0				no	score
+871	BRF1	Transcription factor IIIB 90 kDa subunit	Q92994	0.771	yes	6.7			no	82	0				no	score
+872	CEP104	Centrosomal protein of 104 kDa	O60308	0.771	yes	5.7			no	38	0				no	score
+873	HOXA9	Homeobox protein Hox-A9	P31269	0.77	yes	0	25.9	0.04	yes	224	0				no	score + ratio
+874	ARMCX2	Armadillo repeat-containing X-linked protein 2	Q7L311	0.77	yes	0.1	3.2	0.26	yes	30	0				no	score + ratio
+875	FBN2	Fibrillin-2	P35556	0.77	yes	0	1.6	0.39	yes	232	0				no	score + ratio
+876	MPP2	MAGUK p55 subfamily member 2	Q14168	0.77	yes	1	4.2	0.39	yes	44	0				no	score + ratio
+877	OLFML3	Olfactomedin-like protein 3	Q9NRN5	0.77	yes	0	1.5	0.4	yes	41	0				no	score + ratio
+878	MTHFR	Methylenetetrahydrofolate reductase (NADPH)	P42898	0.77	yes	4	7.4	0.59	no	4676	0				no	score
+879	PPFIBP2	Liprin-beta-2	Q8ND30	0.77	yes	1.2	2.7	0.59	no	51	0				no	score
+880	GJB3	Gap junction beta-3 protein	O75712	0.77	yes	0	0.6	0.62	no	201	0				no	score
+881	OPHN1	Oligophrenin-1	O60890	0.77	yes	2.7	3.2	0.88	no	77	0				no	score
+882	MYZAP	Myocardial zonula adherens protein	P0CAP1	0.77	yes	0	0	0.96	no	13	0				no	score
+883	KDM4D	Lysine-specific demethylase 4D	Q6B0I6	0.77	yes	0.5			no	68	0				no	score
+884	NMU	Neuromedin-U	P48645	0.769	yes	0.5	3	0.37	yes	62	0				no	score + ratio
+885	MAGEH1	Melanoma-associated antigen H1	Q9H213	0.769	yes	1.2	3.6	0.48	no	28	0				no	score
+886	CSPG4	Chondroitin sulfate proteoglycan 4	Q6UVK1	0.769	yes	0	0.6	0.62	no	210	0				no	score
+887	PIERCE2	Piercer of microtubule wall 2 protein	H3BRN8	0.769	yes	0.9	2.1	0.62	no	5	0				no	score
+888	EYA4	Protein phosphatase EYA4	O95677	0.769	yes	0	0.5	0.65	no	126	0				no	score
+889	PCBP3	Poly(rC)-binding protein 3	P57721	0.769	yes	0	0.4	0.71	no	76	0				no	score
+890	ZNF707	Zinc finger protein 707	Q96C28	0.769	yes	2	3.2	0.71	no	21	0				no	score
+891	SLC25A45	Methylated amino-acid transporter SLC25A45	Q8N413	0.769	yes	0.8	1.5	0.74	no	16	0				no	score
+892	PCSK9	Proprotein convertase subtilisin/kexin type 9	Q8NBP7	0.769	yes	0	0.2	0.81	no	4032	0				no	score
+893	LTBP1	Latent-transforming growth factor beta-binding protein 1	Q14766	0.769	yes	1.5	2	0.84	no	228	0				no	score
+894	CTAGE8	cTAGE family member 8	P0CG41	0.768	yes	0	1.8	0.35	yes	11	0				no	score + ratio
+895	TRIM5	Tripartite motif-containing protein 5	Q9C035	0.768	yes	4.4	14.3	0.35	yes	406	0				no	score + ratio
+896	ERG28	Ergosterol biosynthetic protein 28 homolog	Q9UKR5	0.768	yes	8.1	17.2	0.5	no	44	0				no	score
+897	JAM3	Junctional adhesion molecule C	Q9BX67	0.768	yes	0.1	0.5	0.71	no	141	0				no	score
+898	SIX4	Homeobox protein SIX4	Q9UIU6	0.768	yes	1.6	2.1	0.84	no	72	0				no	score
+899	RAB25	Ras-related protein Rab-25	P57735	0.768	yes	0	0	1	no	123	0				no	score
+900	DUSP19	Dual specificity protein phosphatase 19	Q8WTR2	0.768	yes	0.5			no	28	0				no	score
+901	ZCCHC3	Zinc finger CCHC domain-containing protein 3	Q9NUD5	0.767	yes	6	13.7	0.48	no	95	0				no	score
+902	SERPINB7	Serpin B7	O75635	0.767	yes	0	1	0.5	no	110	0				no	score
+903	KRT5	Keratin, type II cytoskeletal 5	P13647	0.767	yes	0.4	0.9	0.74	no	535	0				no	score
+904	PXMP4	Peroxisomal membrane protein 4	Q9Y6I8	0.767	yes	3.8	5.2	0.77	no	24	0				no	score
+905	RASSF5	Ras association domain-containing protein 5	Q8WWW0	0.767	yes	1	1.6	0.77	no	92	0				no	score
+906	ANGPT1	Angiopoietin-1	Q15389	0.767	yes	0	0	0.96	no	736	0				no	score
+907	FYTTD1	UAP56-interacting factor	Q96QD9	0.767	yes	10.8			no	70	0				no	score
+908	POGLUT1	Protein O-glucosyltransferase 1	Q8NBL1	0.767	yes	4.4			no	78	0				no	score
+909	WDR31	WD repeat-containing protein 31	Q8NA23	0.767	yes	1			no	9	0				no	score
+910	HDAC9	Histone deacetylase 9	Q9UKV0	0.766	yes	1.7	8.9	0.27	yes	275	0				no	score + ratio
+911	C20orf96	Uncharacterized protein C20orf96	Q9NUD7	0.766	yes	4.2	12.5	0.39	yes	13	0				no	score + ratio
+912	FABP3	Fatty acid-binding protein, heart	P05413	0.766	yes	0.8	3.4	0.42	yes	490	0				no	score + ratio
+913	GCSAM	Germinal center-associated signaling and motility protein	Q8N6F7	0.766	yes	0.1	1.6	0.42	yes	50	0				no	score + ratio
+914	FOXQ1	Forkhead box protein Q1	Q9C009	0.766	yes	0	1	0.5	no	138	0				no	score
+915	SCNN1D	Epithelial sodium channel subunit delta	P51172	0.766	yes	0.9	2.8	0.5	no	57	0				no	score
+916	MTUS1	Microtubule-associated tumor suppressor 1	Q9ULD2	0.766	yes	1	2.5	0.57	no	117	0				no	score
+917	CSAG1	Chondrosarcoma-associated gene 1 protein	Q6PB30	0.766	yes	0	0.7	0.59	no	14	0				no	score
+918	FOCAD	Focadhesin	Q5VW36	0.766	yes	4.2	6.7	0.68	no	48	0				no	score
+919	UBE3D	E3 ubiquitin-protein ligase E3D	Q7Z6J8	0.766	yes	2.4	2.8	0.88	no	27	0				no	score
+920	LPAR5	Lysophosphatidic acid receptor 5	Q9H1C0	0.766	yes	0	0.1	0.92	no	66	0				no	score
+921	CCS	Copper chaperone for superoxide dismutase	O14618	0.766	yes	8.5			no	111	0				no	score
+922	RARRES1	Retinoic acid receptor responder protein 1	P49788	0.765	yes	0	1	0.5	no	77	0				no	score
+923	MAP4K2	Mitogen-activated protein kinase kinase kinase kinase 2	Q12851	0.765	yes	4	7.7	0.57	no	88	0				no	score
+924	ASIC1	Acid-sensing ion channel 1	P78348	0.765	yes	1.4	3	0.59	no	229	0				no	score
+925	GSDMB	Gasdermin-B	Q8TAX9	0.765	yes	1.1	1.8	0.74	no	128	0				no	score
+926	BMP7	Bone morphogenetic protein 7	P18075	0.765	yes	0	0.1	0.92	no	1110	0				no	score
+927	TMEM30B	Cell cycle control protein 50B	Q3MIR4	0.765	yes	0	0	1	no	0	0				no	score
+928	C12orf60	Uncharacterized protein C12orf60	Q5U649	0.765	yes	0.9			no	5	0				no	score
+929	RCHY1	RING finger and CHY zinc finger domain-containing protein 1	Q96PM5	0.765	yes	4.9			no	118	0				no	score
+930	FBXL7	F-box/LRR-repeat protein 7	Q9UJT9	0.764	yes	0	1.8	0.35	yes	48	0				no	score + ratio
+931	DYNC1I1	Cytoplasmic dynein 1 intermediate chain 1	O14576	0.764	yes	0.4	1.8	0.5	no	85	0				no	score
+932	PRR15	Proline-rich protein 15	Q8IV56	0.764	yes	0.1	0.7	0.65	no	16	0				no	score
+933	TMEM190	Transmembrane protein 190	Q8WZ59	0.764	yes	0.1	0.7	0.65	no	7	0				no	score
+934	ARHGEF26	Rho guanine nucleotide exchange factor 26	Q96DR7	0.764	yes	0.6	1.4	0.68	no	49	0				no	score
+935	CLCN6	H(+)/Cl(-) exchange transporter 6	P51797	0.764	yes	4	6.3	0.68	no	53	0				no	score
+936	STEAP1B	STEAP family member 1B	Q6NZ63	0.764	yes	0	0.5	0.68	no	12	0				no	score
+937	DDI2	Protein DDI1 homolog 2	Q5TDH0	0.764	yes	4.9			no	79	0				no	score
+938	H3C1	Histone H3.1	P68431	0.764	yes	0			no	593	0				no	score
+939	ZNF284	Zinc finger protein 284	Q2VY69	0.764	yes	0.6			no	7	0				no	score
+940	LMNTD2	Lamin tail domain-containing protein 2	Q8IXW0	0.763	yes	0	1.3	0.44	yes	6	0				no	score + ratio
+941	LETM2	LETM1 domain-containing protein LETM2, mitochondrial	Q2VYF4	0.763	yes	2	4.7	0.52	no	14	0				no	score
+942	GAS7	Growth arrest-specific protein 7	O60861	0.763	yes	0	0.4	0.71	no	68	0				no	score
+943	GNA15	Guanine nucleotide-binding protein subunit alpha-15	P30679	0.763	yes	0	0	1	no	54	0				no	score
+944	MEF2C	Myocyte-specific enhancer factor 2C	Q06413	0.762	yes	0.5	1.6	0.57	no	404	0				no	score
+945	CBARP	Voltage-dependent calcium channel beta subunit-associated regulatory p	Q8N350	0.762	yes	0.2	0.8	0.65	no	30	0				no	score
+946	RNF24	RING finger protein 24	Q9Y225	0.762	yes	3.8	6	0.68	no	14	0				no	score
+947	GRAMD1B	Protein Aster-B	Q3KR37	0.762	yes	0.2	0.7	0.71	no	51	0				no	score
+948	TRPM2	Transient receptor potential cation channel subfamily M member 2	O94759	0.762	yes	0	0.3	0.77	no	172	0				no	score
+949	TBX6	T-box transcription factor TBX6	O95947	0.762	yes	0.3	0.6	0.81	no	63	0				no	score
+950	GALNT5	Polypeptide N-acetylgalactosaminyltransferase 5	Q7Z7M9	0.762	yes	0	0	1	no	18	0				no	score
+951	AREL1	Apoptosis-resistant E3 ubiquitin protein ligase 1	O15033	0.762	yes	8.1			no	28	0				no	score
+952	TFPI	Tissue factor pathway inhibitor	P10646	0.761	yes	2.2	57.7	0.05	yes	270	0				no	score + ratio
+953	NAPRT	Nicotinate phosphoribosyltransferase	Q6XQN6	0.761	yes	2.5	8.9	0.35	yes	40	0				no	score + ratio
+954	SRGN	Serglycin	P10124	0.761	yes	0.6	3.4	0.37	yes	77	0				no	score + ratio
+955	TLR4	Toll-like receptor 4	O00206	0.761	yes	0	0.8	0.55	no	7160	0				no	score
+956	CNNM1	Metal transporter CNNM1	Q9NRU3	0.76	yes	0	2	0.34	yes	24	0				no	score + ratio
+957	TUBG2	Tubulin gamma-2 chain	Q9NRH3	0.76	yes	4.9	12.5	0.44	yes	45	0				no	score + ratio
+958	MAP2K6	Dual specificity mitogen-activated protein kinase kinase 6	P52564	0.76	yes	1	3.2	0.48	no	354	0				no	score
+959	OCLN	Occludin	Q16625	0.76	yes	0.8	2	0.62	no	1063	0				no	score
+960	ELL3	RNA polymerase II elongation factor ELL3	Q9HB65	0.76	yes	0.3	0.8	0.71	no	31	0				no	score
+961	ST14	Suppressor of tumorigenicity 14 protein	Q9Y5Y6	0.76	yes	0.2	0.7	0.71	no	193	0				no	score
+962	MAP1LC3B2	Microtubule-associated protein 1 light chain 3 beta 2	A6NCE7	0.76	yes	1.2	1.7	0.81	no	13	0				no	score
+963	TMED8	Protein TMED8	Q6PL24	0.76	yes	4.9	6.3	0.81	no	28	0				no	score
+964	ZNF502	Zinc finger protein 502	Q8TBZ5	0.76	yes	0	0.2	0.81	no	12	0				no	score
+965	TMC5	Transmembrane channel-like protein 5	Q6UXY8	0.76	yes	0	0	1	no	18	0				no	score
+966	KCNG1	Voltage-gated potassium channel regulatory subunit KCNG1	Q9UIX4	0.759	yes	0.2	2.5	0.34	yes	25	0				no	score + ratio
+967	IGFBP5	Insulin-like growth factor-binding protein 5	P24593	0.759	yes	0.3	1.8	0.46	yes	245	0				no	score + ratio
+968	PCSK4	Proprotein convertase subtilisin/kexin type 4	Q6UW60	0.759	yes	0.1	1.4	0.46	yes	44	0				no	score + ratio
+969	PDCD1LG2	Programmed cell death 1 ligand 2	Q9BQ51	0.759	yes	0	0.8	0.55	no	462	0				no	score
+970	KLF15	Krueppel-like factor 15	Q9UIH9	0.759	yes	0.1	0.5	0.71	no	128	0				no	score
+971	PPP2R5B	Serine/threonine-protein phosphatase 2A 56 kDa regulatory subunit beta	Q15173	0.759	yes	4	5.4	0.77	no	55	0				no	score
+972	TMEM125	Transmembrane protein 125	Q96AQ2	0.759	yes	0	0	1	no	3	0				no	score
+973	FRMPD1	FERM and PDZ domain-containing protein 1	Q5SYB0	0.759	yes	0.3			no	27	0				no	score
+974	PUS10	tRNA pseudouridine synthase Pus10	Q3MIT2	0.759	yes	3.2			no	30	0				no	score
+975	TTC31	Tetratricopeptide repeat protein 31	Q49AM3	0.759	yes	6.3			no	18	0				no	score
+976	MRM1	rRNA methyltransferase 1, mitochondrial	Q6IN84	0.758	yes	1.4	9.8	0.22	yes	43	0				no	score + ratio
+977	NDUFA6	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 6	P56556	0.758	yes	1	7.7	0.23	yes	72	0				no	score + ratio
+978	GATA6	Transcription factor GATA-6	Q92908	0.758	yes	0.4	4.7	0.25	yes	417	0				no	score + ratio
+979	ME3	NADP-dependent malic enzyme, mitochondrial	Q16798	0.758	yes	0.6	5.4	0.25	yes	27	0				no	score + ratio
+980	CGREF1	Cell growth regulator with EF hand domain protein 1	Q99674	0.758	yes	0.6	4	0.32	yes	18	0				no	score + ratio
+981	DNM3	Dynamin-3	Q9UQ16	0.758	yes	0.1	1.4	0.46	yes	93	0				no	score + ratio
+982	CCDC144A	Coiled-coil domain-containing protein 144A	A2RUR9	0.758	yes	0.7	2.2	0.52	no	11	0				no	score
+983	CPT1C	Palmitoyl thioesterase CPT1C	Q8TCG5	0.758	yes	0	0	1	no	47	0				no	score
+984	ZNF490	Zinc finger protein 490	Q9ULM2	0.758	yes	1.1			no	18	0				no	score
+985	PRRX2	Paired mesoderm homeobox protein 2	Q99811	0.757	yes	0	0.7	0.59	no	58	0				no	score
+986	LRRC75A	Leucine-rich repeat-containing protein 75A	Q8NAA5	0.757	yes	2.4	4.2	0.65	no	8	0				no	score
+987	ANG	Angiogenin	P03950	0.757	yes	1.3	2.2	0.71	no	242	0				no	score
+988	SLC15A2	Solute carrier family 15 member 2	Q16348	0.757	yes	0.1	0.4	0.81	no	53	0				no	score
+989	CLDN7	Claudin-7	O95471	0.757	yes	0.3	0.4	0.92	no	228	0				no	score
+990	DNAAF2	Protein kintoun	Q9NVR5	0.757	yes	5.4			no	41	0				no	score
+991	GK5	Glycerol kinase 5	Q6ZS86	0.757	yes	3.2			no	13	0				no	score
+992	GSTM4	Glutathione S-transferase Mu 4	Q03013	0.756	yes	3.4	12.5	0.32	yes	57	0				no	score + ratio
+993	MACROD1	ADP-ribose glycohydrolase MACROD1	Q9BQ69	0.756	yes	4.2	14.3	0.34	yes	67	0				no	score + ratio
+994	HS3ST3B1	Heparan sulfate glucosamine 3-O-sulfotransferase 3B1	Q9Y662	0.756	yes	0	0.9	0.52	no	27	0				no	score
+995	GFAP	Glial fibrillary acidic protein	P14136	0.756	yes	1.3	3.2	0.55	no	1091	0				no	score
+996	SYT12	Synaptotagmin-12	Q8IV01	0.756	yes	0	0.8	0.57	no	19	0				no	score
+997	ATAT1	Alpha-tubulin N-acetyltransferase 1	Q5SQI0	0.756	yes	0.3	1.2	0.59	no	62	0				no	score
+998	TRIM68	E3 ubiquitin-protein ligase TRIM68	Q6AZZ1	0.756	yes	4	7.4	0.59	no	38	0				no	score
+999	GAL3ST4	Galactose-3-O-sulfotransferase 4	Q96RP7	0.756	yes	0.2	0.8	0.65	no	17	0				no	score
+1000	MLXIPL	Carbohydrate-responsive element-binding protein	Q9NP71	0.756	yes	0	0.5	0.68	no	229	0				no	score
+1001	ZNF287	Zinc finger protein 287	Q9HBT7	0.756	yes	0.9	1.8	0.68	no	14	0				no	score
+1002	KLHL35	Kelch-like protein 35	Q6PF15	0.756	yes	0	0.4	0.71	no	12	0				no	score
+1003	SLC1A3	Excitatory amino acid transporter 1	P43003	0.756	yes	0.1	0.5	0.71	no	281	0				no	score
+1004	PDK3	[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 3, mitoc	Q15120	0.756	yes	2.7	2.5	1.04	no	96	0				no	score
+1005	PYCR3	Pyrroline-5-carboxylate reductase 3	Q53H96	0.756	yes	2.1			no	87	0				no	score
+1006	RADX	RPA-related protein RADX	Q6NSI4	0.755	yes	0.3	2.2	0.4	yes	62	0				no	score + ratio
+1007	ARSI	Arylsulfatase I	Q5FYB1	0.755	yes	0	1.4	0.42	yes	14	0				no	score + ratio
+1008	CDH1	Cadherin-1	P12830	0.755	yes	0.3	2	0.44	yes	2234	0				no	score + ratio
+1009	POPDC3	Popeye domain-containing protein 3	Q9HBV1	0.755	yes	0.1	1.2	0.5	no	31	0				no	score
+1010	NFATC2	Nuclear factor of activated T-cells, cytoplasmic 2	Q13469	0.755	yes	0.2	0.8	0.65	no	449	0				no	score
+1011	GLS2	Glutaminase liver isoform, mitochondrial	Q9UI32	0.755	yes	0	0.4	0.71	no	90	0				no	score
+1012	PPP1R14A	Protein phosphatase 1 regulatory subunit 14A	Q96A00	0.755	yes	0	0.4	0.71	no	94	0				no	score
+1013	NCF2	Neutrophil cytosol factor 2	P19878	0.755	yes	0	0.2	0.81	no	211	0				no	score
+1014	TSPOAP1	Peripheral-type benzodiazepine receptor-associated protein 1	O95153	0.755	yes	0	0.2	0.81	no	29	0				no	score
+1015	USP27X	Ubiquitin carboxyl-terminal hydrolase 27	A6NNY8	0.755	yes	1.5	2.1	0.81	no	35	0				no	score
+1016	CDH3	Cadherin-3	P22223	0.755	yes	0.1	0.2	0.92	no	152	0				no	score
+1017	BATF	Basic leucine zipper transcriptional factor ATF-like	Q16520	0.755	yes	0	0	1	no	111	0				no	score
+1018	CCDC134	Coiled-coil domain-containing protein 134	Q9H6E4	0.755	yes	4.2			no	45	0				no	score
+1019	CCDC171	Coiled-coil domain-containing protein 171	Q6TFL3	0.755	yes	0.5			no	14	0				no	score
+1020	MASP2	Mannan-binding lectin serine protease 2	O00187	0.755	yes	0.2			no	321	0				no	score
+1021	VSIR	V-type immunoglobulin domain-containing suppressor of T-cell activatio	Q9H7M9	0.754	yes	0.4	2	0.48	no	198	0				no	score
+1022	PLPPR3	Phospholipid phosphatase-related protein type 3	Q6T4P5	0.754	yes	0	0.8	0.57	no	15	0				no	score
+1023	TMEM220	Transmembrane protein 220	Q6QAJ8	0.754	yes	0.3	1.3	0.57	no	8	0				no	score
+1024	CYP2U1	Cytochrome P450 2U1	Q7Z449	0.754	yes	1.5	2.4	0.74	no	52	0				no	score
+1025	CEACAM1	Cell adhesion molecule CEACAM1	P13688	0.754	yes	0.4	0.8	0.77	no	280	0				no	score
+1026	KDM8	Bifunctional peptidase and arginyl-hydroxylase JMJD5	Q8N371	0.754	yes	1.8			no	60	0				no	score
+1027	HOOK2	Protein Hook homolog 2	Q96ED9	0.753	yes	5.2	16.4	0.35	yes	64	0				no	score + ratio
+1028	BDKRB1	B1 bradykinin receptor	P46663	0.753	yes	0	1.3	0.44	yes	114	0				no	score + ratio
+1029	GMDS	GDP-mannose 4,6 dehydratase	O60547	0.753	yes	6.7	15	0.48	no	73	0				no	score
+1030	CD200	OX-2 membrane glycoprotein	P41217	0.753	yes	0	0.8	0.57	no	154	0				no	score
+1031	MILR1	Allergin-1	Q7Z6M3	0.753	yes	0.4	1.5	0.57	no	12	0				no	score
+1032	TRIM29	Tripartite motif-containing protein 29	Q14134	0.753	yes	0	0.4	0.74	no	173	0				no	score
+1033	HBA1	Hemoglobin subunit alpha	P69905	0.753	yes	0	0.2	0.81	no	687	0				no	score
+1034	WDFY2	WD repeat and FYVE domain-containing protein 2	Q96P53	0.753	yes	2.7	3.4	0.84	no	32	0				no	score
+1035	CYP39A1	24-hydroxycholesterol 7-alpha-hydroxylase	Q9NYL5	0.753	yes	0	0.1	0.92	no	31	0				no	score
+1036	ANO1	Anoctamin-1	Q5XXA6	0.753	yes	0	0	0.96	no	505	0				no	score
+1037	GRHL2	Grainyhead-like protein 2 homolog	Q6ISB3	0.753	yes	0	0	1	no	150	0				no	score
+1038	FAM118A	Protein FAM118A	Q9NWS6	0.752	yes	6	13.7	0.48	no	0	0				no	score
+1039	C11orf91	Uncharacterized protein C11orf91	Q3C1V1	0.752	yes	0	0.6	0.62	no	2	0				no	score
+1040	GDPD3	Lysophospholipase D GDPD3	Q7L5L3	0.752	yes	0.6	1.2	0.74	no	20	0				no	score
+1041	ACTR5	Actin-related protein 5	Q9H9F9	0.752	yes	5.2			no	53	0				no	score
+1042	VAMP5	Vesicle-associated membrane protein 5	O95183	0.751	yes	1.3	17.2	0.12	yes	27	0				no	score + ratio
+1043	PTDSS1	Phosphatidylserine synthase 1	P48651	0.751	yes	3.8	7.7	0.55	no	98	0				no	score
+1044	DLG2	Disks large homolog 2	Q15700	0.751	yes	0.2	0.7	0.71	no	111	0				no	score
+1045	FERMT3	Fermitin family homolog 3	Q86UX7	0.751	yes	0	0.3	0.77	no	253	0				no	score
+1046	DENND2C	DENN domain-containing protein 2C	Q68D51	0.751	yes	0	0.1	0.92	no	18	0				no	score
+1047	RAB39B	Ras-related protein Rab-39B	Q96DA2	0.751	yes	0	0	0.96	no	78	0				no	score
+1048	CBLC	E3 ubiquitin-protein ligase CBL-C	Q9ULV8	0.751	yes	0	0	1	no	51	0				no	score
+1049	TNS4	Tensin-4	Q8IZW8	0.751	yes	0	0	1	no	79	0				no	score
+1050	IKZF5	Zinc finger protein Pegasus	Q9H5V7	0.751	yes	3.8			no	26	0				no	score
+1051	ITGB7	Integrin beta-7	P26010	0.75	yes	0.1	1.1	0.52	no	111	0				no	score
+1052	CNIH2	Protein cornichon homolog 2	Q6PI25	0.75	yes	0.1	0.8	0.62	no	22	0				no	score
+1053	P2RY1	P2Y purinoceptor 1	P47900	0.75	yes	0	0.2	0.81	no	389	0				no	score
+1054	FAHD2B	Oxaloacetate tautomerase FAHD2B, mitochondrial	Q6P2I3	0.75	yes	3.6	3.8	0.96	no	10	0				no	score
+1055	LAMC2	Laminin subunit gamma-2	Q13753	0.749	yes	0.6	24.8	0.06	yes	346	0				no	score + ratio
+1056	GJA1	Gap junction alpha-1 protein	P17302	0.749	yes	0.3	16.4	0.07	yes	1128	0				no	score + ratio
+1057	CPED1	Cadherin-like and PC-esterase domain-containing protein 1	A4D0V7	0.749	yes	0.1	1.8	0.39	yes	22	0				no	score + ratio
+1058	PDK4	[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 4, mitoc	Q16654	0.749	yes	0	1.6	0.39	yes	205	0				no	score + ratio
+1059	DENND2A	DENN domain-containing protein 2A	Q9ULE3	0.749	yes	0.1	1.7	0.4	yes	14	0				no	score + ratio
+1060	PTPRB	Receptor-type tyrosine-protein phosphatase beta	P23467	0.749	yes	0.1	1.4	0.46	yes	80	0				no	score + ratio
+1061	RASA4	Ras GTPase-activating protein 4	O43374	0.749	yes	1.3	3.6	0.5	no	28	0				no	score
+1062	ENPP2	Autotaxin	Q13822	0.749	yes	0	0.8	0.55	no	207	0				no	score
+1063	NAP1L3	Nucleosome assembly protein 1-like 3	Q99457	0.749	yes	0	0.8	0.55	no	28	0				no	score
+1064	SIRT2	NAD-dependent protein deacetylase sirtuin-2	Q8IXJ6	0.749	yes	6.3	11.3	0.59	no	590	0				no	score
+1065	BATF2	Basic leucine zipper transcriptional factor ATF-like 2	Q8N1L9	0.749	yes	0.1	0.6	0.68	no	64	0				no	score
+1066	PCDHB8	Protocadherin beta-8	Q9UN66	0.749	yes	0	0.5	0.68	no	15	0				no	score
+1067	GPAM	Glycerol-3-phosphate acyltransferase 1, mitochondrial	Q9HCL2	0.749	yes	4	5.7	0.74	no	52	0				no	score
+1068	LYL1	Protein lyl-1	P12980	0.749	yes	0	0.3	0.77	no	52	0				no	score
+1069	GABRA3	Gamma-aminobutyric acid receptor subunit alpha-3	P34903	0.749	yes	0	0.1	0.88	no	93	0				no	score
+1070	TMOD2	Tropomodulin-2	Q9NZR1	0.749	yes	0.4	0.4	1.04	no	55	0				no	score
+1071	PER2	Period circadian protein homolog 2	O15055	0.749	yes	2.4	2.1	1.09	no	452	0				no	score
+1072	NRDE2	Nuclear exosome regulator NRDE2	Q9H7Z3	0.749	yes	1.2			no	38	0				no	score
+1073	INA	Alpha-internexin	Q16352	0.748	yes	0	0.8	0.55	no	105	0				no	score
+1074	TAF4B	Transcription initiation factor TFIID subunit 4B	Q92750	0.748	yes	2	3.8	0.62	no	56	0				no	score
+1075	HEXD	Hexosaminidase D	Q8WVB3	0.748	yes	3	4.4	0.74	no	14	0				no	score
+1076	XDH	Xanthine dehydrogenase/oxidase	P47989	0.748	yes	0	0.1	0.88	no	168	0				no	score
+1077	HSH2D	Hematopoietic SH2 domain-containing protein	Q96JZ2	0.748	yes	0.1	0.1	0.96	no	50	0				no	score
+1078	ILDR1	Immunoglobulin-like domain-containing receptor 1	Q86SU0	0.748	yes	0	0	1	no	29	0				no	score
+1079	RGS2	Regulator of G protein signaling 2	P41220	0.747	yes	2.7	7.7	0.42	yes	169	0				no	score + ratio
+1080	NLRP1	NACHT, LRR and PYD domains-containing protein 1	Q9C000	0.747	yes	0.4	1.7	0.52	no	426	0				no	score
+1081	FBLN2	Fibulin-2	P98095	0.747	yes	0	0.2	0.81	no	64	0				no	score
+1082	C3orf18	Uncharacterized protein C3orf18	Q9UK00	0.747	yes	0.7	0.9	0.88	no	10	0				no	score
+1083	ZHX1-C8orf76	Zinc fingers and homeoboxes protein 1, isoform 2	Q96EF9	0.747	yes	2			no	6	0				no	score
+1084	MERTK	Tyrosine-protein kinase Mer	Q12866	0.746	yes	0.3	2.1	0.42	yes	452	0				no	score + ratio
+1085	HSD11B1L	Hydroxysteroid 11-beta-dehydrogenase 1-like protein	Q7Z5J1	0.746	yes	2.4	5.2	0.55	no	14	0				no	score
+1086	CBX7	Chromobox protein homolog 7	O95931	0.746	yes	2.8	4.9	0.65	no	134	0				no	score
+1087	FCHO1	F-BAR domain only protein 1	O14526	0.746	yes	0.3	0.8	0.71	no	52	0				no	score
+1088	MT1G	Metallothionein-1G	P13640	0.746	yes	0	0.3	0.77	no	65	0				no	score
+1089	BARX2	Homeobox protein BarH-like 2	Q9UMQ3	0.746	yes	0	0.2	0.84	no	30	0				no	score
+1090	LAMP3	Lysosome-associated membrane glycoprotein 3	Q9UQV4	0.746	yes	0.2	0.4	0.84	no	122	0				no	score
+1091	FBXL22	F-box and leucine-rich protein 22	Q6P050	0.746	yes	0.2			no	15	0				no	score
+1092	LIN7C	Protein lin-7 homolog C	Q9NUP9	0.746	yes	6			no	103	0				no	score
+1093	ERICH5	Glutamate-rich protein 5	Q6P6B1	0.745	yes	0	1.4	0.42	yes	14	0				no	score + ratio
+1094	TRPV4	Transient receptor potential cation channel subfamily V member 4	Q9HBA0	0.745	yes	0	1.3	0.44	yes	708	0				no	score + ratio
+1095	FUCA1	Tissue alpha-L-fucosidase	P04066	0.745	yes	4.9	11.9	0.46	yes	109	0				no	score + ratio
+1096	GABBR1	Gamma-aminobutyric acid type B receptor subunit 1	Q9UBS5	0.745	yes	0.2	1.6	0.46	yes	154	0				no	score + ratio
+1097	PAOX	Peroxisomal N(1)-acetyl-spermine/spermidine oxidase	Q6QHF9	0.745	yes	0.2	1.6	0.46	yes	17	0				no	score + ratio
+1098	SLC13A3	Na(+)/dicarboxylate cotransporter 3	Q8WWT9	0.745	yes	0.1	1.4	0.46	yes	40	0				no	score + ratio
+1099	GM2A	Ganglioside GM2 activator	P17900	0.745	yes	6.3	14.3	0.48	no	74	0				no	score
+1100	CCL26	C-C motif chemokine 26	Q9Y258	0.745	yes	0	0.6	0.62	no	282	0				no	score
+1101	ARL14	ADP-ribosylation factor-like protein 14	Q8N4G2	0.745	yes	0	0.5	0.65	no	19	0				no	score
+1102	ZNF774	Zinc finger protein 774	Q6NX45	0.745	yes	1.5			no	15	0				no	score
+1103	ARAP2	Arf-GAP with Rho-GAP domain, ANK repeat and PH domain-containing prote	Q8WZ64	0.744	yes	0.9	2.5	0.55	no	41	0				no	score
+1104	COL16A1	Collagen alpha-1(XVI) chain	Q07092	0.744	yes	0.2	1.2	0.55	no	50	0				no	score
+1105	APOC2	Apolipoprotein C-II	P02655	0.744	yes	0	0.5	0.65	no	148	0				no	score
+1106	MAGEA12	Melanoma-associated antigen 12	P43365	0.744	yes	0	0.4	0.71	no	43	0				no	score
+1107	RBP7	Retinoid-binding protein 7	Q96R05	0.744	yes	0	0.4	0.71	no	19	0				no	score
+1108	INPP5F	Phosphatidylinositide 4-phosphatase SAC2	Q9Y2H2	0.744	yes	4.4	6.3	0.74	no	53	0				no	score
+1109	IL23A	Interleukin-23 subunit alpha	Q9NPF7	0.744	yes	0.3	0.7	0.77	no	556	0				no	score
+1110	LIPE	Hormone-sensitive lipase	Q05469	0.744	yes	2.4	2.2	1.04	no	116	0				no	score
+1111	MT1E	Metallothionein-1E	P04732	0.743	yes	0.8	14.3	0.12	yes	54	0				no	score + ratio
+1112	ALPK1	Alpha-protein kinase 1	Q96QP1	0.743	yes	1.6	3.6	0.57	no	61	0				no	score
+1113	CYP2R1	Vitamin D 25-hydroxylase	Q6VVX0	0.743	yes	2.4	4	0.68	no	230	0				no	score
+1114	C1orf54	Uncharacterized protein C1orf54	Q8WWF1	0.743	yes	1.5	2.4	0.74	no	11	0				no	score
+1115	SOCS1	Suppressor of cytokine signaling 1	O15524	0.743	yes	0.5	1	0.74	no	1006	0				no	score
+1116	SLC2A12	Solute carrier family 2, facilitated glucose transporter member 12	Q8TD20	0.743	yes	0.1	0.4	0.77	no	53	0				no	score
+1117	ZNF699	Zinc finger protein 699	Q32M78	0.743	yes	1.1	1.3	0.92	no	15	0				no	score
+1118	OAS1	2'-5'-oligoadenylate synthase 1	P00973	0.742	yes	1.2	7.4	0.26	yes	272	0				no	score + ratio
+1119	APOBEC3D	DNA dC->dU-editing enzyme APOBEC-3D	Q96AK3	0.742	yes	0.2	2.2	0.37	yes	64	0				no	score + ratio
+1120	ADAMTS12	A disintegrin and metalloproteinase with thrombospondin motifs 12	P58397	0.742	yes	0	1.4	0.42	yes	68	0				no	score + ratio
+1121	PCDHGB5	Protocadherin gamma-B5	Q9Y5G0	0.742	yes	0	1.2	0.46	yes	17	0				no	score + ratio
+1122	IFT46	Intraflagellar transport protein 46 homolog	Q9NQC8	0.742	yes	6.3	11.9	0.57	no	33	0				no	score
+1123	SPRY1	Protein sprouty homolog 1	O43609	0.742	yes	1.5	2.8	0.65	no	149	0				no	score
+1124	GALNT15	Polypeptide N-acetylgalactosaminyltransferase 15	Q8N3T1	0.742	yes	0.8	1.5	0.74	no	17	0				no	score
+1125	ZBTB48	Zinc finger and BTB domain-containing protein 48	P10074	0.742	yes	6	8.5	0.74	no	46	0				no	score
+1126	AMIGO1	Amphoterin-induced protein 1	Q86WK6	0.742	yes	0.6	1	0.81	no	22	0				no	score
+1127	ATP6V1B1	V-type proton ATPase subunit B, kidney isoform	P15313	0.742	yes	0	0.2	0.81	no	152	0				no	score
+1128	HLA-DPA1	HLA class II histocompatibility antigen, DP alpha 1 chain	P20036	0.742	yes	0	0.1	0.92	no	179	0				no	score
+1129	ZNF223	Zinc finger protein 223	Q9UK11	0.742	yes	1.7	1.5	1.09	no	13	0				no	score
+1130	C17orf113	Uncharacterized protein C17orf113	A0A1B0GUU1	0.742	yes	0.1			no	0	0				no	score
+1131	KLHDC1	Kelch domain-containing protein 1	Q8N7A1	0.742	yes	0			no	13	0				no	score
+1132	NOMO1	BOS complex subunit NOMO1	Q15155	0.741	yes	0	5.4	0.16	yes	74	0				no	score + ratio
+1133	PCOLCE	Procollagen C-endopeptidase enhancer 1	Q15113	0.741	yes	0.3	2.1	0.42	yes	69	0				no	score + ratio
+1134	SIGIRR	Single Ig IL-1-related receptor	Q6IA17	0.741	yes	3.6	8.9	0.46	yes	90	0				no	score + ratio
+1135	BANK1	B-cell scaffold protein with ankyrin repeats	Q8NDB2	0.741	yes	0	0.9	0.52	no	84	0				no	score
+1136	SLC45A3	Solute carrier family 45 member 3	Q96JT2	0.741	yes	2	4.7	0.52	no	47	0				no	score
+1137	NID2	Nidogen-2	Q14112	0.741	yes	0	0.8	0.55	no	92	0				no	score
+1138	ANKRD46	Ankyrin repeat domain-containing protein 46	Q86W74	0.741	yes	4.9	8.5	0.62	no	26	0				no	score
+1139	CXCL16	C-X-C motif chemokine 16	Q9H2A7	0.741	yes	1.6	3	0.65	no	380	0				no	score
+1140	HSPA6	Heat shock 70 kDa protein 6	P17066	0.741	yes	0	0.4	0.71	no	276	0				no	score
+1141	OPRL1	Nociceptin receptor	P41146	0.741	yes	0	0.4	0.74	no	261	0				no	score
+1142	FMN1	Formin-1	Q68DA7	0.741	yes	0.6	0.9	0.84	no	35	0				no	score
+1143	IL1A	Interleukin-1 alpha	P01583	0.741	yes	0	0	0.96	no	1287	0				no	score
+1144	CXCL2	C-X-C motif chemokine 2	P19875	0.74	yes	0.2	3.8	0.25	yes	242	0				no	score + ratio
+1145	TUBB2B	Tubulin beta-2B chain	Q9BVA1	0.74	yes	1	7	0.25	yes	189	0				no	score + ratio
+1146	ISL1	Insulin gene enhancer protein ISL-1	P61371	0.74	yes	0	0.8	0.55	no	130	0				no	score
+1147	TBC1D30	TBC1 domain family member 30	Q9Y2I9	0.74	yes	0.2	0.6	0.74	no	25	0				no	score
+1148	PCDH18	Protocadherin-18	Q9HCL0	0.74	yes	0	0.3	0.77	no	31	0				no	score
+1149	ZBP1	Z-DNA-binding protein 1	Q9H171	0.74	yes	1.8	2	0.96	no	73	0				no	score
+1150	MIB2	E3 ubiquitin-protein ligase MIB2	Q96AX9	0.74	yes	2.4	2.2	1.04	no	74	0				no	score
+1151	METTL14	N(6)-adenosine-methyltransferase non-catalytic subunit METTL14	Q9HCE5	0.74	yes	6.7			no	362	0				no	score
+1152	BFSP1	Filensin	Q12934	0.739	yes	0.7	3.8	0.35	yes	30	0				no	score + ratio
+1153	ADGRB2	Adhesion G protein-coupled receptor B2	O60241	0.739	yes	1.1	4	0.42	yes	34	0				no	score + ratio
+1154	BGN	Biglycan	P21810	0.739	yes	0	1.3	0.44	yes	470	0				no	score + ratio
+1155	CALHM6	Calcium homeostasis modulator protein 6	Q5R3K3	0.739	yes	0	0.9	0.52	no	14	0				no	score
+1156	TSPAN5	Tetraspanin-5	P62079	0.739	yes	1.8	4.4	0.52	no	34	0				no	score
+1157	NPTX1	Neuronal pentraxin-1	Q15818	0.739	yes	0	0.6	0.62	no	48	0				no	score
+1158	RADIL	Ras-associating and dilute domain-containing protein	Q96JH8	0.739	yes	0	0.6	0.62	no	50	0				no	score
+1159	MINDY4	Probable ubiquitin carboxyl-terminal hydrolase MINDY-4	Q4G0A6	0.739	yes	1.8	3.2	0.68	no	16	0				no	score
+1160	VILL	Villin-like protein	O15195	0.739	yes	0.3	0.9	0.68	no	14	0				no	score
+1161	NFKBID	NF-kappa-B inhibitor delta	Q8NI38	0.739	yes	2	3.2	0.71	no	18	0				no	score
+1162	TCP11L2	T-complex protein 11-like protein 2	Q8N4U5	0.739	yes	2.4	3.6	0.74	no	17	0				no	score
+1163	GNAO1	Guanine nucleotide-binding protein G(o) subunit alpha	P09471	0.739	yes	0	0.3	0.77	no	229	0				no	score
+1164	HMCN1	Hemicentin-1	Q96RW7	0.739	yes	0	0.3	0.77	no	60	0				no	score
+1165	TOX2	TOX high mobility group box family member 2	Q96NM4	0.739	yes	0.6	1.1	0.77	no	30	0				no	score
+1166	FBP1	Fructose-1,6-bisphosphatase 1	P09467	0.739	yes	0	0	1	no	174	0				no	score
+1167	ACOX3	Peroxisomal acyl-coenzyme A oxidase 3	O15254	0.739	yes	4.7			no	35	0				no	score
+1168	PNMA8A	Paraneoplastic antigen-like protein 8A	Q86V59	0.738	yes	0.1	3.4	0.25	yes	30	0				no	score + ratio
+1169	OASL	2'-5'-oligoadenylate synthase-like protein	Q15646	0.738	yes	0.3	1.2	0.59	no	88	0				no	score
+1170	SAMD12	Sterile alpha motif domain-containing protein 12	Q8N8I0	0.738	yes	0.6	1.3	0.71	no	31	0				no	score
+1171	RTBDN	Retbindin	Q9BSG5	0.738	yes	0	0.2	0.81	no	17	0				no	score
+1172	FAM83F	Protein FAM83F	Q8NEG4	0.738	yes	0	0	1	no	0	0				no	score
+1173	HTR7	5-hydroxytryptamine receptor 7	P34969	0.738	yes	0	0	1	no	75	0				no	score
+1174	TUBE1	Tubulin epsilon chain	Q9UJT0	0.738	yes	3	3	1	no	30	0				no	score
+1175	ELMOD2	ELMO domain-containing protein 2	Q8IZ81	0.738	yes	7.4			no	35	0				no	score
+1176	SAMD15	Sterile alpha motif domain-containing protein 15	Q9P1V8	0.738	yes	0.5			no	6	0				no	score
+1177	INO80C	INO80 complex subunit C	Q6PI98	0.737	yes	8.5	28.3	0.32	yes	40	0				no	score + ratio
+1178	SIAE	Sialate O-acetylesterase	Q9HAT2	0.737	yes	3.8	11.3	0.39	yes	37	0				no	score + ratio
+1179	SNPH	Syntaphilin	O15079	0.737	yes	0.4	2.2	0.44	yes	37	0				no	score + ratio
+1180	TPPP3	Tubulin polymerization-promoting protein family member 3	Q9BW30	0.737	yes	0.1	1.5	0.44	yes	30	0				no	score + ratio
+1181	ZHX3	Zinc fingers and homeoboxes protein 3	Q9H4I2	0.737	yes	4.4	10.8	0.46	yes	59	0				no	score + ratio
+1182	NACAD	NAC-alpha domain-containing protein 1	O15069	0.737	yes	0	0.6	0.62	no	18	0				no	score
+1183	KMT5C	Histone-lysine N-methyltransferase KMT5C	Q86Y97	0.737	yes	2.7	3.6	0.81	no	62	0				no	score
+1184	TRMT44	Probable tRNA (uracil-O(2)-)-methyltransferase	Q8IYL2	0.737	yes	4.2			no	23	0				no	score
+1185	CFAP251	Cilia- and flagella-associated protein 251	Q8TBY9	0.736	yes	0.3	1	0.65	no	37	0				no	score
+1186	NOTCH2NLB	Notch homolog 2 N-terminal-like protein B	P0DPK3	0.736	yes	0.7	1.6	0.65	no	6	0				no	score
+1187	RASA4B	Ras GTPase-activating protein 4B	C9J798	0.736	yes	0.5	1.3	0.65	no	9	0				no	score
+1188	TMEM53	Transmembrane protein 53	Q6P2H8	0.736	yes	4.4	7.4	0.65	no	15	0				no	score
+1189	NEMP2	Nuclear envelope integral membrane protein 2	A6NFY4	0.736	yes	2.4	3.6	0.74	no	9	0				no	score
+1190	OAS2	2'-5'-oligoadenylate synthase 2	P29728	0.736	yes	0.4	0.8	0.81	no	94	0				no	score
+1191	ZNF804A	Zinc finger protein 804A	Q7Z570	0.736	yes	0	0.2	0.81	no	173	0				no	score
+1192	ARHGAP25	Rho GTPase-activating protein 25	P42331	0.736	yes	0	0.1	0.88	no	28	0				no	score
+1193	OAZ3	Ornithine decarboxylase antizyme 3	Q9UMX2	0.736	yes	1.3	1.6	0.88	no	25	0				no	score
+1194	JMY	Junction-mediating and -regulatory protein	Q8N9B5	0.736	yes	2.7	2.2	1.14	no	58	0				no	score
+1195	MKS1	Tectonic-like complex member MKS1	Q9NXB0	0.736	yes	6.3			no	56	0				no	score
+1196	COL5A2	Collagen alpha-2(V) chain	P05997	0.735	yes	0.7	2.7	0.46	yes	84	0				no	score + ratio
+1197	LSM6	U6 snRNA-associated Sm-like protein LSm6	P62312	0.735	yes	6.7	15.7	0.46	yes	71	0				no	score + ratio
+1198	CES3	Carboxylesterase 3	Q6UWW8	0.735	yes	0.7	2.4	0.5	no	25	0				no	score
+1199	FBXO2	F-box only protein 2	Q9UK22	0.735	yes	0.4	1.7	0.52	no	92	0				no	score
+1200	CHIC2	Cysteine-rich hydrophobic domain-containing protein 2	Q9UKJ5	0.735	yes	7	13.1	0.57	no	31	0				no	score
+1201	GNG7	Guanine nucleotide-binding protein G(I)/G(S)/G(O) subunit gamma-7	O60262	0.735	yes	0.1	0.8	0.59	no	53	0				no	score
+1202	FBXO32	F-box only protein 32	Q969P5	0.735	yes	0.8	1.7	0.68	no	204	0				no	score
+1203	ACSL5	Long-chain-fatty-acid--CoA ligase 5	Q9ULC5	0.735	yes	0.5	1.1	0.71	no	91	0				no	score
+1204	GRHL3	Grainyhead-like protein 3 homolog	Q8TE85	0.735	yes	0	0	0.96	no	82	0				no	score
+1205	GPATCH1	G patch domain-containing protein 1	Q9BRR8	0.735	yes	4.9			no	67	0				no	score
+1206	KLRC1	NKG2-A/NKG2-B type II integral membrane protein	P26715	0.735	yes	0			no	369	0				no	score
+1207	ZNF225	Zinc finger protein 225	Q9UK10	0.735	yes	2.7			no	17	0				no	score
+1208	SEMA3A	Semaphorin-3A	Q14563	0.734	yes	1	4	0.4	yes	309	0				no	score + ratio
+1209	LBX2	Transcription factor LBX2	Q6XYB7	0.734	yes	1.3	4.2	0.44	yes	18	0				no	score + ratio
+1210	LUM	Lumican	P51884	0.734	yes	0	1.1	0.48	no	332	0				no	score
+1211	FLVCR2	Choline/ethanolamine transporter FLVCR2	Q9UPI3	0.734	yes	0.3	1.3	0.57	no	35	0				no	score
+1212	C16orf87	UPF0547 protein C16orf87	Q6PH81	0.734	yes	3.6	4.7	0.81	no	0	0				no	score
+1213	ZBTB39	Zinc finger and BTB domain-containing protein 39	O15060	0.734	yes	3.4			no	19	0				no	score
+1214	DZIP1	Cilium assembly protein DZIP1	Q86YF9	0.733	yes	0.3	3	0.32	yes	47	0				no	score + ratio
+1215	SLC16A5	Monocarboxylate transporter 6	O15375	0.733	yes	0.6	3.6	0.35	yes	19	0				no	score + ratio
+1216	CBFA2T3	Transcriptional corepressor CBFA2T3	O75081	0.733	yes	0	0.2	0.84	no	108	0				no	score
+1217	SLITRK6	SLIT and NTRK-like protein 6	Q9H5Y7	0.733	yes	0	0.1	0.92	no	31	0				no	score
+1218	CENPS	Centromere protein S	Q8N2Z9	0.733	yes	7.4			no	39	0				no	score
+1219	CPEB3	Cytoplasmic polyadenylation element-binding protein 3	Q8NE35	0.733	yes	0.3			no	78	0				no	score
+1220	PBX4	Pre-B-cell leukemia transcription factor 4	Q9BYU1	0.733	yes	0			no	39	0				no	score
+1221	USP30	Ubiquitin carboxyl-terminal hydrolase 30	Q70CQ3	0.733	yes	4.7			no	107	0				no	score
+1222	DLC1	Rho GTPase-activating protein 7	Q96QB1	0.732	yes	0.4	10.8	0.12	yes	280	0				no	score + ratio
+1223	SUGCT	Succinyl-CoA:glutarate CoA-transferase	Q9HAC7	0.732	yes	0.4	2.7	0.39	yes	32	0				no	score + ratio
+1224	ACTR3B	Actin-related protein 3B	Q9P1U1	0.732	yes	5.2	10.8	0.52	no	42	0				no	score
+1225	AEBP1	Adipocyte enhancer-binding protein 1	Q8IUX7	0.732	yes	0.1	0.9	0.57	no	101	0				no	score
+1226	BPHL	Serine hydrolase BPHL	Q86WA6	0.732	yes	4.7	8.9	0.57	no	47	0				no	score
+1227	RAB39A	Ras-related protein Rab-39A	Q14964	0.732	yes	0	0.8	0.57	no	65	0				no	score
+1228	DNAJB5	DnaJ homolog subfamily B member 5	O75953	0.732	yes	2.5	4.9	0.59	no	36	0				no	score
+1229	MAGEA2	Melanoma-associated antigen 2	P43356	0.732	yes	0	0.7	0.59	no	46	0				no	score
+1230	RLN2	Prorelaxin H2	P04090	0.732	yes	0	0.5	0.65	no	205	0				no	score
+1231	TRPV2	Transient receptor potential cation channel subfamily V member 2	Q9Y5S1	0.732	yes	0.2	0.8	0.65	no	186	0				no	score
+1232	MAN1C1	Mannosyl-oligosaccharide 1,2-alpha-mannosidase IC	Q9NR34	0.732	yes	0.2	0.5	0.77	no	36	0				no	score
+1233	PALMD	Palmdelphin	Q9NP74	0.732	yes	0	0.3	0.77	no	30	0				no	score
+1234	DLX5	Homeobox protein DLX-5	P56178	0.732	yes	0	0.2	0.81	no	143	0				no	score
+1235	SIPA1L1	Signal-induced proliferation-associated 1-like protein 1	O43166	0.732	yes	5.2	6.7	0.81	no	101	0				no	score
+1236	ADAT2	tRNA-specific adenosine-34 deaminase catalytic subunit ADAT2	Q7Z6V5	0.732	yes	2.4	3	0.84	no	30	0				no	score
+1237	POU4F1	POU domain, class 4, transcription factor 1	Q01851	0.732	yes	0	0	0.96	no	94	0				no	score
+1238	PTPMT1	Phosphatidylglycerophosphatase and protein-tyrosine phosphatase 1	Q8WUK0	0.732	yes	8.5			no	82	0				no	score
+1239	RICTOR	Rapamycin-insensitive companion of mTOR	Q6R327	0.732	yes	4.7			no	416	0				no	score
+1240	SEMA3D	Semaphorin-3D	O95025	0.731	yes	0	0.3	0.77	no	35	0				no	score
+1241	THAP8	THAP domain-containing protein 8	Q8NA92	0.731	yes	3.2	4.4	0.77	no	18	0				no	score
+1242	MPZL2	Myelin protein zero-like protein 2	O60487	0.731	yes	0.1	0.4	0.81	no	27	0				no	score
+1243	TNFSF15	Tumor necrosis factor ligand superfamily member 15	O95150	0.731	yes	0	0.2	0.81	no	331	0				no	score
+1244	AVIL	Advillin	O75366	0.731	yes	0.1	0.2	0.92	no	24	0				no	score
+1245	SOWAHB	Ankyrin repeat domain-containing protein SOWAHB	A6NEL2	0.731	yes	0	0	0.96	no	15	0				no	score
+1246	LPAR3	Lysophosphatidic acid receptor 3	Q9UBY5	0.731	yes	0	0	1	no	73	0				no	score
+1247	ANAPC10	Anaphase-promoting complex subunit 10	Q9UM13	0.731	yes	6.3			no	87	0				no	score
+1248	ETFBKMT	Electron transfer flavoprotein beta subunit lysine methyltransferase	Q8IXQ9	0.731	yes	1.5			no	18	0				no	score
+1249	MICA	MHC class I polypeptide-related sequence A	Q29983	0.73	yes	1	4.9	0.34	yes	1239	0				no	score + ratio
+1250	SHROOM3	Protein Shroom3	Q8TF72	0.73	yes	1.5	5.7	0.37	yes	100	0				no	score + ratio
+1251	PRELID3A	PRELI domain containing protein 3A	Q96N28	0.73	yes	4.2	10.8	0.44	yes	17	0				no	score + ratio
+1252	SORD	Sorbitol dehydrogenase	Q00796	0.73	yes	3.8	8.1	0.52	no	100	0				no	score
+1253	ZFP90	Zinc finger protein 90 homolog	Q8TF47	0.73	yes	5.2	10.8	0.52	no	30	0				no	score
+1254	LENG9	Leukocyte receptor cluster member 9	Q96B70	0.73	yes	0.5	0.8	0.81	no	14	0				no	score
+1255	TMPRSS3	Transmembrane protease serine 3	P57727	0.73	yes	0	0.2	0.81	no	69	0				no	score
+1256	SYNE4	Nesprin-4	Q8N205	0.73	yes	0	0.1	0.88	no	23	0				no	score
+1257	PTGER4	Prostaglandin E2 receptor EP4 subtype	P35408	0.73	yes	0.4	0.5	0.92	no	474	0				no	score
+1258	REPS2	RalBP1-associated Eps domain-containing protein 2	Q8NFH8	0.73	yes	0.1	0.2	0.92	no	49	0				no	score
+1259	APCDD1	Protein APCDD1	Q8J025	0.73	yes	0	0	0.96	no	25	0				no	score
+1260	C1orf74	UPF0739 protein C1orf74	Q96LT6	0.73	yes	2.2			no	10	0				no	score
+1261	RMC1	Regulator of MON1-CCZ1 complex	Q96DM3	0.73	yes	7.4			no	32	0				no	score
+1262	VIPAS39	Spermatogenesis-defective protein 39 homolog	Q9H9C1	0.73	yes	7.7			no	71	0				no	score
+1263	ZKSCAN4	Zinc finger protein with KRAB and SCAN domains 4	Q969J2	0.73	yes	1.8			no	42	0				no	score
+1264	C1QTNF1	Complement C1q tumor necrosis factor-related protein 1	Q9BXJ1	0.729	yes	0.4	2.8	0.37	yes	82	0				no	score + ratio
+1265	TMEM63A	Mechanosensitive cation channel TMEM63A	O94886	0.729	yes	5.4	13.1	0.46	yes	44	0				no	score + ratio
+1266	RIC1	Guanine nucleotide exchange factor subunit RIC1	Q4ADV7	0.729	yes	5.2	10.8	0.52	no	32	0				no	score
+1267	PDGFRL	Platelet-derived growth factor receptor-like protein	Q15198	0.729	yes	0.5	1.6	0.57	no	23	0				no	score
+1268	MFSD2A	Sodium-dependent lysophosphatidylcholine symporter 1	Q8NA29	0.729	yes	2.8	5.2	0.62	no	77	0				no	score
+1269	RBP1	Retinol-binding protein 1	P09455	0.729	yes	0.4	1.2	0.65	no	93	0				no	score
+1270	XAF1	XIAP-associated factor 1	Q6GPH4	0.729	yes	1.2	2.2	0.68	no	151	0				no	score
+1271	CNTRL	Centriolin	Q7Z7A1	0.729	yes	4.2	5.7	0.77	no	80	0				no	score
+1272	DOCK8	Dedicator of cytokinesis protein 8	Q8NF50	0.729	yes	0	0.3	0.77	no	323	0				no	score
+1273	KLK4	Kallikrein-4	Q9Y5K2	0.729	yes	0.2	0.5	0.81	no	97	0				no	score
+1274	TEX2	Testis-expressed protein 2	Q8IWB9	0.729	yes	6.7	8.1	0.84	no	47	0				no	score
+1275	CCDC163	Transmembrane protein CCDC163	A0A0D9SF12	0.729	yes	0.3			no	3	0				no	score
+1276	CREB3L2	Cyclic AMP-responsive element-binding protein 3-like protein 2	Q70SY1	0.728	yes	5.7	18.9	0.34	yes	66	0				no	score + ratio
+1277	SERPING1	Plasma protease C1 inhibitor	P05155	0.728	yes	0	2	0.34	yes	599	0				no	score + ratio
+1278	KRTAP2-3	Keratin-associated protein 2-3	P0C7H8	0.728	yes	0	1.4	0.42	yes	8	0				no	score + ratio
+1279	PLD1	Phospholipase D1	Q13393	0.728	yes	1.6	4.2	0.5	no	215	0				no	score
+1280	SAMD9	Sterile alpha motif domain-containing protein 9	Q5K651	0.728	yes	1.8	4	0.57	no	155	0				no	score
+1281	CAMKMT	Calmodulin-lysine N-methyltransferase	Q7Z624	0.728	yes	4.9	8.9	0.59	no	25	0				no	score
+1282	GPR157	G protein-coupled receptor 157	Q5UAW9	0.728	yes	2.4	4.4	0.62	no	9	0				no	score
+1283	INCA1	Protein INCA1	Q0VD86	0.728	yes	3.2	4.7	0.74	no	22	0				no	score
+1284	CCDC200	Coiled-coil domain-containing protein 200	A0A1B0GVQ3	0.728	yes	0.9	1.5	0.77	no	3	0				no	score
+1285	RND1	Rho-related GTP-binding protein Rho6	Q92730	0.728	yes	0.2	0.5	0.77	no	66	0				no	score
+1286	HAP1	Huntingtin-associated protein 1	P54257	0.728	yes	0	0.2	0.84	no	57	0				no	score
+1287	NSUN7	Protein NSUN7	Q8NE18	0.728	yes	0	0.2	0.84	no	17	0				no	score
+1288	PITPNM2	Membrane-associated phosphatidylinositol transfer protein 2	Q9BZ72	0.727	yes	2.7	8.1	0.4	yes	25	0				no	score + ratio
+1289	PLSCR4	Phospholipid scramblase 4	Q9NRQ2	0.727	yes	0.5	2	0.5	no	36	0				no	score
+1290	PHYHIP	Phytanoyl-CoA hydroxylase-interacting protein	Q92561	0.727	yes	0	0.6	0.62	no	17	0				no	score
+1291	KRT14	Keratin, type I cytoskeletal 14	P02533	0.727	yes	0	0.5	0.68	no	515	0				no	score
+1292	PHLPP1	PH domain leucine-rich repeat-containing protein phosphatase 1	O60346	0.727	yes	3	4.7	0.71	no	188	0				no	score
+1293	PIGV	GPI alpha-1,6-mannosyltransferase 2	Q9NUD9	0.727	yes	5.2	7.7	0.71	no	24	0				no	score
+1294	STAC3	SH3 and cysteine-rich domain-containing protein 3	Q96MF2	0.727	yes	0.6	1.3	0.71	no	43	0				no	score
+1295	PATL2	Protein PAT1 homolog 2	C9JE40	0.727	yes	0	0.4	0.74	no	20	0				no	score
+1296	PEX1	Peroxisomal ATPase PEX1	O43933	0.727	yes	4.9	6.7	0.77	no	101	0				no	score
+1297	SRGAP3	SLIT-ROBO Rho GTPase-activating protein 3	O43295	0.727	yes	0	0.3	0.77	no	51	0				no	score
+1298	PIK3R3	Phosphatidylinositol 3-kinase regulatory subunit gamma	Q92569	0.727	yes	3.6	4.4	0.84	no	193	0				no	score
+1299	ANKRA2	Ankyrin repeat family A protein 2	Q9H9E1	0.727	yes	4	4.7	0.88	no	26	0				no	score
+1300	CRYBG2	Beta/gamma crystallin domain-containing protein 2	Q8N1P7	0.727	yes	0	0.1	0.88	no	16	0				no	score
+1301	LMBR1L	Protein LMBR1L	Q6UX01	0.727	yes	4	4.7	0.88	no	33	0				no	score
+1302	GPRASP3	G protein-coupled receptor associated sorting protein 3	Q6PI77	0.727	yes	0.6	0.8	0.92	no	15	0				no	score
+1303	ATG4A	Cysteine protease ATG4A	Q8WYN0	0.727	yes	4.7	4	1.14	no	80	0				no	score
+1304	USF3	Basic helix-loop-helix domain-containing protein USF3	Q68DE3	0.727	yes	2.8			no	20	0				no	score
+1305	ACY3	N-acyl-aromatic-L-amino acid amidohydrolase (carboxylate-forming)	Q96HD9	0.726	yes	0	1	0.5	no	23	0				no	score
+1306	IL12A	Interleukin-12 subunit alpha	P29459	0.726	yes	0.1	1	0.55	no	593	0				no	score
+1307	ANXA2R	Annexin-2 receptor	Q3ZCQ2	0.726	yes	1.1	2	0.71	no	15	0				no	score
+1308	IGLV1-51	Immunoglobulin lambda variable 1-51	P01701	0.726	yes	1.1	1.7	0.77	no	13	0				no	score
+1309	ARHGAP30	Rho GTPase-activating protein 30	Q7Z6I6	0.726	yes	0.1	0.4	0.81	no	24	0				no	score
+1310	COL4A6	Collagen alpha-6(IV) chain	Q14031	0.726	yes	0	0.2	0.81	no	86	0				no	score
+1311	GSTO2	Glutathione S-transferase omega-2	Q9H4Y5	0.726	yes	1.3	1.8	0.81	no	103	0				no	score
+1312	BCAS1	Breast carcinoma-amplified sequence 1	O75363	0.726	yes	0	0.1	0.92	no	47	0				no	score
+1313	IL1RN	Interleukin-1 receptor antagonist protein	P18510	0.726	yes	0	0	1	no	3043	0				no	score
+1314	GPATCH3	G patch domain-containing protein 3	Q96I76	0.726	yes	7.4			no	12	0				no	score
+1315	TGM2	Protein-glutamine gamma-glutamyltransferase 2	P21980	0.725	yes	0.6	48.4	0.03	yes	701	0				no	score + ratio
+1316	SSPN	Sarcospan	Q14714	0.725	yes	0.3	2.4	0.39	yes	55	0				no	score + ratio
+1317	LGALSL	Galectin-related protein	Q3ZCW2	0.725	yes	3.2	6.7	0.55	no	27	0				no	score
+1318	CDK20	Cyclin-dependent kinase 20	Q8IZL9	0.725	yes	1.5	3	0.62	no	42	0				no	score
+1319	POSTN	Periostin	Q15063	0.725	yes	0	0.6	0.62	no	1017	0				no	score
+1320	IRF9	Interferon regulatory factor 9	Q00978	0.725	yes	2.4	4	0.68	no	354	0				no	score
+1321	PSD4	PH and SEC7 domain-containing protein 4	Q8NDX1	0.725	yes	0.5	0.9	0.77	no	30	0				no	score
+1322	PPM1E	Protein phosphatase 1E	Q8WY54	0.725	yes	0	0.2	0.81	no	39	0				no	score
+1323	ATP2A3	Sarcoplasmic/endoplasmic reticulum calcium ATPase 3	Q93084	0.725	yes	0.6	0.8	0.88	no	111	0				no	score
+1324	ATAD2B	ATPase family AAA domain-containing protein 2B	Q9ULI0	0.725	yes	3			no	32	0				no	score
+1325	DENND11	DENN domain-containing protein 11	A4D1U4	0.725	yes	0.4			no	20	0				no	score
+1326	SCGB2B2	Secretoglobin family 2B member 2	Q4G0G5	0.725	yes	0.2			no	6	0				no	score
+1327	SOS2	Son of sevenless homolog 2	Q07890	0.725	yes	6.3			no	78	0				no	score
+1328	TENT4B	Terminal nucleotidyltransferase 4B	Q8NDF8	0.725	yes	2.5			no	79	0				no	score
+1329	KRT15	Keratin, type I cytoskeletal 15	P19012	0.724	yes	0.4	2.2	0.44	yes	123	0				no	score + ratio
+1330	STARD10	START domain-containing protein 10	Q9Y365	0.724	yes	5.2	11.9	0.48	no	36	0				no	score
+1331	PCDHB5	Protocadherin beta-5	Q9Y5E4	0.724	yes	0	1	0.5	no	23	0				no	score
+1332	STAT5B	Signal transducer and activator of transcription 5B	P51692	0.724	yes	5.7	12.5	0.5	no	618	0				no	score
+1333	BCL6	B-cell lymphoma 6 protein	P41182	0.724	yes	3.6	7.4	0.55	no	1162	0				no	score
+1334	GIMAP2	GTPase IMAP family member 2	Q9UG22	0.724	yes	0.2	0.8	0.68	no	22	0				no	score
+1335	GPR137C	Integral membrane protein GPR137C	Q8N3F9	0.724	yes	0.3	0.9	0.68	no	8	0				no	score
+1336	EMILIN1	EMILIN-1	Q9Y6C2	0.724	yes	0.4	1	0.71	no	73	0				no	score
+1337	MAOA	Amine oxidase [flavin-containing] A	P21397	0.724	yes	0.1	0.5	0.74	no	866	0				no	score
+1338	USP44	Ubiquitin carboxyl-terminal hydrolase 44	Q9H0E7	0.724	yes	0	0.2	0.81	no	74	0				no	score
+1339	EYA1	Protein phosphatase EYA1	Q99502	0.724	yes	0	0.1	0.92	no	205	0				no	score
+1340	STYX	Serine/threonine/tyrosine-interacting protein	Q8WUJ0	0.724	yes	5.7			no	32	0				no	score
+1341	CNN1	Calponin-1	P51911	0.723	yes	0	1.2	0.46	yes	60	0				no	score + ratio
+1342	MGAT3	Beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase	Q09327	0.723	yes	0.2	1	0.59	no	43	0				no	score
+1343	KIF1A	Kinesin-like protein KIF1A	Q12756	0.723	yes	0	0.5	0.65	no	209	0				no	score
+1344	GSTT2	Glutathione S-transferase theta-2	P0CG29	0.723	yes	0	0.4	0.71	no	98	0				no	score
+1345	TNFRSF18	Tumor necrosis factor receptor superfamily member 18	Q9Y5U5	0.723	yes	0	0.1	0.88	no	260	0				no	score
+1346	ZFYVE1	Zinc finger FYVE domain-containing protein 1	Q9HBF4	0.723	yes	4.9	5.7	0.88	no	64	0				no	score
+1347	CFAP54	Cilia- and flagella-associated protein 54	Q96N23	0.723	yes	1.3			no	18	0				no	score
+1348	DNAJC12	DnaJ homolog subfamily C member 12	Q9UKB3	0.722	yes	0.5	4.4	0.27	yes	46	0				no	score + ratio
+1349	ACTL10	Actin-like protein 10	Q5JWF8	0.722	yes	0.3	1.2	0.59	no	4	0				no	score
+1350	KIZ	Centrosomal protein kizuna	Q2M2Z5	0.722	yes	4.9	6.3	0.81	no	35	0				no	score
+1351	NINJ2	Ninjurin-2	Q9NZG7	0.722	yes	0.1	0.3	0.84	no	52	0				no	score
+1352	ANKRD7	Ankyrin repeat domain-containing protein 7	Q92527	0.721	no	0	1.5	0.4	yes	11	0				no	ratio
+1353	TMBIM1	Protein lifeguard 3	Q969X1	0.72	no	9.8	78.5	0.14	yes	41	0				no	ratio
+1354	MOK	MAPK/MAK/MRK overlapping kinase	Q9UQ07	0.72	no	2.7	10.3	0.32	yes	260	0				no	ratio
+1355	ANK1	Ankyrin-1	P16157	0.719	no	0.1	1.5	0.44	yes	196	0				no	ratio
+1356	CDH13	Cadherin-13	P55290	0.718	no	0.1	2.4	0.32	yes	235	0				no	ratio
+1357	POLR3GL	DNA-directed RNA polymerase III subunit RPC7-like	Q9BT43	0.717	no	9.4	28.3	0.35	yes	24	0				no	ratio
+1358	FLNC	Filamin-C	Q14315	0.716	no	0.3	12.5	0.1	yes	355	0				no	ratio
+1359	CPA4	Carboxypeptidase A4	Q9UI42	0.716	no	0.4	3.8	0.3	yes	51	0				no	ratio
+1360	CTSH	Pro-cathepsin H	P09668	0.715	no	2.1	8.5	0.32	yes	230	0				no	ratio
+1361	ECHDC2	Enoyl-CoA hydratase domain-containing protein 2, mitochondrial	Q86YB7	0.715	no	0.6	4	0.32	yes	19	0				no	ratio
+1362	PDLIM4	PDZ and LIM domain protein 4	P50479	0.714	no	0.2	2.2	0.37	yes	75	0				no	ratio
+1363	CREB3L1	Cyclic AMP-responsive element-binding protein 3-like protein 1	Q96BA8	0.714	no	0.3	1.8	0.46	yes	114	0				no	ratio
+1364	FMNL3	Formin-like protein 3	Q8IVF7	0.712	no	2.8	10.3	0.34	yes	59	0				no	ratio
+1365	ESRP2	Epithelial splicing regulatory protein 2	Q9H6T0	0.711	no	0.2	2.4	0.35	yes	65	0				no	ratio
+1366	PKD1L2	Polycystin-1-like protein 2	Q7Z442	0.711	no	0	1.3	0.44	yes	22	0				no	ratio
+1367	IL1R1	Interleukin-1 receptor type 1	P14778	0.709	no	0.6	8.9	0.16	yes	423	0				no	ratio
+1368	SORBS1	Sorbin and SH3 domain-containing protein 1	Q9BX66	0.709	no	0.7	4.4	0.31	yes	128	0				no	ratio
+1369	TBX18	T-box transcription factor TBX18	O95935	0.708	no	0	3.8	0.21	yes	49	0				no	ratio
+1370	FILIP1L	Filamin A-interacting protein 1-like	Q4L180	0.708	no	0.3	3	0.32	yes	71	0				no	ratio
+1371	BTN3A1	Butyrophilin subfamily 3 member A1	O00481	0.708	no	4.4	15	0.34	yes	131	0				no	ratio
+1372	SV2A	Synaptic vesicle glycoprotein 2A	Q7L0J3	0.708	no	0.4	2.5	0.4	yes	208	0				no	ratio
+1373	CD40	Tumor necrosis factor receptor superfamily member 5	P25942	0.706	no	0.2	9.4	0.11	yes	627	0				no	ratio
+1374	TSPYL5	Testis-specific Y-encoded-like protein 5	Q86VY4	0.706	no	0	1.3	0.44	yes	51	0				no	ratio
+1375	LTB	Lymphotoxin-beta	Q06643	0.706	no	0	1.2	0.46	yes	130	0				no	ratio
+1376	NEK11	Serine/threonine-protein kinase Nek11	Q8NG66	0.705	no	1	3.4	0.46	yes	31	0				no	ratio
+1377	ATP2B4	Plasma membrane calcium-transporting ATPase 4	P23634	0.704	no	5.2	20.7	0.28	yes	209	0				no	ratio
+1378	SMPDL3B	Acid sphingomyelinase-like phosphodiesterase 3b	Q92485	0.703	no	0.4	2.1	0.46	yes	59	0				no	ratio
+1379	P3H3	Prolyl 3-hydroxylase 3	Q8IVL6	0.702	no	0.5	4.4	0.27	yes	35	0				no	ratio
+1380	G0S2	G0/G1 switch protein 2	P27469	0.701	no	0.3	2.4	0.39	yes	72	0				no	ratio
+1381	PLLP	Plasmolipin	Q9Y342	0.701	no	2	6.7	0.39	yes	41	0				no	ratio
+1382	SH3RF1	E3 ubiquitin-protein ligase SH3RF1	Q7Z6J0	0.701	no	3.8	10.8	0.4	yes	59	0				no	ratio
+1383	COL6A3	Collagen alpha-3(VI) chain	P12111	0.7	no	0.1	1.8	0.39	yes	144	0				no	ratio
+1384	TUSC1	Tumor suppressor candidate gene 1 protein	Q2TAM9	0.699	no	1.4	11.3	0.19	yes	28	0				no	ratio
+1385	HOXB6	Homeobox protein Hox-B6	P17509	0.699	no	0.9	7.4	0.23	yes	72	0				no	ratio
+1386	CBR1	Carbonyl reductase [NADPH] 1	P16152	0.698	no	9.8	85.7	0.12	yes	229	0				no	ratio
+1387	SLC12A8	Solute carrier family 12 member 8	A0AV02	0.698	no	1	5.4	0.31	yes	25	0				no	ratio
+1388	NDN	Necdin	Q99608	0.696	no	0	3.4	0.23	yes	73	0				no	ratio
+1389	EHMT2	Histone-lysine N-methyltransferase EHMT2	Q96KQ7	0.695	no	0	2	0.34	yes	556	0				no	ratio
+1390	CXCL12	Stromal cell-derived factor 1	P48061	0.694	no	0	2.4	0.3	yes	3901	0				no	ratio
+1391	PLEKHG4	Puratrophin-1	Q58EX7	0.693	no	2.8	13.7	0.26	yes	49	0				no	ratio
+1392	SLC1A1	Excitatory amino acid transporter 3	P43005	0.693	no	0.7	4.7	0.3	yes	240	0				no	ratio
+1393	SEMA7A	Semaphorin-7A	O75326	0.693	no	1.2	5.2	0.35	yes	117	0				no	ratio
+1394	HSD17B11	Estradiol 17-beta-dehydrogenase 11	Q8NBQ5	0.692	no	7	23.7	0.32	yes	73	0				no	ratio
+1395	TMEM225B	Transmembrane protein 225B	P0DP42	0.692	no	0.1	1.4	0.46	yes	6	0				no	ratio
+1396	CALB1	Calbindin	P05937	0.691	no	2.8	9.4	0.37	yes	271	0				no	ratio
+1397	ST6GALNAC4	Alpha-N-acetyl-neuraminyl-2,3-beta-galactosyl-1,3-N-acetyl-galactosami	Q9H4F1	0.691	no	6	15.7	0.42	yes	29	0				no	ratio
+1398	GPR39	G protein-coupled receptor 39	O43194	0.69	no	0.9	9.4	0.18	yes	125	0				no	ratio
+1399	HSPA1A	Heat shock 70 kDa protein 1A	P0DMV8	0.689	no	0	1.7	0.37	yes	973	0				no	ratio
+1400	ABI3BP	Target of Nesh-SH3	Q7Z7G0	0.689	no	0.1	1.5	0.44	yes	39	0				no	ratio
+1401	CPM	Carboxypeptidase M	P14384	0.688	no	0.6	4.2	0.31	yes	60	0				no	ratio
+1402	FHIP1A	FHF complex subunit HOOK-interacting protein 1A	Q05DH4	0.688	no	0.5	2.8	0.39	yes	21	0				no	ratio
+1403	C1R	Complement C1r subcomponent	P00736	0.687	no	1.1	6	0.3	yes	91	0				no	ratio
+1404	MAML1	Mastermind-like protein 1	Q92585	0.686	no	0	1.7	0.37	yes	187	0				no	ratio
+1405	CYTL1	Cytokine-like protein 1	Q9NRR1	0.685	no	0	2	0.34	yes	35	0				no	ratio
+1406	CRABP2	Cellular retinoic acid-binding protein 2	P29373	0.684	no	3.6	19.7	0.22	yes	122	0				no	ratio
+1407	LY96	Lymphocyte antigen 96	Q9Y6Y9	0.684	no	0.5	2.5	0.42	yes	411	0				no	ratio
+1408	P4HA3	Prolyl 4-hydroxylase subunit alpha-3	Q7Z4N8	0.684	no	0	1.3	0.44	yes	39	0				no	ratio
+1409	CFI	Complement factor I	P05156	0.683	no	0	6.7	0.13	yes	187	0				no	ratio
+1410	CADM4	Cell adhesion molecule 4	Q8NFZ8	0.683	no	2.8	11.9	0.3	yes	45	0				no	ratio
+1411	RHBDL2	Rhomboid-related protein 2	Q9NX52	0.68	no	0.6	4	0.32	yes	34	0				no	ratio
+1412	P2RY2	P2Y purinoceptor 2	P41231	0.679	no	0.2	2	0.4	yes	348	0				no	ratio
+1413	TACC2	Transforming acidic coiled-coil-containing protein 2	O95359	0.679	no	3.6	10.3	0.4	yes	103	0				no	ratio
+1414	TCTN1	Tectonic-1	Q2MV58	0.677	no	3.6	11.9	0.35	yes	40	0				no	ratio
+1415	FRMD5	FERM domain-containing protein 5	Q7Z6J6	0.677	no	1.4	4.2	0.46	yes	29	0				no	ratio
+1416	HOXB5	Homeobox protein Hox-B5	P09067	0.676	no	0.4	3.4	0.32	yes	86	0				no	ratio
+1417	LTBP2	Latent-transforming growth factor beta-binding protein 2	Q14767	0.674	no	0.8	4.4	0.34	yes	99	0				no	ratio
+1418	SMAGP	Small cell adhesion glycoprotein	Q0VAQ4	0.673	no	5.2	15	0.39	yes	15	0				no	ratio
+1419	CITED4	Cbp/p300-interacting transactivator 4	Q96RK1	0.671	no	0.9	5.4	0.3	yes	18	0				no	ratio
+1420	FOXE1	Forkhead box protein E1	O00358	0.671	no	0	1.3	0.44	yes	186	0				no	ratio
+1421	MAL	Myelin and lymphocyte protein	P21145	0.67	no	0	2.1	0.32	yes	151	0				no	ratio
+1422	PAK1	Serine/threonine-protein kinase PAK 1	Q13153	0.67	no	10.3	24.8	0.44	yes	576	0				no	ratio
+1423	RERE	Arginine-glutamic acid dipeptide repeats protein	Q9P2R6	0.669	no	11.3	25.9	0.46	yes	87	0				no	ratio
+1424	NCALD	Neurocalcin-delta	P61601	0.668	no	0.3	2	0.44	yes	59	0				no	ratio
+1425	GNG11	Guanine nucleotide-binding protein G(I)/G(S)/G(O) subunit gamma-11	P61952	0.666	no	0.5	35.4	0.04	yes	28	0				no	ratio
+1426	SPTLC3	Serine palmitoyltransferase 3	Q9NUV7	0.666	no	0.5	6	0.21	yes	39	0				no	ratio
+1427	P3H4	Endoplasmic reticulum protein SC65	Q92791	0.665	no	7	29.6	0.26	yes	45	0				no	ratio
+1428	BCAS4	Breast carcinoma-amplified sequence 4	Q8TDM0	0.665	no	5.2	20.7	0.28	yes	14	0				no	ratio
+1429	TSPAN1	Tetraspanin-1	O60635	0.664	no	0.4	3.6	0.31	yes	85	0				no	ratio
+1430	EHD2	EH domain-containing protein 2	Q9NZN4	0.663	no	2.1	27.1	0.11	yes	98	0				no	ratio
+1431	FOXC2	Forkhead box protein C2	Q99958	0.661	no	0	2.8	0.26	yes	171	0				no	ratio
+1432	AFAP1L2	Actin filament-associated protein 1-like 2	Q8N4X5	0.659	no	0.4	8.5	0.15	yes	52	0				no	ratio
+1433	HLA-B	HLA class I histocompatibility antigen, B alpha chain	P01889	0.659	no	0.7	10.3	0.15	yes	2247	0				no	ratio
+1434	DNMT3B	DNA (cytosine-5)-methyltransferase 3B	Q9UBC3	0.658	no	3	10.8	0.34	yes	495	0				no	ratio
+1435	CXCL8	Interleukin-8	P10145	0.657	no	1.6	9.4	0.25	yes	5177	0				no	ratio
+1436	IGKC	Immunoglobulin kappa constant	P01834	0.657	no	1.4	5.2	0.39	yes	115	0				no	ratio
+1437	APOL3	Apolipoprotein L3	O95236	0.657	no	1	3.4	0.46	yes	30	0				no	ratio
+1438	CDK10	Cyclin-dependent kinase 10	Q15131	0.656	no	9.4	22.6	0.44	yes	86	0				no	ratio
+1439	GASK1B	Golgi-associated kinase 1B	Q6UWH4	0.655	no	0.6	4	0.32	yes	15	0				no	ratio
+1440	CLDN11	Claudin-11	O75508	0.655	no	0	1.3	0.44	yes	89	0				no	ratio
+1441	DPYSL4	Dihydropyrimidinase-related protein 4	O14531	0.654	no	0.1	1.7	0.4	yes	52	0				no	ratio
+1442	OTUB2	Ubiquitin thioesterase OTUB2	Q96DC9	0.654	no	1.1	3.8	0.44	yes	64	0				no	ratio
+1443	CD274	Programmed cell death 1 ligand 1	Q9NZQ7	0.654	no	0.4	2.1	0.46	yes	10353	0				no	ratio
+1444	DNALI1	Axonemal dynein light intermediate polypeptide 1	O14645	0.652	no	0	1.3	0.44	yes	35	0				no	ratio
+1445	LPXN	Leupaxin	O60711	0.651	no	3.4	9.4	0.42	yes	60	0				no	ratio
+1446	IFI44	Interferon-induced protein 44	Q8TCB0	0.65	no	1.6	8.9	0.26	yes	83	0				no	ratio
+1447	ANPEP	Aminopeptidase N	P15144	0.649	no	0.2	4.2	0.23	yes	183	0				no	ratio
+1448	CAVIN2	Caveolae-associated protein 2	O95810	0.648	no	0.1	7.4	0.13	yes	90	0				no	ratio
+1449	RAB8B	Ras-related protein Rab-8B	Q92930	0.647	no	6.3	15	0.46	yes	65	0				no	ratio
+1450	PLAT	Tissue-type plasminogen activator	P00750	0.644	no	1.2	5.2	0.35	yes	581	0				no	ratio
+1451	GGT7	Glutathione hydrolase 7	Q9UJ14	0.641	no	5.7	17.2	0.37	yes	53	0				no	ratio
+1452	PPARD	Peroxisome proliferator-activated receptor delta	Q03181	0.641	no	8.1	18.9	0.46	yes	375	0				no	ratio
+1453	EFEMP2	EGF-containing fibulin-like extracellular matrix protein 2	O95967	0.64	no	1.4	6.3	0.32	yes	147	0				no	ratio
+1454	IFIT2	Interferon-induced protein with tetratricopeptide repeats 2	P09913	0.64	no	1.7	6.7	0.35	yes	129	0				no	ratio
+1455	BNC2	Zinc finger protein basonuclin-2	Q6ZN30	0.639	no	0.4	7.4	0.17	yes	70	0				no	ratio
+1456	TEAD2	Transcriptional enhancer factor TEF-4	Q15562	0.639	no	3.2	11.3	0.34	yes	68	0				no	ratio
+1457	SPATA18	Mitochondria-eating protein	Q8TC71	0.639	no	0	1.7	0.37	yes	44	0				no	ratio
+1458	RASAL1	RasGAP-activating-like protein 1	O95294	0.638	no	0.1	2.4	0.32	yes	51	0				no	ratio
+1459	SHROOM4	Protein Shroom4	Q9ULL8	0.638	no	0	2.1	0.32	yes	18	0				no	ratio
+1460	PDE1C	Dual specificity calcium/calmodulin-dependent 3',5'-cyclic nucleotide 	Q14123	0.635	no	0.1	1.5	0.44	yes	54	0				no	ratio
+1461	LAMB3	Laminin subunit beta-3	Q13751	0.634	no	2.8	15	0.24	yes	163	0				no	ratio
+1462	PLAUR	Urokinase plasminogen activator surface receptor	Q03405	0.634	no	7	28.3	0.27	yes	2164	0				no	ratio
+1463	DPY19L2	Probable C-mannosyltransferase DPY19L2	Q6NUT2	0.634	no	2.8	8.9	0.39	yes	54	0				no	ratio
+1464	MAOB	Amine oxidase [flavin-containing] B	P27338	0.634	no	0	1.5	0.4	yes	216	0				no	ratio
+1465	TNFRSF6B	Tumor necrosis factor receptor superfamily member 6B	O95407	0.632	no	0	7	0.12	yes	238	0				no	ratio
+1466	HOXA4	Homeobox protein Hox-A4	Q00056	0.632	no	0.9	13.7	0.13	yes	116	0				no	ratio
+1467	CCBE1	Collagen and calcium-binding EGF domain-containing protein 1	Q6UXH8	0.632	no	0.2	2.4	0.35	yes	66	0				no	ratio
+1468	IER3	Radiation-inducible immediate-early gene IEX-1	P46695	0.632	no	0	1.7	0.37	yes	142	0				no	ratio
+1469	NDRG4	Protein NDRG4	Q9ULP0	0.632	no	1.3	4.7	0.4	yes	92	0				no	ratio
+1470	ZNF365	Protein ZNF365	Q70YC5	0.632	no	0.1	1.4	0.46	yes	73	0				no	ratio
+1471	MVB12A	Multivesicular body subunit 12A	Q96EY5	0.631	no	15	37.1	0.42	yes	51	0				no	ratio
+1472	HBQ1	Hemoglobin subunit theta-1	P09105	0.629	no	0.1	1.6	0.42	yes	20	0				no	ratio
+1473	SAMD14	Sterile alpha motif domain-containing protein 14	Q8IZD0	0.629	no	0.1	1.4	0.46	yes	15	0				no	ratio
+1474	AK1	Adenylate kinase isoenzyme 1	P00568	0.628	no	9.4	24.8	0.4	yes	80	0				no	ratio
+1475	PRCP	Lysosomal Pro-X carboxypeptidase	P42785	0.627	no	11.9	35.4	0.35	yes	68	0				no	ratio
+1476	PYGL	Glycogen phosphorylase, liver form	P06737	0.625	no	6.3	35.4	0.2	yes	136	0				no	ratio
+1477	MISP	Mitotic interactor and substrate of PLK1	Q8IVT2	0.624	no	0.4	3.4	0.32	yes	71	0				no	ratio
+1478	TMEM158	Transmembrane protein 158	Q8WZ71	0.623	no	1.2	4	0.44	yes	44	0				no	ratio
+1479	ZNF219	Zinc finger protein 219	Q9P2Y4	0.622	no	6.7	16.4	0.44	yes	46	0				no	ratio
+1480	PTGES	Prostaglandin E synthase	O14684	0.62	no	1.3	6	0.32	yes	492	0				no	ratio
+1481	MATN3	Matrilin-3	O15232	0.62	no	0.5	3	0.37	yes	77	0				no	ratio
+1482	SLC22A17	Solute carrier family 22 member 17	Q8WUG5	0.62	no	0.6	2.5	0.46	yes	32	0				no	ratio
+1483	TRIM55	Tripartite motif-containing protein 55	Q9BYV6	0.612	no	0	6.7	0.13	yes	41	0				no	ratio
+1484	RBM24	RNA-binding protein 24	Q9BX46	0.612	no	0.2	3.4	0.27	yes	61	0				no	ratio
+1485	RAB29	Ras-related protein Rab-29	O14966	0.611	no	8.9	33.9	0.28	yes	88	0				no	ratio
+1486	IFFO2	Intermediate filament family orphan 2	Q5TF58	0.611	no	5.4	15.7	0.39	yes	18	0				no	ratio
+1487	LTBP4	Latent-transforming growth factor beta-binding protein 4	Q8N2S1	0.61	no	7	18	0.42	yes	119	0				no	ratio
+1488	SCIN	Scinderin	Q9Y6U3	0.609	no	0.4	3	0.35	yes	62	0				no	ratio
+1489	FECH	Ferrochelatase, mitochondrial	P22830	0.608	no	5.7	13.7	0.46	yes	184	0				no	ratio
+1490	LOX	Protein-lysine 6-oxidase	P28300	0.607	no	0.7	7	0.21	yes	315	0				no	ratio
+1491	CLMP	CXADR-like membrane protein	Q9H6B4	0.606	no	0.4	3.2	0.34	yes	539	0				no	ratio
+1492	GLIS1	Zinc finger protein GLIS1	Q8NBF1	0.606	no	0	1.4	0.42	yes	44	0				no	ratio
+1493	MOSPD3	Motile sperm domain-containing protein 3	O75425	0.605	no	9.4	24.8	0.4	yes	14	0				no	ratio
+1494	KATNB1	Katanin p80 WD40 repeat-containing subunit B1	Q9BVA0	0.605	no	11.9	27.1	0.46	yes	66	0				no	ratio
+1495	INAVA	Innate immunity activator protein	Q3KP66	0.604	no	1.4	9.8	0.22	yes	34	0				no	ratio
+1496	GEM	GTP-binding protein GEM	P55040	0.604	no	1.7	7	0.34	yes	41	0				no	ratio
+1497	VNN2	Pantetheine hydrolase VNN2	O95498	0.604	no	0	1.3	0.44	yes	49	0				no	ratio
+1498	SRSF12	Serine/arginine-rich splicing factor 12	Q8WXF0	0.602	no	0.1	1.5	0.44	yes	32	0				no	ratio
+1499	NGF	Beta-nerve growth factor	P01138	0.602	no	0.1	1.4	0.46	yes	732	0				no	ratio
+1500	FZD2	Frizzled-2	Q14332	0.601	no	3.6	10.8	0.39	yes	102	0				no	ratio
+1501	DMGDH	Dimethylglycine dehydrogenase, mitochondrial	Q9UI17	0.595	no	0	3.4	0.23	yes	43	0				no	ratio
+1502	FCGRT	IgG receptor FcRn large subunit p51	P55899	0.595	no	4	13.1	0.35	yes	149	0				no	ratio
+1503	CPS1	Carbamoyl-phosphate synthase [ammonia], mitochondrial	P31327	0.594	no	0.7	6	0.24	yes	179	0				no	ratio
+1504	TAPBP	Tapasin	O15533	0.592	no	4.2	29.6	0.17	yes	134	0				no	ratio
+1505	ZP3	Zona pellucida sperm-binding protein 3	P21754	0.592	no	2.2	9.8	0.3	yes	220	0				no	ratio
+1506	TPM2	Tropomyosin beta chain	P07951	0.591	no	6.7	37.1	0.2	yes	210	0				no	ratio
+1507	SGK1	Serine/threonine-protein kinase Sgk1	O00141	0.59	no	4.9	15	0.37	yes	309	0				no	ratio
+1508	VTN	Vitronectin	P04004	0.59	no	0.2	1.6	0.46	yes	266	0				no	ratio
+1509	CNRIP1	CB1 cannabinoid receptor-interacting protein 1	Q96F85	0.588	no	0.2	1.8	0.42	yes	36	0				no	ratio
+1510	CTSV	Cathepsin L2	O60911	0.587	no	3.6	9.8	0.42	yes	102	0				no	ratio
+1511	LRP5	Low-density lipoprotein receptor-related protein 5	O75197	0.587	no	9.8	24.8	0.42	yes	630	0				no	ratio
+1512	TMEM144	Transmembrane protein 144	Q7Z5S9	0.586	no	2.4	6.3	0.46	yes	9	0				no	ratio
+1513	CALB2	Calretinin	P22676	0.585	no	0.2	2.2	0.37	yes	614	0				no	ratio
+1514	HSD17B14	L-fucose dehydrogenase	Q9BPX1	0.584	no	1.5	7	0.31	yes	35	0				no	ratio
+1515	LY6E	Lymphocyte antigen 6E	Q16553	0.583	no	9.8	24.8	0.42	yes	71	0				no	ratio
+1516	CPQ	Carboxypeptidase Q	Q9Y646	0.582	no	2.4	8.1	0.37	yes	23	0				no	ratio
+1517	NFIX	Nuclear factor 1 X-type	Q14938	0.58	no	6	18.9	0.35	yes	112	0				no	ratio
+1518	EVL	Ena/VASP-like protein	Q9UI08	0.58	no	6.3	17.2	0.4	yes	86	0				no	ratio
+1519	MAPK3	Mitogen-activated protein kinase 3	P27361	0.577	no	17.2	42.3	0.42	yes	1866	0				no	ratio
+1520	ERAP2	Endoplasmic reticulum aminopeptidase 2	Q6P179	0.576	no	3.8	14.3	0.31	yes	205	0				no	ratio
+1521	CDK18	Cyclin-dependent kinase 18	Q07002	0.576	no	2.8	10.8	0.32	yes	62	0				no	ratio
+1522	RASSF6	Ras association domain-containing protein 6	Q6ZTQ3	0.576	no	0.2	2.1	0.39	yes	54	0				no	ratio
+1523	IMPACT	Protein IMPACT	Q9P2X3	0.575	no	10.8	25.9	0.44	yes	28	0				no	ratio
+1524	RAC3	Ras-related C3 botulinum toxin substrate 3	P60763	0.574	no	9.4	25.9	0.39	yes	79	0				no	ratio
+1525	CDCP1	CUB domain-containing protein 1	Q9H5V8	0.573	no	2.1	15.7	0.18	yes	201	0				no	ratio
+1526	ATF5	Cyclic AMP-dependent transcription factor ATF-5	Q9Y2D1	0.573	no	14.3	48.4	0.31	yes	124	0				no	ratio
+1527	PCOLCE2	Procollagen C-endopeptidase enhancer 2	Q9UKZ9	0.572	no	1.4	5.7	0.35	yes	29	0				no	ratio
+1528	BHLHE41	Class E basic helix-loop-helix protein 41	Q9C0J9	0.572	no	1.2	4.7	0.39	yes	111	0				no	ratio
+1529	NRP2	Neuropilin-2	O60462	0.569	no	2.8	20.7	0.18	yes	172	0				no	ratio
+1530	PLEKHG4B	Pleckstrin homology domain-containing family G member 4B	Q96PX9	0.568	no	0.3	1.8	0.46	yes	16	0				no	ratio
+1531	NFIB	Nuclear factor 1 B-type	O00712	0.564	no	4.2	14.3	0.34	yes	201	0				no	ratio
+1532	MAPK11	Mitogen-activated protein kinase 11	Q15759	0.563	no	4.9	11.9	0.46	yes	140	0				no	ratio
+1533	CCDC8	Coiled-coil domain-containing protein 8	Q9H0W5	0.562	no	0.2	2.1	0.39	yes	75	0				no	ratio
+1534	CXCL1	Growth-regulated alpha protein	P09341	0.561	no	1.4	7.4	0.28	yes	1065	0				no	ratio
+1535	SEC16B	Protein transport protein Sec16B	Q96JE7	0.561	no	0.3	2.7	0.35	yes	62	0				no	ratio
+1536	IFTAP	Intraflagellar transport-associated protein	Q86VG3	0.561	no	7.7	18	0.46	yes	25	0				no	ratio
+1537	XKR7	XK-related protein 7	Q5GH72	0.56	no	0	1.3	0.44	yes	5	0				no	ratio
+1538	AGT	Angiotensinogen	P01019	0.559	no	0.2	2.2	0.37	yes	1162	0				no	ratio
+1539	GPR15	G protein-coupled receptor 15	P49685	0.557	no	0	1.7	0.37	yes	102	0				no	ratio
+1540	NPPB	Natriuretic peptides B	P16860	0.555	no	0.1	1.7	0.4	yes	1154	0				no	ratio
+1541	CHDH	Choline dehydrogenase, mitochondrial	Q8NE62	0.555	no	0.6	2.5	0.46	yes	39	0				no	ratio
+1542	PMP22	Peripheral myelin protein 22	Q01453	0.554	no	3	15.7	0.24	yes	231	0				no	ratio
+1543	MPHOSPH6	M-phase phosphoprotein 6	Q99547	0.554	no	18.9	42.3	0.46	yes	63	0				no	ratio
+1544	RGS4	Regulator of G protein signaling 4	P49798	0.553	no	0.4	4	0.28	yes	142	0				no	ratio
+1545	DOCK4	Dedicator of cytokinesis protein 4	Q8N1I0	0.553	no	1.7	7	0.34	yes	104	0				no	ratio
+1546	HMGA2	High mobility group protein HMGI-C	P52926	0.552	no	3.2	37.1	0.11	yes	690	0				no	ratio
+1547	TCIM	Transcriptional and immune response regulator	Q9NR00	0.551	no	0.3	1.8	0.46	yes	43	0				no	ratio
+1548	JUP	Junction plakoglobin	P14923	0.55	no	8.9	38.7	0.25	yes	613	0				no	ratio
+1549	C8orf88	Uncharacterized protein C8orf88	P0DMB2	0.549	no	1.4	9.4	0.23	yes	6	0				no	ratio
+1550	VGF	Neurosecretory protein VGF	O15240	0.547	no	1	6	0.28	yes	98	0				no	ratio
+1551	PTGIS	Prostacyclin synthase	Q16647	0.546	no	0.1	2.7	0.3	yes	121	0				no	ratio
+1552	MAP7	Ensconsin	Q14244	0.542	no	2.4	7.7	0.39	yes	122	0				no	ratio
+1553	FLRT3	Leucine-rich repeat transmembrane protein FLRT3	Q9NZU0	0.541	no	0.5	3	0.37	yes	52	0				no	ratio
+1554	CPNE7	Copine-7	Q9UBL6	0.54	no	3.4	18	0.23	yes	35	0				no	ratio
+1555	GLIPR1	Glioma pathogenesis-related protein 1	P48060	0.54	no	3	15	0.25	yes	69	0				no	ratio
+1556	CNPY4	Protein canopy homolog 4	Q8N129	0.539	no	8.1	18.9	0.46	yes	19	0				no	ratio
+1557	SKAP2	Src kinase-associated phosphoprotein 2	O75563	0.538	no	10.3	32.4	0.34	yes	56	0				no	ratio
+1558	P2RY6	P2Y purinoceptor 6	Q15077	0.537	no	0.5	4.4	0.27	yes	67	0				no	ratio
+1559	APBB1IP	Amyloid beta A4 precursor protein-binding family B member 1-interactin	Q7Z5R6	0.536	no	0.1	11.9	0.08	yes	67	0				no	ratio
+1560	CIART	Circadian-associated transcriptional repressor	Q8N365	0.536	no	2	5.4	0.46	yes	24	0				no	ratio
+1561	PROCR	Endothelial protein C receptor	Q9UNN8	0.532	no	7.4	46.3	0.18	yes	451	0				no	ratio
+1562	GDA	Guanine deaminase	Q9Y2T3	0.532	no	0.4	3.4	0.32	yes	50	0				no	ratio
+1563	TCN2	Transcobalamin-2	P20062	0.529	no	2.2	7.7	0.37	yes	158	0				no	ratio
+1564	ZNF593	Zinc finger protein 593	O00488	0.527	no	22.6	50.5	0.46	yes	50	0				no	ratio
+1565	CYP24A1	1,25-dihydroxyvitamin D(3) 24-hydroxylase, mitochondrial	Q07973	0.526	no	0.2	2.7	0.32	yes	580	0				no	ratio
+1566	PLAAT4	Phospholipase A and acyltransferase 4	Q9UL19	0.524	no	3.4	10.8	0.37	yes	213	0				no	ratio
+1567	LTBP3	Latent-transforming growth factor beta-binding protein 3	Q9NS15	0.523	no	10.8	38.7	0.3	yes	64	0				no	ratio
+1568	NREP	Neuronal regeneration-related protein	Q16612	0.523	no	7.4	20.7	0.39	yes	50	0				no	ratio
+1569	NEDD4L	E3 ubiquitin-protein ligase NEDD4-like	Q96PU5	0.522	no	10.3	24.8	0.44	yes	538	0				no	ratio
+1570	IFI27	Interferon alpha-inducible protein 27, mitochondrial	P40305	0.521	no	2.7	8.9	0.37	yes	142	0				no	ratio
+1571	DDX39B	Spliceosome RNA helicase DDX39B	Q13838	0.52	no	11.3	40.5	0.3	yes	326	0				no	ratio
+1572	COL8A1	Collagen alpha-1(VIII) chain	P27658	0.517	no	0.4	8.1	0.16	yes	80	0				no	ratio
+1573	SMIM10	Small integral membrane protein 10	Q96HG1	0.514	no	0.8	4.7	0.32	yes	2	0				no	ratio
+1574	GRAMD2B	GRAM domain-containing protein 2B	Q96HH9	0.513	no	4.7	14.3	0.37	yes	38	0				no	ratio
+1575	TNC	Tenascin	P24821	0.511	no	2.8	8.5	0.4	yes	336	0				no	ratio
+1576	IFI44L	Interferon-induced protein 44-like	Q53G44	0.508	no	0.5	2.5	0.42	yes	63	0				no	ratio
+1577	CFH	Complement factor H	P08603	0.505	no	0.8	4.4	0.34	yes	1778	0				no	ratio
+1578	NMRAL1	NmrA-like family domain-containing protein 1	Q9HBL8	0.504	no	14.3	32.4	0.46	yes	40	0				no	ratio
+1579	FABP6	Gastrotropin	P51161	0.502	no	0.5	2.8	0.39	yes	42	0				no	ratio
+1580	GPR143	G protein-coupled receptor 143	P51810	0.5	no	0.2	1.6	0.46	yes	144	0				no	ratio
+1581	MLKL	Mixed lineage kinase domain-like protein	Q8NB16	0.499	no	5.4	13.7	0.44	yes	442	0				no	ratio
+1582	FGD6	FYVE, RhoGEF and PH domain-containing protein 6	Q6ZV73	0.498	no	4	12.5	0.37	yes	41	0				no	ratio
+1583	TRHDE	Thyrotropin-releasing hormone-degrading ectoenzyme	Q9UKU6	0.498	no	0.1	1.4	0.46	yes	21	0				no	ratio
+1584	FSTL3	Follistatin-related protein 3	O95633	0.497	no	9.4	97.7	0.11	yes	101	0				no	ratio
+1585	TPK1	Thiamine pyrophosphokinase 1	Q9H3S4	0.497	no	1.5	7.4	0.3	yes	46	0				no	ratio
+1586	SYT13	Synaptotagmin-13	Q7L8C5	0.495	no	0.1	9.4	0.11	yes	37	0				no	ratio
+1587	STARD8	StAR-related lipid transfer protein 8	Q92502	0.49	no	0.6	5.7	0.24	yes	25	0				no	ratio
+1588	ARHGEF5	Rho guanine nucleotide exchange factor 5	Q12774	0.49	no	2.7	11.9	0.28	yes	75	0				no	ratio
+1589	TMEM97	Sigma intracellular receptor 2	Q5BJF2	0.485	no	19.7	50.5	0.4	yes	84	0				no	ratio
+1590	SERPINA1	Alpha-1-antitrypsin	P01009	0.484	no	1.4	11.3	0.19	yes	1194	0				no	ratio
+1591	TBX15	T-box transcription factor TBX15	Q96SF7	0.484	no	0.1	1.8	0.39	yes	54	0				no	ratio
+1592	EPHX2	Bifunctional epoxide hydrolase 2	P34913	0.484	no	2.7	7.4	0.44	yes	217	0				no	ratio
+1593	GPR176	G protein-coupled receptor 176	Q14439	0.481	no	3.4	12.5	0.32	yes	16	0				no	ratio
+1594	PAQR5	Membrane progestin receptor gamma	Q9NXK6	0.48	no	2	6	0.42	yes	21	0				no	ratio
+1595	HEXA	Beta-hexosaminidase subunit alpha	P06865	0.478	no	18	48.4	0.39	yes	206	0				no	ratio
+1596	SEC11C	Signal peptidase complex catalytic subunit SEC11C	Q9BY50	0.477	no	21.6	52.8	0.42	yes	25	0				no	ratio
+1597	BCHE	Cholinesterase	P06276	0.476	no	0.4	3.2	0.34	yes	317	0				no	ratio
+1598	BHMT2	S-methylmethionine--homocysteine S-methyltransferase BHMT2	Q9H2M3	0.474	no	0.2	17.2	0.07	yes	43	0				no	ratio
+1599	TNFRSF9	Tumor necrosis factor receptor superfamily member 9	Q07011	0.473	no	0.4	4.2	0.27	yes	398	0				no	ratio
+1600	RIPK4	Receptor-interacting serine/threonine-protein kinase 4	P57078	0.473	no	3.4	11.9	0.34	yes	88	0				no	ratio
+1601	ACSM3	Acyl-coenzyme A synthetase ACSM3, mitochondrial	Q53FZ2	0.469	no	2	8.9	0.3	yes	50	0				no	ratio
+1602	AFAP1L1	Actin filament-associated protein 1-like 1	Q8TED9	0.469	no	1.6	6.7	0.34	yes	28	0				no	ratio
+1603	SOX6	Transcription factor SOX-6	P35712	0.468	no	0.1	1.5	0.44	yes	209	0				no	ratio
+1604	HS3ST3A1	Heparan sulfate glucosamine 3-O-sulfotransferase 3A1	Q9Y663	0.467	no	0.4	7.4	0.17	yes	24	0				no	ratio
+1605	ACTA2	Actin, aortic smooth muscle	P62736	0.467	no	4.7	21.6	0.25	yes	2068	0				no	ratio
+1606	SLC34A2	Sodium-dependent phosphate transport protein 2B	O95436	0.467	no	0.1	2.5	0.31	yes	131	0				no	ratio
+1607	TFPI2	Tissue factor pathway inhibitor 2	P48307	0.465	no	4	188	0.03	yes	161	0				no	ratio
+1608	TNNT1	Troponin T, slow skeletal muscle	P13805	0.463	no	10.3	48.4	0.23	yes	91	0				no	ratio
+1609	TRIM6	Tripartite motif-containing protein 6	Q9C030	0.463	no	2.7	11.3	0.3	yes	41	0				no	ratio
+1610	HLA-A	HLA class I histocompatibility antigen, A alpha chain	P04439	0.459	no	2.8	19.7	0.18	yes	1693	0				no	ratio
+1611	EPS8	Epidermal growth factor receptor kinase substrate 8	Q12929	0.459	no	9.4	35.4	0.28	yes	193	0				no	ratio
+1612	GPRC5A	Retinoic acid-induced protein 3	Q8NFJ5	0.458	no	5.4	29.6	0.21	yes	148	0				no	ratio
+1613	MARCHF4	E3 ubiquitin-protein ligase MARCHF4	Q9P2E8	0.455	no	0.6	2.7	0.44	yes	13	0				no	ratio
+1614	SCN9A	Sodium channel protein type 9 subunit alpha	Q15858	0.454	no	0.5	3	0.37	yes	548	0				no	ratio
+1615	LRP4	Low-density lipoprotein receptor-related protein 4	O75096	0.452	no	1.8	5.4	0.44	yes	82	0				no	ratio
+1616	ADGRG2	Adhesion G protein-coupled receptor G2	Q8IZP9	0.449	no	0.1	1.4	0.46	yes	48	0				no	ratio
+1617	SERPINB1	Leukocyte elastase inhibitor	P30740	0.445	no	8.9	25.9	0.37	yes	155	0				no	ratio
+1618	MSRB1	Methionine-R-sulfoxide reductase B1	Q9NZV6	0.438	no	18	52.8	0.35	yes	33	0				no	ratio
+1619	PLS1	Plastin-1	Q14651	0.437	no	8.9	20.7	0.46	yes	85	0				no	ratio
+1620	IL15RA	Interleukin-15 receptor subunit alpha	Q13261	0.434	no	5.4	17.2	0.35	yes	255	0				no	ratio
+1621	TWSG1	Twisted gastrulation protein homolog 1	Q9GZX9	0.433	no	14.3	32.4	0.46	yes	44	0				no	ratio
+1622	MPP1	55 kDa erythrocyte membrane protein	Q00013	0.431	no	8.5	27.1	0.34	yes	83	0				no	ratio
+1623	DENND3	DENN domain-containing protein 3	A2RUS2	0.425	no	7.7	20.7	0.4	yes	23	0				no	ratio
+1624	WNT7B	Protein Wnt-7b	P56706	0.412	no	2.2	11.3	0.26	yes	116	0				no	ratio
+1625	GALNT7	N-acetylgalactosaminyltransferase 7	Q86SF2	0.412	no	16.4	50.5	0.34	yes	46	0				no	ratio
+1626	ACKR3	Atypical chemokine receptor 3	P25106	0.41	no	1.3	4.9	0.39	yes	545	0				no	ratio
+1627	ELK3	ETS domain-containing protein Elk-3	P41970	0.409	no	13.1	29.6	0.46	yes	67	0				no	ratio
+1628	LAMA3	Laminin subunit alpha-3	Q16787	0.407	no	3.4	17.2	0.24	yes	138	0				no	ratio
+1629	IL6	Interleukin-6	P05231	0.406	no	1.6	6.7	0.34	yes	13530	0				no	ratio
+1630	RBMS2	RNA-binding motif, single-stranded-interacting protein 2	Q15434	0.403	no	10.3	23.7	0.46	yes	51	0				no	ratio
+1631	IFITM3	Interferon-induced transmembrane protein 3	Q01628	0.401	no	23.7	205	0.12	yes	374	0				no	ratio
+1632	CCN2	CCN family member 2	P29279	0.391	no	7	35.4	0.22	yes	1683	0				no	ratio
+1633	GCSH	Glycine cleavage system H protein, mitochondrial	P23434	0.387	no	20.7	48.4	0.44	yes	36	0				no	ratio
+1634	SH2D5	SH2 domain-containing protein 5	Q6ZV89	0.385	no	3.2	10.8	0.35	yes	13	0				no	ratio
+1635	CHRDL1	Chordin-like protein 1	Q9BU40	0.381	no	0.2	2	0.4	yes	50	0				no	ratio
+1636	CCN5	CCN family member 5	O76076	0.38	no	0.2	1.7	0.44	yes	113	0				no	ratio
+1637	UACA	Uveal autoantigen with coiled-coil domains and ankyrin repeats	Q9BZF9	0.379	no	10.8	38.7	0.3	yes	113	0				no	ratio
+1638	DSE	Dermatan-sulfate epimerase	Q9UL01	0.379	no	7	20.7	0.37	yes	50	0				no	ratio
+1639	PPT1	Palmitoyl-protein thioesterase 1	P50897	0.374	no	44.3	97.7	0.46	yes	184	0				no	ratio
+1640	EBI3	Interleukin-27 subunit beta	Q14213	0.369	no	0.6	6	0.23	yes	165	0				no	ratio
+1641	LIPA	Lysosomal acid lipase/cholesteryl ester hydrolase	P38571	0.368	no	22.6	50.5	0.46	yes	180	0				no	ratio
+1642	CNN2	Calponin-2	Q99439	0.366	no	38.7	180	0.22	yes	93	0				no	ratio
+1643	COBLL1	Cordon-bleu protein-like 1	Q53SF7	0.366	no	7	31	0.25	yes	72	0				no	ratio
+1644	RNF128	E3 ubiquitin-protein ligase RNF128	Q8TEB7	0.362	no	1.1	10.3	0.18	yes	81	0				no	ratio
+1645	GUSB	Beta-glucuronidase	P08236	0.36	no	25.9	57.7	0.46	yes	95	0				no	ratio
+1646	KMO	Kynurenine 3-monooxygenase	O15229	0.354	no	0.5	2.2	0.46	yes	47	0				no	ratio
+1647	MSRB3	Methionine-R-sulfoxide reductase B3	Q8IXL7	0.351	no	5.2	17.2	0.34	yes	63	0				no	ratio
+1648	KDELR3	ER lumen protein-retaining receptor 3	O43731	0.349	no	11.9	38.7	0.32	yes	27	0				no	ratio
+1649	IL20RB	Interleukin-20 receptor subunit beta	Q6UXL0	0.349	no	0.9	3.8	0.4	yes	32	0				no	ratio
+1650	NAV2	Neuron navigator 2	Q8IVL1	0.348	no	8.1	19.7	0.44	yes	63	0				no	ratio
+1651	BCAM	Basal cell adhesion molecule	P50895	0.347	no	9.8	24.8	0.42	yes	99	0				no	ratio
+1652	DYSF	Dysferlin	O75923	0.346	no	1.6	5.2	0.42	yes	435	0				no	ratio
+1653	MAP7D2	MAP7 domain-containing protein 2	Q96T17	0.339	no	0.7	3	0.42	yes	43	0				no	ratio
+1654	GNS	N-acetylglucosamine-6-sulfatase	P15586	0.336	no	28.3	82	0.35	yes	57	0				no	ratio
+1655	CD68	Macrosialin	P34810	0.335	no	17.2	60.3	0.3	yes	3600	0				no	ratio
+1656	CXCL5	C-X-C motif chemokine 5	P42830	0.32	no	0.6	3.2	0.39	yes	444	0				no	ratio
+1657	PLD3	5'-3' exonuclease PLD3	Q8IV08	0.32	no	42.3	102	0.42	yes	135	0				no	ratio
+1658	LACTB2	Endoribonuclease LACTB2	Q53H82	0.314	no	22.6	60.3	0.39	yes	29	0				no	ratio
+1659	SLCO2A1	Solute carrier organic anion transporter family member 2A1	Q92959	0.31	no	0.3	2	0.44	yes	210	0				no	ratio
+1660	PDE11A	Dual 3',5'-cyclic-AMP and -GMP phosphodiesterase 11A	Q9HCR9	0.309	no	0.2	1.6	0.46	yes	81	0				no	ratio
+1661	BET1	BET1 homolog	O15155	0.307	no	23.7	52.8	0.46	yes	63	0				no	ratio
+1662	ITGB8	Integrin beta-8	P26012	0.302	no	4.7	16.4	0.32	yes	78	0				no	ratio
+1663	TNIK	TRAF2 and NCK-interacting protein kinase	Q9UKE5	0.299	no	7.4	20.7	0.39	yes	130	0				no	ratio
+1664	TM4SF4	Transmembrane 4 L6 family member 4	P48230	0.295	no	0.2	5.4	0.18	yes	29	0				no	ratio
+1665	KIRREL3	Kin of IRRE-like protein 3	Q8IZU9	0.293	no	0.3	2.5	0.37	yes	35	0				no	ratio
+1666	C1QL1	C1q-related factor	O75973	0.286	no	3.6	19.7	0.22	yes	18	0				no	ratio
+1667	CDKN2C	Cyclin-dependent kinase 4 inhibitor C	P42773	0.285	no	21.6	57.7	0.39	yes	211	0				no	ratio
+1668	ELOVL2	Very long chain fatty acid elongase 2	Q9NXB9	0.273	no	1.4	5.4	0.37	yes	120	0				no	ratio
+1669	PTPN13	Tyrosine-protein phosphatase non-receptor type 13	Q12923	0.272	no	8.9	22.6	0.42	yes	302	0				no	ratio
+1670	INSIG1	Insulin-induced gene 1 protein	O15503	0.271	no	31	68.8	0.46	yes	146	0				no	ratio
+1671	PAPSS2	Bifunctional 3'-phosphoadenosine 5'-phosphosulfate synthase 2	O95340	0.259	no	8.9	24.8	0.39	yes	78	0				no	ratio
+1672	ECH1	Delta(3,5)-Delta(2,4)-dienoyl-CoA isomerase, mitochondrial	Q13011	0.248	no	55.2	151	0.37	yes	118	0				no	ratio
+1673	PSG1	Pregnancy-specific beta-1-glycoprotein 1	P11464	0.246	no	0.3	2	0.44	yes	51	0				no	ratio
+1674	SPX	Spexin	Q9BT56	0.246	no	0.3	1.8	0.46	yes	84	0				no	ratio
+1675	SEMA3C	Semaphorin-3C	Q99985	0.243	no	15.7	78.5	0.21	yes	101	0				no	ratio
+1676	SLC29A1	Equilibrative nucleoside transporter 1	Q99808	0.243	no	40.5	97.7	0.42	yes	451	0				no	ratio
+1677	PLAU	Urokinase-type plasminogen activator	P00749	0.241	no	14.3	40.5	0.37	yes	629	0				no	ratio
+1678	CLDN16	Claudin-16	Q9Y5I7	0.239	no	0.3	5.4	0.2	yes	53	0				no	ratio
+1679	NR2F2	COUP transcription factor 2	P24468	0.232	no	21.6	50.5	0.44	yes	277	0				no	ratio
+1680	IL4I1	L-amino-acid oxidase	Q96RQ9	0.23	no	1.5	6.7	0.32	yes	71	0				no	ratio
+1681	JAG1	Protein jagged-1	P78504	0.216	no	15	37.1	0.42	yes	993	0				no	ratio
+1682	PDLIM2	PDZ and LIM domain protein 2	Q96JY6	0.214	no	25.9	65.8	0.4	yes	80	0				no	ratio
+1683	P3H2	Prolyl 3-hydroxylase 2	Q8IVL5	0.21	no	9.8	71.9	0.15	yes	45	0				no	ratio
+1684	SPOCK1	Testican-1	Q08629	0.21	no	5.7	29.6	0.22	yes	106	0				no	ratio
+1685	MAL2	Protein MAL2	Q969L2	0.203	no	10.8	38.7	0.3	yes	83	0				no	ratio
+1686	CKLF	Chemokine-like factor	Q9UBR5	0.19	no	65.8	165	0.4	yes	36	0				no	ratio
+1687	CAPG	Macrophage-capping protein	P40121	0.188	no	38.7	107	0.37	yes	98	0				no	ratio
+1688	OSMR	Oncostatin-M-specific receptor subunit beta	Q99650	0.188	no	16.4	37.1	0.46	yes	140	0				no	ratio
+1689	HSPB1	Heat shock protein beta-1	P04792	0.183	no	93.5	1.22e+03	0.08	yes	1655	0				no	ratio
+1690	HSD3B7	3 beta-hydroxysteroid dehydrogenase type 7	Q9H2F3	0.18	no	17.2	42.3	0.42	yes	26	0				no	ratio
+1691	NPC2	NPC intracellular cholesterol transporter 2	P61916	0.166	no	89.5	255	0.35	yes	274	0				no	ratio
+1692	NCEH1	Neutral cholesterol ester hydrolase 1	Q6PIU2	0.163	no	27.1	63	0.44	yes	66	0				no	ratio
+1693	FKBP10	Peptidyl-prolyl cis-trans isomerase FKBP10	Q96AY3	0.155	no	38.7	111	0.35	yes	147	0				no	ratio
+1694	CALD1	Caldesmon	Q05682	0.144	no	32.4	107	0.31	yes	183	0				no	ratio
+1695	PRAME	Melanoma antigen preferentially expressed in tumors	P78395	0.144	no	8.1	18.9	0.46	yes	169	0				no	ratio
+1696	RAB13	Ras-related protein Rab-13	P51153	0.143	no	68.8	180	0.39	yes	149	0				no	ratio
+1697	ADAP2	Arf-GAP with dual PH domain-containing protein 2	Q9NPF8	0.132	no	2	6.3	0.4	yes	35	0				no	ratio
+1698	TM4SF18	Transmembrane 4 L6 family member 18	Q96CE8	0.13	no	1.4	48.4	0.05	yes	13	0				no	ratio
+1699	HOXA3	Homeobox protein Hox-A3	O43365	0.118	no	16.4	46.3	0.37	yes	74	0				no	ratio
+1700	HTRA1	Serine protease HTRA1	Q92743	0.112	no	19.7	46.3	0.44	yes	587	0				no	ratio
+1701	ADAM12	Disintegrin and metalloproteinase domain-containing protein 12	O43184	0.107	no	2.7	9.8	0.34	yes	363	0				no	ratio
+1702	FOLR1	Folate receptor alpha	P15328	0.099	no	4	14.3	0.32	yes	172	0				no	ratio
+1703	BAP1	Ubiquitin carboxyl-terminal hydrolase BAP1	Q92560	0.094	no	55.2			no	964	0			p.Arg146Alafs*48 (c.438-24_438-2del23) (Homozygous)	yes	genetic
+1704	PON2	Serum paraoxonase/arylesterase 2	Q15165	0.089	no	65.8	188	0.35	yes	357	0				no	ratio
+1705	TM4SF1	Transmembrane 4 L6 family member 1	P30408	0.082	no	65.8	224	0.3	yes	107	0				no	ratio
+1706	LAPTM4B	Lysosomal-associated transmembrane protein 4B	Q86VI4	0.08	no	97.7	214	0.46	yes	150	0				no	ratio
+1707	KRT18	Keratin, type I cytoskeletal 18	P05783	0.074	no	122	430	0.28	yes	591	0				no	ratio
+1708	SPINK13	Serine protease inhibitor Kazal-type 13	Q1W4C9	0.072	no	0.7	2.8	0.44	yes	9	0				no	ratio
+1709	EMP3	Epithelial membrane protein 3	P54852	0.065	no	111	266	0.42	yes	77	0				no	ratio
+1710	TMEM163	Transmembrane protein 163	Q8TC26	0.064	no	1	3.8	0.42	yes	31	0				no	ratio
+1711	ITGB6	Integrin beta-6	P18564	0.062	no	2.7	10.3	0.32	yes	144	0				no	ratio
+1712	NPY1R	Neuropeptide Y receptor type 1	P25929	0.053	no	0.9	3.8	0.4	yes	88	0				no	ratio
+1713	RRAD	GTP-binding protein RAD	P55042	0.034	no	6	24.8	0.27	yes	89	0				no	ratio
+1714	GUCY1A1	Guanylate cyclase soluble subunit alpha-1	Q02108	0.017	no	2	5.4	0.46	yes	66	0				no	ratio
+1715	HNF1B	Hepatocyte nuclear factor 1-beta	P35680	0	no	1.8	29.6	0.09	yes	945	0				no	ratio
+1716	VCAM1	Vascular cell adhesion protein 1	P19320	0	no	2	19.7	0.14	yes	624	0				no	ratio
+1717	RHEX	Regulator of hemoglobinization and erythroid cell expansion protein	Q6ZWK4	0	no	0.9	6.3	0.26	yes	13	0				no	ratio
+1718	CLDN2	Claudin-2	P57739	0	no	7.7	31	0.27	yes	238	0				no	ratio
+1719	LRRN4	Leucine-rich repeat neuronal protein 4	Q8WUT4	0	no	10.8	40.5	0.28	yes	15	0				no	ratio
+1720	CCM2L	Cerebral cavernous malformations 2 protein-like	Q9NUG4	0	no	0.3	3.2	0.31	yes	15	0				no	ratio
+1721	FGB	Fibrinogen beta chain	P02675	0	no	0.3	3.2	0.31	yes	503	0				no	ratio
+1722	NR0B1	Nuclear receptor subfamily 0 group B member 1	P51843	0	no	0.1	2.4	0.32	yes	456	0				no	ratio
+1723	CHST9	Carbohydrate sulfotransferase 9	Q7L1S5	0	no	0.3	2.8	0.34	yes	38	0				no	ratio
+1724	ENPEP	Glutamyl aminopeptidase	Q07075	0	no	0.1	2.2	0.34	yes	61	0				no	ratio
+1725	EPHA7	Ephrin type-A receptor 7	Q15375	0	no	0.3	2.4	0.39	yes	94	0				no	ratio
+1726	HSPB2	Heat shock protein beta-2	Q16082	0	no	0.3	2.2	0.4	yes	114	0				no	ratio
+1727	TMEM265	Transmembrane protein 265	A0A087WTH1	0	no	0.2	2	0.4	yes	4	0				no	ratio
+1728	TNFAIP6	Tumor necrosis factor-inducible gene 6 protein	P98066	0	no	3.6	9.8	0.42	yes	276	0				no	ratio
+1729	TMEM273	Transmembrane protein 273	Q5T292	0	no	0.7	2.8	0.44	yes	4	0				no	ratio
+1730	ADAMTS10	A disintegrin and metalloproteinase with thrombospondin motifs 10	Q9H324	0	no	0.1	1.4	0.46	yes	43	0				no	ratio
+1731	PIEZO2	Piezo-type mechanosensitive ion channel component 2	Q9H5I5	0	no	0.1	1.4	0.46	yes	179	0				no	ratio
+1732	UBD	Ubiquitin D	O15205	0	no	0.1	1.4	0.46	yes	195	0				no	ratio

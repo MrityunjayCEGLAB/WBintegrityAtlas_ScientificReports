@@ -1,0 +1,188 @@
+{
+ "leading_term_theoretical": {
+  "high_bins_by_leading_term": {
+   "density": 19,
+   "markers": 1,
+   "signalling": 9,
+   "families": 0
+  },
+  "all_bins_by_leading_term": {
+   "density": 200,
+   "markers": 4,
+   "signalling": 33,
+   "families": 36
+  },
+  "high_priority_proteins_by_leading_term_pct": {
+   "density": 61.5,
+   "markers": 3.3,
+   "signalling": 35.2,
+   "families": 0.0
+  },
+  "mean_points_in_high_bins": {
+   "density": 19.2,
+   "markers": 4.31,
+   "signalling": 16.29,
+   "families": 6.52
+  },
+  "mean_share_of_score_in_high_bins_pct": {
+   "density": 41.4,
+   "markers": 9.3,
+   "signalling": 35.2,
+   "families": 14.1
+  },
+  "n_high_bins": 29,
+  "n_high_bins_at_density_cap": 24
+ },
+ "leading_term_gel": {
+  "high_bins_by_leading_term": {
+   "density": 14,
+   "markers": 0,
+   "signalling": 7,
+   "families": 0
+  },
+  "all_bins_by_leading_term": {
+   "density": 143,
+   "markers": 2,
+   "signalling": 33,
+   "families": 23
+  },
+  "high_priority_proteins_by_leading_term_pct": {
+   "density": 65.5,
+   "markers": 0.0,
+   "signalling": 34.5,
+   "families": 0.0
+  },
+  "mean_points_in_high_bins": {
+   "density": 19.34,
+   "markers": 5.95,
+   "signalling": 19.21,
+   "families": 6.93
+  },
+  "mean_share_of_score_in_high_bins_pct": {
+   "density": 37.6,
+   "markers": 11.6,
+   "signalling": 37.4,
+   "families": 13.5
+  },
+  "n_high_bins": 21,
+  "n_high_bins_at_density_cap": 19
+ },
+ "tier_by_priority_theoretical": {
+  "chi2": 264.4,
+  "dof": 8,
+  "p": 1.550399973171469e-52,
+  "cramers_v": 0.08,
+  "spearman_tier_vs_bin_score": 0.024,
+  "spearman_p": 0.0005950967373507971,
+  "pct_in_high_by_tier": {
+   "T0": 71.1,
+   "T1": 68.6,
+   "T2": 65.2,
+   "T3": 66.1,
+   "T4": 55.0
+  },
+  "pct_all_in_high": 67.3
+ },
+ "tier_by_priority_gel": {
+  "chi2": 179.4,
+  "dof": 8,
+  "p": 1.3961554257635517e-34,
+  "cramers_v": 0.066,
+  "spearman_tier_vs_bin_score": 0.034,
+  "spearman_p": 1.3702439290970732e-06,
+  "pct_in_high_by_tier": {
+   "T0": 37.4,
+   "T1": 51.9,
+   "T2": 50.8,
+   "T3": 53.4,
+   "T4": 40.4
+  },
+  "pct_all_in_high": 51.0
+ },
+ "protein_layers_gel_atlas": {
+  "n": 20652,
+  "pct_high": 51.0,
+  "pct_antibody_weak": 72.9,
+  "pct_missing": 7.2,
+  "pct_high_and_antibody_weak": 36.8,
+  "pct_high_and_missing": 3.3,
+  "pct_high_with_T3_T4": 27.9,
+  "pct_antibody_weak_among_high": 72.1,
+  "pct_antibody_weak_among_not_high": 73.7,
+  "fisher_odds_ratio_high_vs_weak": 0.919,
+  "fisher_p": 0.007431407941908752
+ },
+ "claims_which_check": {
+  "documented_combinations": {
+   "trained_only": 0,
+   "neural_only": 1,
+   "both": 17,
+   "neither": 7,
+   "n": 25,
+   "claim_weighted_pct_flagged": 74.3
+  },
+  "literature_weighted_random_claims": {
+   "trained_only": 29,
+   "neural_only": 23,
+   "both": 9,
+   "neither": 339,
+   "n": 400
+  }
+ },
+ "narrowing_cascade": {
+  "L0 theoretical-mass flag (submitted)": {
+   "documented_sensitivity": 0.752,
+   "literature_flag_rate": 0.625,
+   "proteome_share_high": 0.673,
+   "LR_plus_vs_reference": 1.117
+  },
+  "L1 gel-mass flag (apparent atlas)": {
+   "documented_sensitivity": 0.752,
+   "literature_flag_rate": 0.483,
+   "proteome_share_high": 0.51,
+   "LR_plus_vs_reference": 1.474
+  },
+  "L1b gel-mass flag (ladder-calibrated scale)": {
+   "documented_sensitivity": 0.752,
+   "literature_flag_rate": 0.431,
+   "proteome_share_high": 0.494,
+   "LR_plus_vs_reference": 1.523
+  },
+  "L2 sample check alone (RNA < 1 nTPM in the line)": {
+   "documented_sensitivity": 0.4,
+   "literature_flag_rate": 0.299,
+   "proteome_share_high": NaN,
+   "LR_plus_vs_reference": 4.581
+  },
+  "L3 gel-mass flag AND sample check": {
+   "documented_sensitivity": 0.152,
+   "literature_flag_rate": 0.151,
+   "proteome_share_high": NaN,
+   "LR_plus_vs_reference": 3.228
+  },
+  "L3b ladder-scale flag AND sample check": {
+   "documented_sensitivity": 0.152,
+   "literature_flag_rate": 0.143,
+   "proteome_share_high": NaN,
+   "LR_plus_vs_reference": 3.228
+  },
+  "L3t theoretical flag AND sample check": {
+   "documented_sensitivity": 0.152,
+   "literature_flag_rate": 0.202,
+   "proteome_share_high": NaN,
+   "LR_plus_vs_reference": 3.228
+  },
+  "L4 claim model, top 10% flagged (held-out proteins)": {
+   "documented_sensitivity": 0.6,
+   "literature_flag_rate": NaN,
+   "proteome_share_high": NaN,
+   "LR_plus_vs_reference": 6.0
+  },
+  "L4n neural expected-expression check (label-free)": {
+   "documented_sensitivity": 0.743,
+   "literature_flag_rate": 0.089,
+   "proteome_share_high": NaN,
+   "LR_plus_vs_reference": 7.432
+  }
+ }
+}

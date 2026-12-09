@@ -1,0 +1,253 @@
+{
+ "A": {
+  "n_claims": 230,
+  "n_hpa_lines": 1206,
+  "checks": [
+   {
+    "check": "A1 MW flag (high-priority neighbourhood)",
+    "sensitivity_on_230_claims": 0.7521739130434782,
+    "flag_rate_unselected_claims": 0.6732035638194848,
+    "LR_plus": 1.1173053047668786,
+    "n_claims_flagged": 173,
+    "note": "base = share of all human proteins in high-priority neighbourhoods; within a protein the flag does not depend on the cell line"
+   },
+   {
+    "check": "A2 expression nTPM < 0.5",
+    "sensitivity_on_230_claims": 0.34347826086956523,
+    "flag_rate_unselected_claims": 0.05548059063231126,
+    "LR_plus": 6.190962586283777,
+    "n_claims_flagged": 79,
+    "note": "base = same proteins in all other HPA cell lines, weighted to the claim mix"
+   },
+   {
+    "check": "A2 expression nTPM < 1",
+    "sensitivity_on_230_claims": 0.4,
+    "flag_rate_unselected_claims": 0.08730976869356101,
+    "LR_plus": 4.581388840965966,
+    "n_claims_flagged": 92,
+    "note": "base = same proteins in all other HPA cell lines, weighted to the claim mix"
+   },
+   {
+    "check": "A2 expression nTPM < 2",
+    "sensitivity_on_230_claims": 0.6739130434782609,
+    "flag_rate_unselected_claims": 0.10231033313029111,
+    "LR_plus": 6.586949947861472,
+    "n_claims_flagged": 155,
+    "note": "base = same proteins in all other HPA cell lines, weighted to the claim mix"
+   },
+   {
+    "check": "A2 expression nTPM < 5",
+    "sensitivity_on_230_claims": 0.7391304347826086,
+    "flag_rate_unselected_claims": 0.12356687014459147,
+    "LR_plus": 5.981623018513918,
+    "n_claims_flagged": 170,
+    "note": "base = same proteins in all other HPA cell lines, weighted to the claim mix"
+   },
+   {
+    "check": "A2 expression nTPM < 10",
+    "sensitivity_on_230_claims": 0.7695652173913043,
+    "flag_rate_unselected_claims": 0.1520609169162443,
+    "LR_plus": 5.060900808688295,
+    "n_claims_flagged": 177,
+    "note": "base = same proteins in all other HPA cell lines, weighted to the claim mix"
+   }
+  ],
+  "auc_by_gene": [
+   {
+    "gene": "ATG5",
+    "n_claims": 1,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 0.14813278008298755
+   },
+   {
+    "gene": "BAX",
+    "n_claims": 47,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 0.8514522821576763
+   },
+   {
+    "gene": "CASP3",
+    "n_claims": 49,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 1.0
+   },
+   {
+    "gene": "CDH1",
+    "n_claims": 22,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 0.8759336099585062
+   },
+   {
+    "gene": "CDKN2A",
+    "n_claims": 41,
+    "n_other_lines": 1197,
+    "AUC_low_expression": 0.8165230148542086
+   },
+   {
+    "gene": "PTEN",
+    "n_claims": 22,
+    "n_other_lines": 1199,
+    "AUC_low_expression": 0.9158579118962772
+   },
+   {
+    "gene": "STAT3",
+    "n_claims": 35,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 1.0
+   },
+   {
+    "gene": "STK11",
+    "n_claims": 2,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 0.8643153526970955
+   },
+   {
+    "gene": "TP53",
+    "n_claims": 10,
+    "n_other_lines": 1204,
+    "AUC_low_expression": 0.979609634551495
+   },
+   {
+    "gene": "VHL",
+    "n_claims": 1,
+    "n_other_lines": 1205,
+    "AUC_low_expression": 0.7219917012448133
+   }
+  ],
+  "pooled_auc_claim_weighted": 0.9100433299281543
+ },
+ "B": [
+  {
+   "model": "baseline_abs_dMW_only",
+   "n_pairs": 38,
+   "top1": 0.0,
+   "top5": 0.0,
+   "top10": 0.0,
+   "top20": 0.0,
+   "top50": 0.0,
+   "top100": 0.0,
+   "top200": 0.0
+  },
+  {
+   "model": "baseline_marker_only",
+   "n_pairs": 38,
+   "top1": 0.0,
+   "top5": 0.02631578947368421,
+   "top10": 0.05263157894736842,
+   "top20": 0.13157894736842105,
+   "top50": 0.18421052631578946,
+   "top100": 0.18421052631578946,
+   "top200": 0.18421052631578946
+  },
+  {
+   "model": "logistic_A_mass_only",
+   "n_pairs": 38,
+   "top1": 0.0,
+   "top5": 0.0,
+   "top10": 0.0,
+   "top20": 0.0,
+   "top50": 0.0,
+   "top100": 0.02631578947368421,
+   "top200": 0.02631578947368421
+  },
+  {
+   "model": "logistic_B_mass+marker",
+   "n_pairs": 38,
+   "top1": 0.0,
+   "top5": 0.05263157894736842,
+   "top10": 0.13157894736842105,
+   "top20": 0.15789473684210525,
+   "top50": 0.18421052631578946,
+   "top100": 0.21052631578947367,
+   "top200": 0.21052631578947367
+  },
+  {
+   "model": "logistic_C_mass+marker+expression",
+   "n_pairs": 38,
+   "top1": 0.05263157894736842,
+   "top5": 0.15789473684210525,
+   "top10": 0.18421052631578946,
+   "top20": 0.18421052631578946,
+   "top50": 0.18421052631578946,
+   "top100": 0.18421052631578946,
+   "top200": 0.18421052631578946
+  },
+  {
+   "model": "logistic_D_mass+marker+expression+prefix",
+   "n_pairs": 38,
+   "top1": 0.05263157894736842,
+   "top5": 0.10526315789473684,
+   "top10": 0.18421052631578946,
+   "top20": 0.21052631578947367,
+   "top50": 0.23684210526315788,
+   "top100": 0.23684210526315788,
+   "top200": 0.23684210526315788
+  },
+  {
+   "model": "logistic_E_all_8",
+   "n_pairs": 38,
+   "top1": 0.05263157894736842,
+   "top5": 0.05263157894736842,
+   "top10": 0.10526315789473684,
+   "top20": 0.18421052631578946,
+   "top50": 0.21052631578947367,
+   "top100": 0.23684210526315788,
+   "top200": 0.3684210526315789
+  },
+  {
+   "model": "logistic_F_all_9_with_publications",
+   "n_pairs": 38,
+   "top1": 0.02631578947368421,
+   "top5": 0.05263157894736842,
+   "top10": 0.07894736842105263,
+   "top20": 0.15789473684210525,
+   "top50": 0.3157894736842105,
+   "top100": 0.42105263157894735,
+   "top200": 0.5263157894736842
+  },
+  {
+   "model": "logistic_G_publications_only",
+   "n_pairs": 38,
+   "top1": 0.02631578947368421,
+   "top5": 0.02631578947368421,
+   "top10": 0.05263157894736842,
+   "top20": 0.05263157894736842,
+   "top50": 0.21052631578947367,
+   "top100": 0.3684210526315789,
+   "top200": 0.47368421052631576
+  },
+  {
+   "model": "logistic_H_mass+publications",
+   "n_pairs": 38,
+   "top1": 0.02631578947368421,
+   "top5": 0.05263157894736842,
+   "top10": 0.05263157894736842,
+   "top20": 0.10526315789473684,
+   "top50": 0.2894736842105263,
+   "top100": 0.3684210526315789,
+   "top200": 0.3684210526315789
+  },
+  {
+   "model": "logistic_I_mass+marker+publications",
+   "n_pairs": 38,
+   "top1": 0.02631578947368421,
+   "top5": 0.05263157894736842,
+   "top10": 0.07894736842105263,
+   "top20": 0.18421052631578946,
+   "top50": 0.2894736842105263,
+   "top100": 0.5,
+   "top200": 0.5526315789473685
+  },
+  {
+   "model": "random_expectation",
+   "n_pairs": 38,
+   "top1": 4.903402961655389e-05,
+   "top5": 0.0002451701480827694,
+   "top10": 0.0004903402961655388,
+   "top20": 0.0009806805923310777,
+   "top50": 0.002451701480827694,
+   "top100": 0.004903402961655388,
+   "top200": 0.009806805923310777
+  }
+ ]
+}

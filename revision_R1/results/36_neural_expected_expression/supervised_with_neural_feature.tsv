@@ -1,0 +1,9 @@
+score	kind	AUC	AUC_claim_weighted	sensitivity_at_10pct	claim_weighted_sensitivity_at_10pct	features	model
+logistic: expression_only	supervised (leave-one-protein-out)	0.8387785625259659	0.8152045663915031	0.44	0.6	expression_only	logistic
+boosting: expression_only	supervised (leave-one-protein-out)	0.8461869547154134	0.8174787305142609	0.52	0.591304347826087	expression_only	boosting
+neural network: expression_only	supervised (leave-one-protein-out)	0.8389281262982966	0.8297397084590235	0.56	0.691304347826087	expression_only	neural network
+logistic: expression + neural residual	supervised (leave-one-protein-out)	0.8572098047361861	0.7868130994743593	0.56	0.4217391304347826	expression + neural residual	logistic
+boosting: expression + neural residual	supervised (leave-one-protein-out)	0.856232654756959	0.8308247683387223	0.48	0.4260869565217391	expression + neural residual	boosting
+neural network: expression + neural residual	supervised (leave-one-protein-out)	0.8146073950976319	0.7322678419826232	0.48	0.391304347826087	expression + neural residual	neural network
+ensemble (logistic + boosting + neural network; rank average): expression + neural residual	supervised (leave-one-protein-out)	0.8574058994599086	0.7966633550694532	0.56	0.6086956521739131	expression + neural residual	ensemble
+ensemble (logistic + boosting + neural network; rank average): expression_only	supervised (leave-one-protein-out)	0.8563456584960532	0.8416117844692113	0.56	0.6391304347826087	expression_only	ensemble

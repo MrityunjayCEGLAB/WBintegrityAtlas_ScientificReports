@@ -1,0 +1,17 @@
+family	regex	category	note
+Actin_tubulin	\b(ACT1|TUB1|TUB2|actin|tubulin)\b	cytoskeleton; loading_controls	Audit family for common cytoskeletal/loading-control bands.
+Glycolytic_controls	\b(PGK1|TDH[123]|ENO[12]|HXK[12]|ADH[1-7]|ZWF1|phosphoglycerate kinase|glyceraldehyde-3-phosphate dehydrogenase|enolase|hexokinase|alcohol dehydrogenase|glucose-6-phosphate dehydrogenase)\b	loading_controls; metabolism	Abundant metabolic proteins frequently used as controls or visible strong bands.
+Heat_shock_chaperones	\b(HSP\d+|SSA\d+|SSB\d+|KAR2|heat shock|Hsp70|Hsp90|chaperone)\b	stress; chaperone	Heat-shock/chaperone audit family.
+Histones	\b(HHT[12]|HHF[12]|HTA[12]|HTB[12]|histone)\b	nuclear; chromatin	Histone proteins and canonical histone genes.
+Ribosomal_proteins	\b(RP[LS][A-Z0-9]+|ribosomal protein)\b	ribosome	Large family of abundant proteins that can populate crowded MW neighborhoods.
+Proteasome	\b(PRE\d+|PUP\d+|RPN\d+|RPT\d+|proteasome)\b	proteostasis	Proteasome subunits and related audit targets.
+Ubiquitin_system	\b(UBI\d+|UBC\d+|UBP\d+|ubiquitin|ubiquitin-conjugating|deubiquitin)\b	proteostasis; ubiquitin	Ubiquitin system proteins.
+Autophagy	\bATG\d+\b|autophagy	autophagy	Core autophagy proteins.
+MAPK_signaling	\b(HOG1|SLT2|FUS3|KSS1|PBS2|BCK1|MKK1|MKK2|STE7|STE11|STE20|MAP kinase|mitogen-activated protein kinase)\b	signaling; MAPK	Major yeast MAPK pathway proteins.
+TOR_AGC_signaling	\b(TOR1|TOR2|SCH9|YPK1|YPK2|TOR complex|target of rapamycin)\b	signaling; TOR	TORC and AGC-kinase nutrient/membrane signaling.
+RAS_PKA_SNF1	\b(RAS1|RAS2|TPK1|TPK2|TPK3|SNF1|protein kinase A|AMP-activated protein kinase)\b	signaling; nutrient	Major carbon/nutrient signaling nodes.
+Protein_kinases	\b(protein kinase|serine/threonine-protein kinase|cyclin-dependent kinase)\b	kinase	Broad kinase-family audit annotation.
+Protein_phosphatases	\b(protein phosphatase|serine/threonine-protein phosphatase|tyrosine-protein phosphatase)\b	phosphatase	Broad phosphatase-family audit annotation.
+Cell_cycle	\b(CDC\d+|CLN[123]|CLB[1-6]|SIC1|WHI5|cyclin|cell division control)\b	cell_cycle	Core cell-cycle regulators.
+ER_UPR	\b(KAR2|IRE1|HAC1|PDI1|ERO1|endoplasmic reticulum|unfolded protein response)\b	ER; stress	ER and unfolded-protein-response proteins.
+Mitochondrial_membrane	\b(POR1|TOM\d+|TIM\d+|COX\d+|ATP\d+|cytochrome c oxidase|mitochondrial.*ATP synthase|mitochondrial.*porin)\b	mitochondria	Common mitochondrial membrane/respiratory audit family.

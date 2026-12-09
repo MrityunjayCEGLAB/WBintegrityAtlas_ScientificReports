@@ -1,0 +1,73 @@
+{
+ "source": "Human Protein Atlas v26 XML (antigen sequences, WB and protein-array validation); human reference proteome; k = 8",
+ "n_antibodies_with_antigen": 24445,
+ "n_genes": 16267,
+ "median_antigen_length": 82.0,
+ "pct_with_any_offtarget": 34.44058089588873,
+ "pct_with_same_size_offtarget": 16.510533851503375,
+ "n_links": 46401,
+ "pct_links_same_size": 30.90158897375121,
+ "wb_values": {
+  "": 14321,
+  "supported": 5097,
+  "uncertain": 4806,
+  "enhanced": 221
+ },
+ "protein_array_values": {
+  "supported": 19528,
+  "approved": 4915,
+  "": 2
+ },
+ "wb_assoc": {
+  "n": 10124,
+  "share_good_with_sharing": 0.5873615987037537,
+  "share_good_without_sharing": 0.48948761875097335,
+  "odds_ratio_good_if_sharing": 1.4845692996819992,
+  "P": 1.8729849990486695e-21,
+  "table": [
+   [
+    2175,
+    1528
+   ],
+   [
+    3143,
+    3278
+   ]
+  ]
+ },
+ "wb_split": {
+  "both": {
+   "n": 711,
+   "pct_verified": 62.447257383966246
+  },
+  "none": {
+   "n": 6421,
+   "pct_verified": 48.94876187509733
+  },
+  "only different mass": {
+   "n": 1786,
+   "pct_verified": 59.07054871220605
+  },
+  "only similar mass": {
+   "n": 1206,
+   "pct_verified": 56.053067993366504
+  }
+ },
+ "pa_assoc": {
+  "n": 19528,
+  "share_good_with_sharing": 1.0,
+  "share_good_without_sharing": 1.0,
+  "odds_ratio_good_if_sharing": NaN,
+  "P": 1.0,
+  "table": [
+   [
+    6767,
+    0
+   ],
+   [
+    12761,
+    0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "pcrp_table6_commercial_offtargets": {
+  "panels": 12,
+  "antibodies": 7,
+  "targets": [
+   "FOSL1",
+   "RELA",
+   "STAT4",
+   "USF2",
+   "ZEB2"
+  ],
+  "n_ranked_offtarget_hits": 75,
+  "n_distinct_offtarget_proteins": 71,
+  "intended_target_rank": {
+   "Abgent / USF2 / Denatured": "1",
+   "Abgent / USF2 / Native": "1",
+   "CST / FOSL1 / Denatured": "18",
+   "CST / FOSL1 / Native": "7",
+   "LSBIO / STAT4 / Denatured": "6",
+   "LSBIO / STAT4 / Native": "2",
+   "LSBIO / ZEB2 / Denatured": "1",
+   "NOVUS / RELA / Denatured": ">50",
+   "NOVUS / RELA / Native": ">50",
+   "Santacruz / FOSL1 / Denatured": "8",
+   "Santacruz / FOSL1 / Native": "1"
+  },
+  "authors_note_similar_mw": 7,
+  "authors_note_similar_mw_proteins": [
+   "FKBP3",
+   "KIAA0515",
+   "MGLL",
+   "PRRC2B",
+   "TIAL1",
+   "WDR54"
+  ],
+  "authors_note_meaning": "Off-target binders not followed up by IB because the predicted mass of the expressed (tagged, sometimes partial) ORF construct was similar to that of the intended target (Supp. Table 6 'Notes'); the construct masses are in column 'Predicted Molecular weight (KDa)'.",
+  "within10_theoretical": {
+   "observed": 4,
+   "n": 75,
+   "pct": 5.3,
+   "expected_pct_mass_matched": 8.0,
+   "ratio_obs_exp": 0.67,
+   "poisson_binomial_p_greater": 0.8568468970218706
+  },
+  "within10_gel": {
+   "observed": 5,
+   "n": 75,
+   "expected_pct": 8.6,
+   "p_greater": 0.7790458042763306
+  },
+  "within20_theoretical": {
+   "observed": 11,
+   "n": 75,
+   "pct": 14.7,
+   "expected_pct_mass_matched": 16.1,
+   "ratio_obs_exp": 0.91,
+   "poisson_binomial_p_greater": 0.6762005352849912
+  },
+  "within20_gel": {
+   "observed": 14,
+   "n": 75,
+   "expected_pct": 17.4,
+   "p_greater": 0.4282683493346196
+  },
+  "examples_offtargets_within10": [
+   {
+    "Commercial source": "Abgent",
+    "Intended target": "USF2",
+    "HuProt Condition": "Denatured",
+    "HuProt Rank": "1",
+    "Name": "TAF7",
+    "binder_mw": "40.3",
+    "target_mw": "37.0",
+    "Notes": "nan",
+    "Validated by IP/IB": "nan"
+   },
+   {
+    "Commercial source": "NOVUS",
+    "Intended target": "RELA",
+    "HuProt Condition": "Denatured",
+    "HuProt Rank": "2",
+    "Name": "PDIA2",
+    "binder_mw": "58.2",
+    "target_mw": "60.2",
+    "Notes": "nan",
+    "Validated by IP/IB": "nan"
+   },
+   {
+    "Commercial source": "NOVUS",
+    "Intended target": "RELA",
+    "HuProt Condition": "Native",
+    "HuProt Rank": "5",
+    "Name": "ZNF326",
+    "binder_mw": "65.7",
+    "target_mw": "60.2",
+    "Notes": "nan",
+    "Validated by IP/IB": "No"
+   },
+   {
+    "Commercial source": "NOVUS",
+    "Intended target": "RELA",
+    "HuProt Condition": "Native",
+    "HuProt Rank": "9",
+    "Name": "PTPN5",
+    "binder_mw": "63.5",
+    "target_mw": "60.2",
+    "Notes": "nan",
+    "Validated by IP/IB": "nan"
+   }
+  ]
+ },
+ "pcrp_table8_mabs": {
+  "mabs": 2317,
+  "targets": 859,
+  "mapped_to_atlas": 858,
+  "wb_calls": {
+   "False": 1418,
+   "True": 598,
+   "never_tested": 301
+  },
+  "ip_calls": {
+   "True": 1352,
+   "False": 664,
+   "never_tested": 301
+  },
+  "proteins_with_wb_pass_mab": 349,
+  "wb_pass_rate_of_tested": 29.7,
+  "note": "Off-target identities for PCRP mAbs are not in the supplement (only z- and S-scores); see SOURCES.md.",
+  "S_score_median_wb_pass_vs_fail": [
+   38.64,
+   23.96,
+   3.9815675786277324e-05
+  ]
+ },
+ "pcrp_table17_IB_vs_denatured_huprot": {
+  "IBpos_pass": 27,
+  "IBpos_total": 47,
+  "IBneg_pass": 6,
+  "IBneg_total": 29,
+  "fisher_p": 0.002016513409268438
+ },
+ "abminer": {
+  "antibodies": 635,
+  "single_gene_mapped": 604,
+  "proteins": 479,
+  "band_results": {
+   "Single": 307,
+   "missing": 92,
+   "Multiple": 84,
+   "No Band": 57,
+   "Multiple w/ Target": 25,
+   "Multiple, Wrong MW": 23,
+   "Likely Wrong MW": 10,
+   "Wrong MW": 8,
+   "Multiple Possibly w/ Target": 7,
+   "Likely Single": 6,
+   "Likely Multiple": 6,
+   "Single, Wrong MW": 3,
+   "Multiple or No Band": 2,
+   "No Band or Wrong MW": 2,
+   "Multiple, Likely Wrong MW": 1,
+   "Not Single": 1,
+   "Single (faint)": 1
+  },
+  "validation_status": {
+   "Complete": 440,
+   "To rescreen": 103,
+   "Cued for western": 90,
+   "Not screened": 2
+  },
+  "validation_years": [
+   "01",
+   "02",
+   "03"
+  ],
+  "vendor_mw_vs_uniprot": {
+   "n": 599,
+   "within10_pct": 58.9,
+   "within20_pct": 72.8,
+   "vs_gel_within10_pct": 60.3,
+   "vs_gel_within20_pct": 80.0,
+   "note": "AbMiner MW is the vendor's stated MW ('confirmed by Western blotting'), not a measured band position."
+  },
+  "multiple_bands_vs_ECN": {
+   "n_single": 295,
+   "n_multiple": 106,
+   "median_ecn_multiple": 977.3,
+   "median_ecn_single": 920.5,
+   "mannwhitney_p": 0.39610525739412483,
+   "pct_multiple_by_priority": {
+    "elevated": {
+     "n": 119,
+     "pct": 26.1
+    },
+    "high": {
+     "n": 266,
+     "pct": 27.1
+    },
+    "routine": {
+     "n": 16,
+     "pct": 18.8
+    }
+   }
+  },
+  "proteins_with_single_band_antibody": 247
+ },
+ "cptc": {
+  "proteins_with_uniprot_cptc_xref": 403,
+  "portal_stats_2026_09": "986 antibodies, 611 antigen targets (DCTD Antibody Characterization Program page, updated 1 Sep 2026)",
+  "wb_categories_on_portal": [
+   "Western Blot - Tissue or Cell Lysate",
+   "Western Blot - Recombinant Protein or Peptide",
+   "Western Blot - Over-expressed transient protein in cell lysate",
+   "Western Blot - HPA - tissue or cell lysate"
+  ],
+  "wb_call_values": [
+   "Positive",
+   "Negative",
+   "Presumed Positive (with additional bands)"
+  ],
+  "obtained": false,
+  "reason": "Browse table loads through a session/CSRF-token POST endpoint (JavaScript); automated harvesting was not attempted. Per-antibody observed band sizes are shown only as annotated images, not as a table."
+ }
+}

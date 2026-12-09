@@ -1,0 +1,123 @@
+{
+ "bootstrap": [
+  {
+   "score": "neural residual (label-free)",
+   "claim_weighted_sensitivity_at_10pct": 0.7434782608695653,
+   "ci95_lo": 0.39862638055373445,
+   "ci95_hi": 0.9803940716911764,
+   "pct_bootstrap_gt0": NaN
+  },
+  {
+   "score": "RNA level (label-free)",
+   "claim_weighted_sensitivity_at_10pct": 0.6869565217391305,
+   "ci95_lo": 0.2814324476047904,
+   "ci95_hi": 0.9739805889782621,
+   "pct_bootstrap_gt0": NaN
+  },
+  {
+   "score": "trained logistic (expression; held-out protein)",
+   "claim_weighted_sensitivity_at_10pct": 0.6,
+   "ci95_lo": 0.274346932638332,
+   "ci95_hi": 0.9612151856763925,
+   "pct_bootstrap_gt0": NaN
+  },
+  {
+   "score": "trained neural network (expression; held-out protein)",
+   "claim_weighted_sensitivity_at_10pct": 0.691304347826087,
+   "ci95_lo": 0.16662371134020618,
+   "ci95_hi": 0.9543939049997162,
+   "pct_bootstrap_gt0": NaN
+  },
+  {
+   "score": "difference: neural residual minus RNA level (label-free)",
+   "claim_weighted_sensitivity_at_10pct": 0.05652173913043479,
+   "ci95_lo": -0.035378387689480914,
+   "ci95_hi": 0.5387302970017303,
+   "pct_bootstrap_gt0": 63.800000000000004
+  },
+  {
+   "score": "difference: neural residual minus trained logistic (expression; held-out protein)",
+   "claim_weighted_sensitivity_at_10pct": 0.14347826086956528,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.4142543171114597,
+   "pct_bootstrap_gt0": 81.55
+  },
+  {
+   "score": "difference: neural residual minus trained neural network (expression; held-out protein)",
+   "claim_weighted_sensitivity_at_10pct": 0.05217391304347829,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.5739449061510624,
+   "pct_bootstrap_gt0": 88.05
+  }
+ ],
+ "workload": {
+  "threshold_residual_log2": -1.1066342353820797,
+  "threshold_fold": 0.464376143916739,
+  "pct_all_modelled_pairs_flagged": 7.0209093421779984,
+  "pct_pairs_flagged_publication_weighted": 8.920168711217512,
+  "pct_flagged_among_pairs_with_rna_ge1": 5.043867438277369,
+  "pct_flagged_among_pairs_with_rna_lt1": 11.202034718229966,
+  "n_modelled_genes": 12000,
+  "n_lines": 1206,
+  "documented_caught_by_neural_not_rna": [
+   {
+    "gene": "PTEN",
+    "line": "LNCaP",
+    "n_claims": 2
+   },
+   {
+    "gene": "CDKN2A",
+    "line": "A-375",
+    "n_claims": 1
+   },
+   {
+    "gene": "TP53",
+    "line": "PC-3",
+    "n_claims": 1
+   },
+   {
+    "gene": "TP53",
+    "line": "SK-OV-3",
+    "n_claims": 9
+   }
+  ],
+  "documented_caught_by_rna_not_neural": [],
+  "documented_missed_by_both": [
+   {
+    "gene": "VHL",
+    "line": "786-O",
+    "n_claims": 1
+   },
+   {
+    "gene": "STK11",
+    "line": "A-549",
+    "n_claims": 2
+   },
+   {
+    "gene": "PTEN",
+    "line": "BT-549",
+    "n_claims": 2
+   },
+   {
+    "gene": "PTEN",
+    "line": "MDA-MB-468",
+    "n_claims": 5
+   },
+   {
+    "gene": "ATG5",
+    "line": "DU145",
+    "n_claims": 1
+   },
+   {
+    "gene": "BAX",
+    "line": "JURKAT",
+    "n_claims": 47
+   },
+   {
+    "gene": "CDKN2A",
+    "line": "T98G",
+    "n_claims": 1
+   }
+  ]
+ }
+}

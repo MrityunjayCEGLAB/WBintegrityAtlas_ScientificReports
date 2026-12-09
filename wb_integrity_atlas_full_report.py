@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
 """
-Western Blot Integrity Atlas: complete report generator
-=======================================================
+Western Blot Integrity Atlas: complete report with tables and plots (defensive use only).
 
-DEFENSIVE USE ONLY.
-
-This is the combined report runner for the Western Blot Integrity Atlas package.
-It preserves the command-line flags of wb_integrity_atlas_externalized.py and,
-from the same FASTA/configuration inputs, generates:
+Takes the same command-line flags and FASTA/configuration inputs as
+wb_integrity_atlas_externalized.py and writes:
 
 1. proteome_wb_integrity_atlas.csv
 2. mw_bin_summary.csv
@@ -15,8 +11,8 @@ from the same FASTA/configuration inputs, generates:
 4. four standalone plot PNG files in plots/
 5. western_blot_integrity_atlas_full_report_with_plots.pdf
 
-No pre-generated CSV is required. In particular, there is no --bin_csv flag.
-All tables and figures are generated internally from the FASTA and TSV inputs.
+All tables and figures are computed from the FASTA and TSV inputs; no pre-computed
+CSV (e.g. a bin table) is read.
 
 Dependencies:
     pip install pandas matplotlib reportlab
@@ -131,7 +127,7 @@ def normalize_report_dataframes(
     bins: pd.DataFrame,
     mal_df: Optional[pd.DataFrame] = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
-    """Normalize data types so report generation also works on reloaded CSVs."""
+    """Normalise data types so that the report can also be built from reloaded CSVs."""
     df = df.copy()
     bins = bins.copy()
     mal_df = pd.DataFrame() if mal_df is None else mal_df.copy()
@@ -185,7 +181,7 @@ def _save_figure(fig: plt.Figure, path: Path) -> None:
 
 
 def generate_plots(bins: pd.DataFrame, outdir: str) -> dict[str, str]:
-    """Generate the four figures used in the consolidated PDF."""
+    """Draw the four figures of the combined PDF."""
     plot_dir = Path(outdir) / PLOT_DIRNAME
     plot_dir.mkdir(parents=True, exist_ok=True)
 
@@ -211,7 +207,7 @@ def generate_plots(bins: pd.DataFrame, outdir: str) -> dict[str, str]:
     _save_figure(fig, path)
     paths["figure_2"] = str(path)
 
-    # Figure 3: crowded neighborhoods.
+    # Figure 3: crowded neighbourhoods.
     crowded = bins.nlargest(20, ["protein_count", "audit_burden_score"]).sort_values("protein_count")
     fig, ax = plt.subplots(figsize=(10.8, 6.5))
     bars = ax.barh(crowded["mw_bin_label"], crowded["protein_count"])
@@ -226,7 +222,7 @@ def generate_plots(bins: pd.DataFrame, outdir: str) -> dict[str, str]:
     _save_figure(fig, path)
     paths["figure_3"] = str(path)
 
-    # Figure 4: marker and signaling distributions over total protein density.
+    # Figure 4: marker and signalling distributions over total protein density.
     x = plot_bins["bin_start_kda"].to_numpy()
     density = plot_bins["protein_count"].to_numpy()
     marker = plot_bins["marker_count"].to_numpy()
@@ -257,7 +253,7 @@ def generate_plots(bins: pd.DataFrame, outdir: str) -> dict[str, str]:
     _save_figure(fig, path)
     paths["figure_4"] = str(path)
 
-    # Figure 5: audit burden, retaining the priority colors used in the prior report.
+    # Figure 5: audit burden, bars coloured by audit priority.
     priority_colors = {"routine": "#1f77b4", "elevated": "#ff7f0e", "high": "#2ca02c"}
     colors_for_bins = [priority_colors.get(str(v).lower(), "#7f7f7f") for v in plot_bins["audit_priority"]]
     fig, ax = plt.subplots(figsize=(10.8, 4.5))
@@ -387,7 +383,7 @@ def build_full_pdf(
     bin_kda: float,
     plot_paths: dict[str, str],
 ) -> str:
-    """Build the consolidated portrait-A4 report with figures and all tables."""
+    """Build the combined portrait-A4 report with figures and all tables."""
     df, bins, mal_df = normalize_report_dataframes(df, bins, mal_df)
     out_path = os.path.join(outdir, REPORT_FILENAME)
     doc = SimpleDocTemplate(
@@ -462,7 +458,7 @@ def build_full_pdf(
         story.append(Paragraph(caption, styles["Caption"]))
         story.append(_image_for_pdf(plot_paths[key], w, h))
 
-    # Compact score table retained from the plot report.
+    # Compact score table.
     story.append(PageBreak())
     story.append(Paragraph("Highest-audit molecular-weight neighborhoods: score summary", styles["Section"]))
     top_score = bins.sort_values(["audit_burden_score", "protein_count"], ascending=False).head(25)
@@ -479,7 +475,7 @@ def build_full_pdf(
         ])
     story.append(_make_table(rows, [3.1 * cm, 2.0 * cm, 2.3 * cm, 2.3 * cm, 3.2 * cm, 2.2 * cm], header_bg="#17324d", font_size=6.6))
 
-    # Detailed highest-audit table from the original full tabular report.
+    # Detailed table of the highest-audit bins.
     story.append(PageBreak())
     story.append(Paragraph("Highest-audit molecular-weight neighborhoods", styles["Section"]))
     story.append(
@@ -503,7 +499,7 @@ def build_full_pdf(
         ])
     story.append(_make_table(rows, [2.1 * cm, 0.65 * cm, 0.8 * cm, 0.75 * cm, 4.6 * cm, 1.2 * cm, 8.4 * cm], header_bg="#17324d", font_size=4.5))
 
-    # Common marker table retained from the earlier full report.
+    # Common marker proteins.
     story.append(PageBreak())
     story.append(Paragraph("Common loading/compartment markers present in this proteome file", styles["Section"]))
     markers = df[df.get("is_marker", False) == True].sort_values(["mw_kda", "gene_primary", "accession"]).copy()  # noqa: E712
@@ -540,7 +536,7 @@ def build_full_pdf(
         ])
     story.append(_make_table(rows, [2.05 * cm, 0.62 * cm, 0.78 * cm, 0.72 * cm, 4.65 * cm, 1.15 * cm, 8.35 * cm], header_bg="#244c2a", font_size=4.4))
 
-    # Protein table from original report, first 120 records.
+    # Protein table, first 120 records.
     story.append(PageBreak())
     story.append(Paragraph("Proteins sorted from lowest to highest molecular weight", styles["Section"]))
     story.append(Paragraph("The PDF shows the first 120 proteins. The complete table is in proteome_wb_integrity_atlas.csv.", styles["BodySmall"]))
@@ -558,7 +554,7 @@ def build_full_pdf(
         ])
     story.append(_make_table(rows, [1.2 * cm, 1.65 * cm, 1.85 * cm, 5.2 * cm, 2.15 * cm, 2.8 * cm, 4.1 * cm], header_bg="#4b2c62", font_size=4.35))
 
-    # Malpractice table from original report.
+    # Reported malpractice cases.
     if not mal_df.empty:
         story.append(PageBreak())
         story.append(Paragraph("Reported western-blot malpractice cases mapped to MW bins", styles["Section"]))
@@ -669,7 +665,7 @@ def main(argv=None) -> int:
     for key, value in paths.items():
         print(f"  {key}: {value}")
     print(f"Proteins parsed: {len(df):,}; MW bins: {len(bins):,}")
-    print("No --bin_csv input was used; all tables and figures were generated internally.")
+    print("All tables and figures were computed from the FASTA and TSV inputs.")
     return 0
 
 

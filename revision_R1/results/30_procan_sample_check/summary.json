@@ -1,0 +1,44 @@
+{
+ "procan_cell_lines": 947,
+ "procan_proteins": 8498,
+ "claim_genes_quantified_in_procan": [
+  "ATG5",
+  "BAX",
+  "CASP3",
+  "CDH1",
+  "CDKN2A",
+  "STAT3",
+  "TP53",
+  "VHL"
+ ],
+ "claims_total": 230,
+ "claims_with_line_in_procan": 198,
+ "claims_compared": 176,
+ "claim_combinations_compared": 14,
+ "results": [
+  {
+   "evidence": "protein",
+   "sensitivity_on_compared_claims": 0.7329545454545454,
+   "reference_flag_rate": 0.2810020900104848,
+   "LR_plus": 2.6083597649654395
+  },
+  {
+   "evidence": "rna",
+   "sensitivity_on_compared_claims": 0.3181818181818182,
+   "reference_flag_rate": 0.0467009290923571,
+   "LR_plus": 6.813179616888834
+  },
+  {
+   "evidence": "rna OR protein",
+   "sensitivity_on_compared_claims": 0.7329545454545454,
+   "reference_flag_rate": NaN,
+   "LR_plus": NaN
+  },
+  {
+   "evidence": "rna AND protein",
+   "sensitivity_on_compared_claims": 0.3181818181818182,
+   "reference_flag_rate": NaN,
+   "LR_plus": NaN
+  }
+ ]
+}

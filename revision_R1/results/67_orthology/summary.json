@@ -1,0 +1,479 @@
+{
+ "min_support": 3,
+ "definition": "reciprocal best-supported one-to-one pairs supported by >= 3 HCOP resources",
+ "transfer": [
+  {
+   "species": "mouse",
+   "matching": "HCOP, all entries",
+   "n_orthologs": 16699,
+   "median_abs_delta_mw_kda": 0.2914773999999909,
+   "pct_within_2kDa": 85.24462542667226,
+   "class_concordance_pct": 92.08335828492724,
+   "kappa_priority_class": 0.842322468411751,
+   "pct_human_high_also_high": 94.40648628951443,
+   "spearman_ecn_percentile": 0.9727213903433064,
+   "median_ecn_frac_ratio": 0.9668252364035237,
+   "kappa_ci": [
+    0.8344668450567677,
+    0.8501572676766365
+   ]
+  },
+  {
+   "species": "mouse",
+   "matching": "HCOP, Swiss-Prot only",
+   "n_orthologs": 15495,
+   "median_abs_delta_mw_kda": 0.2742337999999336,
+   "pct_within_2kDa": 86.5053242981607,
+   "class_concordance_pct": 92.18457566957083,
+   "kappa_priority_class": 0.843820287891045,
+   "pct_human_high_also_high": 94.5675622671112,
+   "spearman_ecn_percentile": 0.9740536716685277,
+   "median_ecn_frac_ratio": 0.9653904530897255,
+   "kappa_ci": [
+    0.8357479885706384,
+    0.8523093688502265
+   ]
+  },
+  {
+   "species": "mouse",
+   "matching": "same gene symbol, Swiss-Prot only (previous)",
+   "n_orthologs": 15855,
+   "median_abs_delta_mw_kda": 0.27723409999999404,
+   "pct_within_2kDa": 86.40807316304006,
+   "class_concordance_pct": 92.04036581520026,
+   "kappa_priority_class": 0.8409968005638384,
+   "pct_human_high_also_high": 94.42101226993866,
+   "spearman_ecn_percentile": 0.9728586731152934,
+   "median_ecn_frac_ratio": 0.9653358902792518,
+   "kappa_ci": NaN
+  },
+  {
+   "species": "chicken",
+   "matching": "HCOP, all entries",
+   "n_orthologs": 11666,
+   "median_abs_delta_mw_kda": 1.3637793999999914,
+   "pct_within_2kDa": 58.040459454825985,
+   "class_concordance_pct": 81.33893365335162,
+   "kappa_priority_class": 0.6563076393963051,
+   "pct_human_high_also_high": 82.97959742571545,
+   "spearman_ecn_percentile": 0.9234189253198272,
+   "median_ecn_frac_ratio": 1.0347668922517845,
+   "kappa_ci": [
+    0.6441224711004765,
+    0.6693254072124942
+   ]
+  },
+  {
+   "species": "chicken",
+   "matching": "HCOP, Swiss-Prot only",
+   "n_orthologs": 1501,
+   "median_abs_delta_mw_kda": 0.5335500000000124,
+   "pct_within_2kDa": 76.94870086608927,
+   "class_concordance_pct": 80.27981345769487,
+   "kappa_priority_class": 0.5870927929711278,
+   "pct_human_high_also_high": 82.64150943396227,
+   "spearman_ecn_percentile": 0.8626013975591948,
+   "median_ecn_frac_ratio": 1.0377686291037354,
+   "kappa_ci": [
+    0.546992070851862,
+    0.6276544148825607
+   ]
+  },
+  {
+   "species": "chicken",
+   "matching": "same gene symbol, Swiss-Prot only (previous)",
+   "n_orthologs": 2027,
+   "median_abs_delta_mw_kda": 0.5780609999999484,
+   "pct_within_2kDa": 76.46768623581647,
+   "class_concordance_pct": 79.97039960532807,
+   "kappa_priority_class": 0.5806706216908774,
+   "pct_human_high_also_high": 81.69209431345354,
+   "spearman_ecn_percentile": 0.8623036370805375,
+   "median_ecn_frac_ratio": 1.0384704786800216,
+   "kappa_ci": NaN
+  },
+  {
+   "species": "cow",
+   "matching": "HCOP, all entries",
+   "n_orthologs": 16286,
+   "median_abs_delta_mw_kda": 0.37439340000001664,
+   "pct_within_2kDa": 75.46972860125261,
+   "class_concordance_pct": 84.12133120471572,
+   "kappa_priority_class": 0.6957288829043609,
+   "pct_human_high_also_high": 84.67508181393174,
+   "spearman_ecn_percentile": 0.9444565847392227,
+   "median_ecn_frac_ratio": 0.9989806439048938,
+   "kappa_ci": [
+    0.6853709224736684,
+    0.7074472214225505
+   ]
+  },
+  {
+   "species": "cow",
+   "matching": "HCOP, Swiss-Prot only",
+   "n_orthologs": 5071,
+   "median_abs_delta_mw_kda": 0.13129409999999098,
+   "pct_within_2kDa": 91.44153027016367,
+   "class_concordance_pct": 82.05482153421416,
+   "kappa_priority_class": 0.548233192854452,
+   "pct_human_high_also_high": 82.26915520628684,
+   "spearman_ecn_percentile": 0.8821013945321036,
+   "median_ecn_frac_ratio": 1.0085483337293206,
+   "kappa_ci": [
+    0.5235163582973481,
+    0.5754423463682504
+   ]
+  },
+  {
+   "species": "cow",
+   "matching": "same gene symbol, Swiss-Prot only (previous)",
+   "n_orthologs": 5776,
+   "median_abs_delta_mw_kda": 0.13825770000001114,
+   "pct_within_2kDa": 91.34349030470914,
+   "class_concordance_pct": 82.44459833795014,
+   "kappa_priority_class": 0.5598018919713577,
+   "pct_human_high_also_high": 82.80572419774501,
+   "spearman_ecn_percentile": 0.8879050253499309,
+   "median_ecn_frac_ratio": 1.0085022211366703,
+   "kappa_ci": NaN
+  },
+  {
+   "species": "fruitfly",
+   "matching": "HCOP, all entries",
+   "n_orthologs": 4085,
+   "median_abs_delta_mw_kda": 3.40076030000008,
+   "pct_within_2kDa": 38.65361077111383,
+   "class_concordance_pct": 75.10403916768665,
+   "kappa_priority_class": 0.5672574833832797,
+   "pct_human_high_also_high": 76.67318982387475,
+   "spearman_ecn_percentile": 0.8581822112123325,
+   "median_ecn_frac_ratio": 0.9724971969481808,
+   "kappa_ci": [
+    0.5449455176297702,
+    0.5874048187250777
+   ]
+  },
+  {
+   "species": "fruitfly",
+   "matching": "HCOP, Swiss-Prot only",
+   "n_orthologs": 2207,
+   "median_abs_delta_mw_kda": 2.923949600000057,
+   "pct_within_2kDa": 40.734028092433164,
+   "class_concordance_pct": 76.25736293611237,
+   "kappa_priority_class": 0.5862334466437471,
+   "pct_human_high_also_high": 77.7536231884058,
+   "spearman_ecn_percentile": 0.862871553113133,
+   "median_ecn_frac_ratio": 0.9773832608826128,
+   "kappa_ci": [
+    0.5561411978467766,
+    0.613788886153793
+   ]
+  },
+  {
+   "species": "fruitfly",
+   "matching": "same gene symbol, Swiss-Prot only (previous)",
+   "n_orthologs": 792,
+   "median_abs_delta_mw_kda": 2.7955304500000437,
+   "pct_within_2kDa": 41.41414141414141,
+   "class_concordance_pct": 75.63131313131312,
+   "kappa_priority_class": 0.5499271255060728,
+   "pct_human_high_also_high": 78.26086956521739,
+   "spearman_ecn_percentile": 0.7671549101595951,
+   "median_ecn_frac_ratio": 1.0152692440049242,
+   "kappa_ci": NaN
+  },
+  {
+   "species": "yeast",
+   "matching": "HCOP, all entries",
+   "n_orthologs": 2045,
+   "median_abs_delta_mw_kda": 3.8270081000000076,
+   "pct_within_2kDa": 34.96332518337408,
+   "class_concordance_pct": 47.237163814180924,
+   "kappa_priority_class": 0.1723886634513213,
+   "pct_human_high_also_high": 49.92897727272727,
+   "spearman_ecn_percentile": 0.8186341302580757,
+   "median_ecn_frac_ratio": 1.0010819154588935,
+   "kappa_ci": [
+    0.14579124167733526,
+    0.19853450918555643
+   ]
+  },
+  {
+   "species": "yeast",
+   "matching": "HCOP, Swiss-Prot only",
+   "n_orthologs": 2045,
+   "median_abs_delta_mw_kda": 3.8270081000000076,
+   "pct_within_2kDa": 34.96332518337408,
+   "class_concordance_pct": 47.237163814180924,
+   "kappa_priority_class": 0.1723886634513213,
+   "pct_human_high_also_high": 49.92897727272727,
+   "spearman_ecn_percentile": 0.8186341302580757,
+   "median_ecn_frac_ratio": 1.0010819154588935,
+   "kappa_ci": [
+    0.14566948245415964,
+    0.19877340449192477
+   ]
+  },
+  {
+   "species": "yeast",
+   "matching": "same gene symbol, Swiss-Prot only (previous)",
+   "n_orthologs": 720,
+   "median_abs_delta_mw_kda": 6.347470799999989,
+   "pct_within_2kDa": 25.555555555555554,
+   "class_concordance_pct": 42.083333333333336,
+   "kappa_priority_class": 0.10326598270686799,
+   "pct_human_high_also_high": 41.14173228346456,
+   "spearman_ecn_percentile": 0.5498141352682455,
+   "median_ecn_frac_ratio": 1.0175945208097223,
+   "kappa_ci": NaN
+  }
+ ],
+ "symbol_vs_hcop": [
+  {
+   "species": "mouse",
+   "symbol_pairs": 15855,
+   "symbol_pairs_hcop_orthologue": 15226,
+   "symbol_pairs_any_hcop_support": 15407,
+   "hcop_pairs": 16699,
+   "pct_species_proteins_with_orthologue": 76.41513750972406
+  },
+  {
+   "species": "chicken",
+   "symbol_pairs": 2027,
+   "symbol_pairs_hcop_orthologue": 1495,
+   "symbol_pairs_any_hcop_support": 1561,
+   "hcop_pairs": 11666,
+   "pct_species_proteins_with_orthologue": 63.498802525582406
+  },
+  {
+   "species": "cow",
+   "symbol_pairs": 5776,
+   "symbol_pairs_hcop_orthologue": 5047,
+   "symbol_pairs_any_hcop_support": 5115,
+   "hcop_pairs": 16286,
+   "pct_species_proteins_with_orthologue": 71.7002729594083
+  },
+  {
+   "species": "fruitfly",
+   "symbol_pairs": 792,
+   "symbol_pairs_hcop_orthologue": 556,
+   "symbol_pairs_any_hcop_support": 635,
+   "hcop_pairs": 4085,
+   "pct_species_proteins_with_orthologue": 29.56502858797134
+  },
+  {
+   "species": "yeast",
+   "symbol_pairs": 720,
+   "symbol_pairs_hcop_orthologue": 345,
+   "symbol_pairs_any_hcop_support": 427,
+   "hcop_pairs": 2045,
+   "pct_species_proteins_with_orthologue": 33.71249587866799
+  }
+ ],
+ "coverage": [
+  {
+   "species": "chicken",
+   "n_proteins": 18372,
+   "n_orthologue_pairs": 11666,
+   "n_with_measured_human_orthologue": 5909,
+   "pct_with_measured_human_orthologue": 32.16307424341389,
+   "median_identity": 0.7506775067750677,
+   "pct_identity_ge_0_70": 61.127094262988656,
+   "pct_of_all_proteins_transferable_ge_0_70": 19.660352710646634
+  },
+  {
+   "species": "cow",
+   "n_proteins": 22714,
+   "n_orthologue_pairs": 16286,
+   "n_with_measured_human_orthologue": 7254,
+   "pct_with_measured_human_orthologue": 31.93625077044994,
+   "median_identity": 0.9094483064861885,
+   "pct_identity_ge_0_70": 92.94182519988972,
+   "pct_of_all_proteins_transferable_ge_0_70": 29.68213436647002
+  },
+  {
+   "species": "fruitfly",
+   "n_proteins": 13817,
+   "n_orthologue_pairs": 4085,
+   "n_with_measured_human_orthologue": 2844,
+   "pct_with_measured_human_orthologue": 20.583339364550916,
+   "median_identity": 0.4176510820268664,
+   "pct_identity_ge_0_70": 9.071729957805907,
+   "pct_of_all_proteins_transferable_ge_0_70": 1.8672649634508214
+  },
+  {
+   "species": "yeast",
+   "n_proteins": 6066,
+   "n_orthologue_pairs": 2045,
+   "n_with_measured_human_orthologue": 1717,
+   "pct_with_measured_human_orthologue": 28.305308275634687,
+   "median_identity": 0.32113821138211385,
+   "pct_identity_ge_0_70": 1.68899242865463,
+   "pct_of_all_proteins_transferable_ge_0_70": 0.4780745136828223
+  }
+ ],
+ "mouse_gel_shift": [
+  {
+   "dataset": "mouse PUMBA NIH3T3 (reproducible)",
+   "subset": "all",
+   "n": 5202,
+   "median_identity": 0.9175693469542288,
+   "pct_within10_theoretical": 68.1276432141484,
+   "pct_within10_transfer": 96.0399846212995,
+   "pct_within10_human_model": 87.87004998077663,
+   "diff_transfer_vs_theor_pp": 27.912341407151096,
+   "ci_lo": 26.70078815840061,
+   "ci_hi": 29.27720107650903
+  },
+  {
+   "dataset": "mouse PUMBA NIH3T3 (reproducible)",
+   "subset": "identity >= 0.90",
+   "n": 3017,
+   "median_identity": 0.958128078817734,
+   "pct_within10_theoretical": 72.42293669207822,
+   "pct_within10_transfer": 98.54159761352336,
+   "pct_within10_human_model": 90.95127610208816,
+   "diff_transfer_vs_theor_pp": 26.118660921445148,
+   "ci_lo": 24.559993370898233,
+   "ci_hi": 27.70964534305601
+  },
+  {
+   "dataset": "mouse PUMBA NIH3T3 (reproducible)",
+   "subset": "identity 0.70-0.90",
+   "n": 1998,
+   "median_identity": 0.8409747766684184,
+   "pct_within10_theoretical": 63.51351351351351,
+   "pct_within10_transfer": 94.14414414414415,
+   "pct_within10_human_model": 85.13513513513513,
+   "diff_transfer_vs_theor_pp": 30.63063063063064,
+   "ci_lo": 28.27827827827828,
+   "ci_hi": 32.884134134134136
+  },
+  {
+   "dataset": "mouse PUMBA NIH3T3 (reproducible)",
+   "subset": "identity >= 0.70",
+   "n": 5015,
+   "median_identity": 0.921875,
+   "pct_within10_theoretical": 68.87337986041875,
+   "pct_within10_transfer": 96.78963110667996,
+   "pct_within10_human_model": 88.63409770687937,
+   "diff_transfer_vs_theor_pp": 27.916251246261215,
+   "ci_lo": 26.64007976071785,
+   "ci_hi": 29.292622133599203
+  },
+  {
+   "dataset": "mouse PUMBA NIH3T3 (reproducible)",
+   "subset": "identity < 0.70",
+   "n": 187,
+   "median_identity": 0.6422535211267606,
+   "pct_within10_theoretical": 48.1283422459893,
+   "pct_within10_transfer": 75.93582887700535,
+   "pct_within10_human_model": 67.37967914438502,
+   "diff_transfer_vs_theor_pp": 27.807486631016047,
+   "ci_lo": 19.25133689839572,
+   "ci_hi": 35.82887700534759
+  },
+  {
+   "dataset": "mouse ESBL mpkCCD (ratio 0.33-3)",
+   "subset": "all",
+   "n": 4338,
+   "median_identity": 0.9226190476190477,
+   "pct_within10_theoretical": 46.35776855693868,
+   "pct_within10_transfer": 53.3195020746888,
+   "pct_within10_human_model": 49.67727063162748,
+   "diff_transfer_vs_theor_pp": 6.961733517750113,
+   "ci_lo": 5.278354080221298,
+   "ci_hi": 8.529276164130934
+  },
+  {
+   "dataset": "mouse ESBL mpkCCD (ratio 0.33-3)",
+   "subset": "identity >= 0.90",
+   "n": 2588,
+   "median_identity": 0.9607150630181437,
+   "pct_within10_theoretical": 52.125193199381755,
+   "pct_within10_transfer": 56.76197836166924,
+   "pct_within10_human_model": 53.01391035548686,
+   "diff_transfer_vs_theor_pp": 4.636785162287483,
+   "ci_lo": 2.6275115919629055,
+   "ci_hi": 6.761978361669241
+  },
+  {
+   "dataset": "mouse ESBL mpkCCD (ratio 0.33-3)",
+   "subset": "identity 0.70-0.90",
+   "n": 1618,
+   "median_identity": 0.8414634146341463,
+   "pct_within10_theoretical": 38.0716934487021,
+   "pct_within10_transfer": 49.567367119901114,
+   "pct_within10_human_model": 45.611866501854145,
+   "diff_transfer_vs_theor_pp": 11.495673671199015,
+   "ci_lo": 8.590852904820768,
+   "ci_hi": 14.462299134734241
+  },
+  {
+   "dataset": "mouse ESBL mpkCCD (ratio 0.33-3)",
+   "subset": "identity >= 0.70",
+   "n": 4206,
+   "median_identity": 0.9257986858502323,
+   "pct_within10_theoretical": 46.718972895863054,
+   "pct_within10_transfer": 53.99429386590585,
+   "pct_within10_human_model": 50.16642891107941,
+   "diff_transfer_vs_theor_pp": 7.275320970042798,
+   "ci_lo": 5.563480741797439,
+   "ci_hi": 8.940204469805039
+  },
+  {
+   "dataset": "mouse ESBL mpkCCD (ratio 0.33-3)",
+   "subset": "identity < 0.70",
+   "n": 132,
+   "median_identity": 0.6478555086964911,
+   "pct_within10_theoretical": 34.84848484848485,
+   "pct_within10_transfer": 31.818181818181817,
+   "pct_within10_human_model": 34.090909090909086,
+   "diff_transfer_vs_theor_pp": -3.030303030303033,
+   "ci_lo": -12.121212121212121,
+   "ci_hi": 6.0606060606060606
+  }
+ ],
+ "mass_divergence": [
+  {
+   "species": "mouse",
+   "n_pairs": 16699,
+   "JS_divergence_2kDa": 0.0013269856955319698,
+   "wasserstein_kDa": 0.33201697907779026,
+   "median_mw_human": 49.51754257999986,
+   "median_mw_other": 49.381517079999945
+  },
+  {
+   "species": "chicken",
+   "n_pairs": 11666,
+   "JS_divergence_2kDa": 0.003133622076332838,
+   "wasserstein_kDa": 0.8645235179530334,
+   "median_mw_human": 53.667028229999886,
+   "median_mw_other": 54.46627362999987
+  },
+  {
+   "species": "cow",
+   "n_pairs": 16286,
+   "JS_divergence_2kDa": 0.0018427548150598046,
+   "wasserstein_kDa": 0.38362374609480593,
+   "median_mw_human": 49.96627192999989,
+   "median_mw_other": 50.46190187999994
+  },
+  {
+   "species": "fruitfly",
+   "n_pairs": 4085,
+   "JS_divergence_2kDa": 0.017694753829498876,
+   "wasserstein_kDa": 3.9850120886267026,
+   "median_mw_human": 52.948889779999895,
+   "median_mw_other": 56.66785077999993
+  },
+  {
+   "species": "yeast",
+   "n_pairs": 2045,
+   "JS_divergence_2kDa": 0.024157504704054308,
+   "wasserstein_kDa": 1.8272448238826304,
+   "median_mw_human": 47.484895279999925,
+   "median_mw_other": 48.13137337999993
+  }
+ ]
+}

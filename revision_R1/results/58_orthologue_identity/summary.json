@@ -1,0 +1,63 @@
+{
+ "cow": {
+  "n_proteins": 22714,
+  "n_with_measured_human_counterpart_by_symbol": 8466,
+  "pct_with_measured_human_counterpart": 37.27216694549617,
+  "n_identity_sampled": 1500,
+  "median_identity": 0.9032501336892286,
+  "pct_identity_ge_0_70": 90.53333333333333,
+  "pct_identity_ge_0_90": 51.26666666666667,
+  "pct_of_all_proteins_transferable_ge_0_70": 33.74373514132253
+ },
+ "chicken": {
+  "n_proteins": 18372,
+  "n_with_measured_human_counterpart_by_symbol": 6930,
+  "pct_with_measured_human_counterpart": 37.720444154147614,
+  "n_identity_sampled": 1500,
+  "median_identity": 0.7467828164549476,
+  "pct_identity_ge_0_70": 60.46666666666667,
+  "pct_identity_ge_0_90": 16.466666666666665,
+  "pct_of_all_proteins_transferable_ge_0_70": 22.80829523187459
+ },
+ "fruitfly": {
+  "n_proteins": 13817,
+  "n_with_measured_human_counterpart_by_symbol": 1181,
+  "pct_with_measured_human_counterpart": 8.547441557501628,
+  "n_identity_sampled": 1181,
+  "median_identity": 0.3889980353634578,
+  "pct_identity_ge_0_70": 7.790008467400508,
+  "pct_identity_ge_0_90": 0.5927180355630821,
+  "pct_of_all_proteins_transferable_ge_0_70": 0.6658464210754867
+ },
+ "yeast": {
+  "n_proteins": 6066,
+  "n_with_measured_human_counterpart_by_symbol": 539,
+  "pct_with_measured_human_counterpart": 8.885591823277283,
+  "n_identity_sampled": 539,
+  "median_identity": 0.2430939226519337,
+  "pct_identity_ge_0_70": 0.7421150278293136,
+  "pct_identity_ge_0_90": 0.0,
+  "pct_of_all_proteins_transferable_ge_0_70": 0.06594131223211341
+ },
+ "mouse_independent_test_gain_by_identity": {
+  "identity >= 0.90": {
+   "diff_pp": 4.758250191864928,
+   "ci_lo": 2.762854950115119,
+   "ci_hi": 6.830391404451267,
+   "n": 2606
+  },
+  "identity 0.70-0.90": {
+   "diff_pp": 11.458333333333332,
+   "ci_lo": 8.63970588235294,
+   "ci_hi": 14.399509803921568,
+   "n": 1632
+  },
+  "identity < 0.70": {
+   "diff_pp": -2.2058823529411766,
+   "ci_lo": -11.047794117647056,
+   "ci_hi": 6.61764705882353,
+   "n": 136
+  }
+ },
+ "decision": "Gel masses are not transferred to cow, chicken, fruit fly or yeast: no measured gel masses exist to test a transfer in these species, the mouse test shows that the gain disappears below 70% identity, and most of their proteins either lack a symbol-matched human counterpart with a measured gel mass or fall below that identity. The atlas for these species uses theoretical masses, as in the submitted analyses (Tables 2, S1, S2)."
+}

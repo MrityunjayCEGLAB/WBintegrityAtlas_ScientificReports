@@ -1,0 +1,105 @@
+{
+ "claim": [
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "expression_only",
+   "model": "neural network (MLP 16-8, 5 seeds)",
+   "AUC": 0.8355247195679268,
+   "AUC_claim_weighted": 0.8220928090171782,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.691304347826087
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "combined_expression+MW",
+   "model": "neural network (MLP 16-8, 5 seeds)",
+   "AUC": 0.8785110095554631,
+   "AUC_claim_weighted": 0.8888540669424323,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.6173913043478261
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "MW_only",
+   "model": "neural network (MLP 16-8, 5 seeds)",
+   "AUC": 0.6488458662235148,
+   "AUC_claim_weighted": 0.5571490760643775,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.008695652173913044
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "MW_only",
+   "model": "logistic (step 19)",
+   "AUC": 0.6663514748649773,
+   "AUC_claim_weighted": 0.5100088509961886,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.008695652173913
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "MW_only",
+   "model": "boosting (step 19)",
+   "AUC": 0.6463032820938928,
+   "AUC_claim_weighted": 0.5224930908039956,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.008695652173913
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "expression_only",
+   "model": "logistic (step 19)",
+   "AUC": 0.8387785625259659,
+   "AUC_claim_weighted": 0.8152045663915031,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.6
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "expression_only",
+   "model": "boosting (step 19)",
+   "AUC": 0.8461869547154134,
+   "AUC_claim_weighted": 0.817478730514261,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.591304347826087
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "combined_expression+MW",
+   "model": "logistic (step 19)",
+   "AUC": 0.8711873701703364,
+   "AUC_claim_weighted": 0.802261881107639,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.4913043478260869
+  },
+  {
+   "task": "claim implausibility (230 claims; leave-one-protein-out)",
+   "features": "combined_expression+MW",
+   "model": "boosting (step 19)",
+   "AUC": 0.863946821769838,
+   "AUC_claim_weighted": 0.7621565723162516,
+   "claim_weighted_sensitivity_at_10pct_flag_rate": 0.4478260869565217
+  }
+ ],
+ "migration": [
+  {
+   "task": "migration shift (7,648 PUMBA proteins; 5-fold grouped)",
+   "features": "sequence + UniProt annotations (17)",
+   "model": "neural network (MLP 32-16, 5 seeds)",
+   "R2": 0.30980631358963684,
+   "spearman": 0.716258390162733,
+   "pct_within10_predicted": 79.64173640167364,
+   "pct_within10_theoretical": 62.85303347280335
+  },
+  {
+   "task": "migration shift (7,648 PUMBA proteins; 5-fold grouped)",
+   "features": "sequence + UniProt annotations (17)",
+   "model": "ridge regression (step 24)",
+   "R2": 0.2758601525556823,
+   "spearman": 0.6988721751548499,
+   "pct_within10_predicted": 77.8373430962343,
+   "pct_within10_theoretical": 62.85303347280335
+  },
+  {
+   "task": "migration shift (7,648 PUMBA proteins; 5-fold grouped)",
+   "features": "sequence + UniProt annotations (17)",
+   "model": "gradient boosting (step 24)",
+   "R2": 0.3051630833754494,
+   "spearman": 0.7225376869023168,
+   "pct_within10_predicted": 79.85094142259415,
+   "pct_within10_theoretical": 62.85303347280335
+  }
+ ]
+}

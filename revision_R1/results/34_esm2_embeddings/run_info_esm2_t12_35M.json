@@ -1,0 +1,11 @@
+{
+ "model": "esm2_t12_35M_UR50D",
+ "esm_version": "2.0.0",
+ "torch": "2.15.0+cpu",
+ "n_proteins": 20652,
+ "dim": 480,
+ "n_chunks": 23730,
+ "window": 1022,
+ "pooling": "mean over residues of the final layer, length-weighted across windows",
+ "seconds": 9804
+}
