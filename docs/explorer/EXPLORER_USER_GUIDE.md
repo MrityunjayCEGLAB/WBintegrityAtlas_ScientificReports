@@ -19,7 +19,7 @@ The Explorer is an evidence-prioritisation aid. A high audit priority, a flag or
 > 8. Copy the list under **What to ask for** at the bottom of the evidence profile.
 >
 > **Other tasks:**
-> - **Mass of a band from the ladder:** use **Check a band**, then **Estimate the band mass from the ladder**. Type `kDa distance` per marker, or load the blot image and click the markers and the band, then press **Estimate mass**.
+> - **Is the band on an uncropped blot the claimed protein?** Use **Check a band**, then **Estimate the band mass from the ladder**. Load the blot image, click the markers and the band (or type `kDa distance` per marker), press **Estimate mass** and **Use … kDa as the band mass**, then choose the claimed protein. **Band position: consistent** or **outside ±10%** gives the answer (workflow B; worked example in section 5).
 > - **Everything about one protein:** use **Look up a protein**, search, and click the row.
 > - **Crowded mass regions:** use **Neighbourhoods**.
 >
@@ -72,13 +72,19 @@ The rest of this guide gives step-by-step workflows, every input and option, and
    - **Known fragments** and **Modifications and isoforms:** could they explain an unexpected band?
 8. Copy the items under **What to ask for** into the request to the authors.
 
-**B. Read the mass of a band from an uncropped blot**
+**B. Test a band on an uncropped blot against the claimed protein**
+
+You need the full, uncropped image of the blot (or of the stained gel) that shows the molecular-weight marker lane and the lane with the band, and the masses of the marker bands (from the figure labels or the ladder's product sheet).
 1. Open the **Check a band (MW query)** tab and expand **Estimate the band mass from the ladder**.
-2. Either type each marker as `kDa distance`, one per line, and the distance of the band; or open **Measure the positions on a blot image**, choose the image, type the marker masses from top to bottom, click the marker bands in order and then the band.
-3. Press **Estimate mass**. Check that the band lies within the ladder range; the estimate is interpolated between the two neighbouring markers.
-4. Press **Use … kDa as the band mass**. The band check then lists the crowding at that mass and the 25 closest proteins.
-5. To test the band against a claimed protein, type the protein in **Claimed protein** and click the suggestion. The band mass you took from the ladder (or typed) is kept, and the evidence profile reports whether the band lies where that protein can run (band-position test: within 10% of its theoretical or gel mass, or of its prediction interval); a band outside these positions makes the claim *contradicted*.
-5. To weight the candidates by the cell line used, take this mass to the **Sample check** (workflow A, step 4).
+2. Enter the positions, in one of two ways:
+   - **click on the image:** open **Measure the positions on a blot image**, choose the image file (it stays in your browser and is not uploaded), type the marker masses from top to bottom, click the centre of each marker band in that order, then the centre of the band (after the last marker the tool switches to the band of interest by itself); or
+   - **type them:** one marker per line as `kDa distance` (distance from the top, in pixels, mm or Rf, the same unit throughout), and the distance of the band.
+3. Press **Estimate mass**. Read the apparent mass and the two markers that bracket the band. If the tool warns that the band lies outside the ladder (an extrapolation) or that the straight-line check differs by more than 10%, treat the estimate with caution.
+4. Press **Use … kDa as the band mass**. The band check lists the crowding at that mass and the 25 closest proteins, which are the proteins that could produce a band of this size.
+5. Type the claimed protein in **Claimed protein** and click the suggestion. The band mass from the ladder is kept, and the section **Claimed protein against this band** shows the evidence profile of that protein at the band mass. Its first line, **Layers at a glance**, reads:
+   - **Band position: consistent** when the band lies within 10% of a position where the protein runs (its gel mass measured by PUMBA, its predicted gel mass with the 80% prediction interval, or its theoretical mass);
+   - **Band position: outside ±10%** otherwise, which makes the overall status **contradicted**: the band is unlikely to be this protein unless a known fragment, isoform or modification (listed further down the profile) explains the shift.
+6. To weight the candidates by the cell line used and check that the protein is expressed there, take this mass to the **Sample check** (workflow A, step 4).
 
 **C. Look up a protein before or during review**
 1. Open **Look up a protein**, type a gene symbol, accession or name, and press **Search**.
@@ -262,7 +268,7 @@ Measured masses are always used where they exist. The full procedure is given in
 - **Observed or claimed MW (kDa):** the mass of the band.
 - **Sigma (kDa):** the width of the Gaussian comparison used for the ECN (default 1 kDa).
 - **Hard window delta (kDa):** the half-width of the window used to count nearby proteins (default ±2 kDa).
-- **Claimed protein (optional):** type a name, then click a suggestion. Its mass is entered and the check runs automatically.
+- **Claimed protein (optional):** type a name, then click a suggestion. If no band mass has been typed or taken from the ladder, the protein's own mass is entered and the check runs at that mass. If a band mass was typed or taken from the ladder, it is kept and the band is tested against the chosen protein (section **Claimed protein against this band**; see the worked example below).
 
 ### Ladder tool: estimating the band mass from an uncropped blot
 Open **"Estimate the band mass from the ladder"**:
@@ -304,6 +310,19 @@ Positions can also be read directly from an image of the blot instead of being m
 6. Press **Estimate mass**.
 
 The distances are pixel positions from the top of the image, so any image resolution can be used. Use the original, uncropped image, because cropping or rescaling between the ladder and the sample lanes would invalidate the calibration. Use **Undo last click** or **Clear marks** to correct a click.
+
+### Worked example: is the band on an uncropped blot the claimed protein?
+
+This example uses image 09 of the test set, a Human Protein Atlas blot of pyruvate kinase (PKM; antibody CAB019421), in `revision_R1/public_data/ladder_test/images/09_PKM_HPA_CAB019421.jpg`. The overlay `revision_R1/public_data/ladder_test/overlays/` shows where each band was measured.
+1. Open **Check a band (MW query)**, expand **Estimate the band mass from the ladder** and then **Measure the positions on a blot image**, and choose the image.
+2. In **Marker masses, top to bottom (kDa)**, type `250, 130, 95, 72, 55, 36, 28, 17, 11`.
+3. Click the nine marker bands from top to bottom, then the strong band in the sample lanes. (Instead of clicking, the positions can be pasted: the ladder lines `250 30.6`, `130 56.3`, `95 84.2`, `72 110.6`, `55 143.2`, `36 199.9`, `28 236`, `17 318.6`, `11 376` and the band distance `132.6`.)
+4. Press **Estimate mass**. The band is estimated at **60.0 kDa**, between the 72- and 55-kDa markers; the Human Protein Atlas reports 58 kDa and the sequence mass of PKM is 57.9 kDa. The straight line through all markers gives 70.9 kDa, and the tool warns about the difference: the point-to-point value is the one to use.
+5. Press **Use 60.0 kDa as the band mass**.
+6. In **Claimed protein**, type `PKM` and click the suggestion. **Layers at a glance** reads **Band position: consistent**.
+7. Now choose `GAPDH` as the claimed protein instead. The band mass stays at 60.0 kDa, and the profile reads **Band position: outside ±10%** and **Overall: contradicted**, because GAPDH runs at about 37 kDa (gel mass 37.0 kDa, theoretical 36.1 kDa). A figure that labelled this band as GAPDH would warrant a request for the specificity evidence listed under **What to ask for**.
+
+Your own clicks will differ from these positions by a few pixels: here each pixel moves the estimate by about 0.5 kDa (58.6–61.5 kDa for ±3 pixels), which does not change either conclusion. The other 13 images, with their marker masses and expected results, are listed in `revision_R1/public_data/ladder_test/README.md`.
 
 ### Output of Check band
 - **Summary tiles:**

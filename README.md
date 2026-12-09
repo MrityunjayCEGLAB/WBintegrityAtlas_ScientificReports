@@ -100,7 +100,7 @@ WB-IntegrityAtlas addresses this complementary problem by providing proteome-wid
 
 ✓ Legacy 2-kDa bin versus continuous Gaussian comparison
 
-✓ Documented protein-substitution case mapping (illustration; manuscript Figure 3)
+✓ Documented protein-substitution case mapping (illustration)
 
 ✓ Species-independent design
 
@@ -895,13 +895,13 @@ Every file added or changed in the revision is listed in [`REVISION_R1_CHANGES.m
 
 ## The revised framework in pictures
 
-<p align="center"><img src="./docs/images/revision_framework_figure1.png" width="1000" alt="Revised WB-IntegrityAtlas workflow"></p>
+<p align="center"><img src="./docs/images/framework_overview.png" width="1000" alt="Revised WB-IntegrityAtlas workflow"></p>
 
-**Workflow (Figure 1).** Proteins of six reference proteomes are placed in 2-kDa neighbourhoods by theoretical mass and, for human, by gel (apparent) mass: measured by gel-slice mass spectrometry (PUMBA) for 7,648 proteins and predicted from sequence features and the ESM-2 protein language model for the rest. Neighbourhoods are scored for crowding, markers, signalling proteins and families. Four claim-level evidence layers follow: the gel mass, antibody evidence (tiers T0–T4 and antigen and epitope sequences shared with co-migrating proteins), protein existence with detected isoforms, modifications and cleavage fragments, and expression in the claimed sample. Together with the band-position test, they class a claim as contradicted, unverified or consistent.
+**From proteome to claim.** Proteins are placed in 2-kDa molecular-weight neighbourhoods by theoretical and gel mass, and each claimed band is then checked against its gel mass, the antibody, the known forms of the protein and the sample, giving a status of contradicted, unverified or consistent.
 
-<p align="center"><img src="./docs/images/revision_editor_workflow_figure4.png" width="1000" alt="Reviewer workflow for a claimed band"></p>
+<p align="center"><img src="./docs/images/reviewer_workflow.png" width="1000" alt="Reviewer workflow for a claimed band"></p>
 
-**Reviewer workflow (Figure 8).** A claimed band (protein, cell line or tissue, band mass) is mapped to the gel-mass atlas; then the sample, the antibody and the known forms of the protein are checked. Consistent claims go to routine review; contradicted or high-priority claims lead to a request for specific evidence (uncropped blot with ladder, antibody identifiers, specificity control).
+**From a claimed band to a request.** A claimed band (protein, sample, band mass) is mapped to the gel-mass atlas and checked layer by layer; consistent claims go to routine review, and contradicted or high-priority claims lead to a request for specific evidence (uncropped blot with ladder, antibody identifiers, specificity control).
 
 ### The Explorer
 
@@ -916,28 +916,6 @@ Every file added or changed in the revision is listed in [`REVISION_R1_CHANGES.m
 <p align="center"><img src="./docs/images/explorer_sample_check.png" width="900" alt="Explorer sample check for E-cadherin in HeLa"></p>
 
 **Sample check.** For E-cadherin (CDH1) claimed in HeLa cells the RNA level is 0.5 nTPM, while the rest of the HeLa transcriptome predicts about 7.4 nTPM; the neural expected-expression check therefore flags the claim, and the optional protein-level check (ProCan) agrees. The tab then lists the proteins expressed in HeLa that could give a band at that mass.
-
-### What the analyses showed
-
-<p align="center"><img src="./docs/images/revision_robustness_controls_figure5.png" width="850" alt="Robustness and negative controls"></p>
-
-**Robustness and negative controls (Figure 4).** Neighbourhood scores are stable under random perturbation of the four weights and the density cap (A), the effective candidate number behaves consistently across smoothing widths (B), random, mass-restricted and mass-matched protein sets set the baseline for the documented-case mapping (C), and the full score is compared with a density-only score for every neighbourhood (D).
-
-<p align="center"><img src="./docs/images/revision_independent_tests_figure6.png" width="850" alt="Tests with independent data"></p>
-
-**Tests with independent data (Figure 5).** Gel masses reshape the crowding landscape (A); documented relabelling sources are well-studied proteins rather than near mass neighbours (B); in 230 published claims of proteins in cell lines that cannot express them, expression checks separate problematic from comparison claims far better than the mass flag (C); modifications shift migration (D); antibody-evidence tiers differ between protein groups (E); and same-size bands from other proteins are commonest for polyclonal and rarest for recombinant antibodies (F).
-
-<p align="center"><img src="./docs/images/comigration_map_figure6.png" width="850" alt="Co-migration map of potential antibody cross-reactivity"></p>
-
-**Co-migration map of potential antibody cross-reactivity (Figure 6).** Each pair of human proteins that share an eight-residue stretch of a Human Protein Atlas antigen (A) or a mapped linear B-cell epitope (B) is placed at the masses of both proteins. The links concentrate on the diagonal: 31% of antigen links and 68% of epitope links join proteins within 10% of each other's mass, compared with 8% and 6% for random proteins (C, D), so a cross-reactive band tends to appear at the expected size. Of nine cross-reactions documented on western blots, the five between paralogues lie within 12% of the target's gel mass, and each of these off-targets ranks among the ten proteins sharing most sequence with it (E, F) (`revision_R1/45_immunogen_cross_reactivity.py`, `45b_iedb_epitope_sharing.py`).
-
-<p align="center"><img src="./docs/images/sample_check_new_losses_figure7.png" width="1000" alt="Losses of expression found outside the documented claims"></p>
-
-**Losses of expression found by the sample check outside the documented claims (Figure 7).** In LNCaP cells, the implausibility score (A) and the observed/expected RNA ratio (B) place PTEN (documented claim, black) and seven proteins whose loss published sources confirm (orange) among the flagged proteins; observed and expected RNA of all 16 confirmed pairs (C); outcome of the literature check of the 40 highest-scoring flagged pairs (D). Every quoted statement is checked against its saved source (`revision_R1/73_sample_check_all_pairs.py`, `73b_candidates_by_cell_line.py`, `73c_verify_literature_quotes.py`; sources in `revision_R1/inputs/literature_sample_check/`).
-
-<p align="center"><img src="./docs/images/evidence_layers_worked_example_figure8.png" width="1000" alt="Contribution of the evidence layers and a worked example"></p>
-
-**Contribution of the evidence layers and a worked example (Additional file 3, Figure S7.11).** Overall evidence status of documented relabelling pairs and of claims in cell lines that cannot express the protein (A); share of each set flagged by each evidence layer, with cluster bootstrap intervals (B); and two relabellings established by the US Office of Research Integrity, run through `wb_check_claim.py`: bands presented as MEKK1 (MAP3K1) and reused from a MEK6 (MAP2K6) image (C), and bands presented as myogenin and reused from a GAPDH image (D). In both, the reused band lies outside the positions consistent with the claimed protein, so both claims are classed as contradicted (`revision_R1/68_layer_stacking_worked_example.py`).
 
 **Overall evidence status.** The Explorer combines the layers in a decision table: a claim is *contradicted* when the band lies outside the expected position of the claimed protein or the sample check flags it, *unverified* when the protein has no antibody supported for western blotting or no protein-level evidence, and *consistent* otherwise. Each benchmark is evaluated in its own way and reported separately: this status classed 66% of documented relabelling pairs and 74% of claims in cell lines that cannot express the protein as contradicted; applied to the same proteins in the other cell lines (comparison claims), the decision table queries 14% (`revision_R1/64_band_position_and_overall_status.py`, `36c_bootstrap_fixed_rules.py`).
 

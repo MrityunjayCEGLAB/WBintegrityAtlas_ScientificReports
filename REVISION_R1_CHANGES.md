@@ -56,7 +56,7 @@ The released files stay the defaults. Every entry was checked against the six pr
 |---|---|---|
 | `docs/explorer/` (`index.html`, `app.js`, `style.css`, `serve.py`, `README.md`, `EXPLORER_USER_GUIDE.md`, `test_explorer.js`, `data/`) | new | The WB-IntegrityAtlas Explorer: a browser-only interface with five tabs. |
 | `docs/index.html`, `docs/.nojekyll` | new | Entry page for GitHub Pages, which redirects to the Explorer. |
-| `docs/images/revision_framework_figure1.png`, `revision_editor_workflow_figure4.png`, `revision_robustness_controls_figure5.png`, `revision_independent_tests_figure6.png`, `comigration_map_figure6.png`, `evidence_layers_worked_example_figure8.png` | new | Figures 1, 8, 4, 5, 6 and 7 of the revised manuscript, respectively, shown in the README. |
+| `docs/images/framework_overview.png`, `reviewer_workflow.png` | new | Schematic overview of the framework and of the reviewer workflow, shown in the README. |
 | `docs/images/explorer_protein_view.png`, `explorer_band_check.png`, `explorer_sample_check.png` | new | Explorer screenshots shown in the README. |
 
 The full user guide is `docs/explorer/EXPLORER_USER_GUIDE.md`. The Explorer's five tabs:
