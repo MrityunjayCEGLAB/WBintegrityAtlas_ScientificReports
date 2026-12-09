@@ -9,7 +9,7 @@ The Explorer is an evidence-prioritisation aid. A high audit priority, a flag or
 ## Quick use: the essentials in one minute
 
 > **Most common task: is "protein X in cell line Y, band at Z kDa" plausible?**
-> 1. Open the Explorer (online, or run `python3 serve.py` in `docs/explorer` and go to `http://localhost:8000/`).
+> 1. Open the Explorer online at https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/ (or run `python3 serve.py` in `docs/explorer` and go to `http://localhost:8000/`).
 > 2. Click the **Sample check (cell line)** tab.
 > 3. **Claimed protein:** type X and click the suggestion.
 > 4. **Cell line:** type part of Y and select it.
@@ -56,7 +56,7 @@ The rest of this guide gives step-by-step workflows, every input and option, and
 ## Step-by-step workflows
 
 **Before you start**
-1. Open the Explorer: online at `https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/` once GitHub Pages is enabled, or locally with `cd docs/explorer` and `python3 serve.py`, then `http://localhost:8000/`.
+1. Open the Explorer: online at https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/, or locally with `cd docs/explorer` and `python3 serve.py`, then `http://localhost:8000/`.
 2. Leave the dataset (top of the page) at **Human – gel (apparent) mass** for human samples, or choose the species studied.
 
 **A. Check a claimed band: "protein X in cell line Y, band at Z kDa"**
@@ -133,8 +133,8 @@ The command-line tool takes the corresponding inputs as arguments (section 13).
 
 ## 1. Opening the Explorer
 
-**Online.** When GitHub Pages is enabled for the repository, the Explorer is available at
-`https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/`
+**Online.** The Explorer is published at
+https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/
 (the site root, `docs/index.html`, redirects to it). No installation or account is required.
 
 **Locally.** Browsers do not allow a page opened directly from disk (`file://`) to load its data files, so the folder must be served:
@@ -322,7 +322,7 @@ This example uses image 09 of the test set, a Human Protein Atlas blot of pyruva
 6. In **Claimed protein**, type `PKM` and click the suggestion. **Layers at a glance** reads **Band position: consistent**.
 7. Now choose `GAPDH` as the claimed protein instead. The band mass stays at 60.0 kDa, and the profile reads **Band position: outside ±10%** and **Overall: contradicted**, because GAPDH runs at about 37 kDa (gel mass 37.0 kDa, theoretical 36.1 kDa). A figure that labelled this band as GAPDH would warrant a request for the specificity evidence listed under **What to ask for**.
 
-Your own clicks will differ from these positions by a few pixels: here each pixel moves the estimate by about 0.5 kDa (58.6–61.5 kDa for ±3 pixels), which does not change either conclusion. The other 13 images, with their marker masses and expected results, are listed in `revision_R1/public_data/ladder_test/README.md`.
+Clicks a few pixels away from these positions move the estimate by about 0.5 kDa per pixel (58.6–61.5 kDa for ±3 pixels), which does not change either conclusion. The other 13 images, with their marker masses and reference results, are listed in `revision_R1/public_data/ladder_test/README.md`.
 
 ### Output of Check band
 - **Summary tiles:**

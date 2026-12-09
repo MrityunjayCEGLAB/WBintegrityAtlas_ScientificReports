@@ -29,7 +29,7 @@ On an SDS-PAGE gel, the distance a protein travels is related to the logarithm o
 3. Do the same for the middle of the protein band you want to size.
 4. Use the same image file and the same zoom for every reading. Rows measured on one image cannot be mixed with rows from another image or crop.
 
-The numbers in `measurements.csv` were made this way, but with a computer. It averaged the darkness across the lane and took the centre of each band. Readings by hand will usually agree to within 2–3 pixels.
+The numbers in `measurements.csv` were made this way, but with a computer. It averaged the darkness across the lane and took the centre of each band. Readings by hand usually agree to within 2–3 pixels.
 
 ## How to enter them in the Explorer ladder tool
 1. In the ladder box, type one marker per line as **kDa, a space, then the distance**. For image 01 (PARK7):

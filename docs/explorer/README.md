@@ -16,12 +16,11 @@ Browsers block `fetch()` from `file://`, so serve the folder:
 
 then open http://localhost:8000/ .
 
-## Host on GitHub Pages
+## Online version (GitHub Pages)
 
-Repository Settings > Pages > "Deploy from a branch" > branch `main`, folder `/docs`.
-After the maintainers enable Pages, the expected URL is
+The Explorer is published at
 https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/
-(this URL only works once Pages is enabled). All URLs in the app are relative.
+and is redeployed by `.github/workflows/pages.yml` whenever `docs/` changes on the default branch (`master`). All URLs in the app are relative, so the online and local versions behave identically.
 
 ## Validate the maths
 

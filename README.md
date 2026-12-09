@@ -15,6 +15,15 @@
 <img src="https://img.shields.io/badge/Status-Research-purple.svg">
 </p>
 
+<p align="center">
+<a href="https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/"><img src="https://img.shields.io/badge/Explorer-open%20in%20your%20browser-brightgreen.svg?style=for-the-badge" alt="Open the Explorer"></a>
+</p>
+
+<p align="center">
+<b>Online Explorer: <a href="https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/">https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/</a></b><br>
+Look up any protein, check a band of a given mass (also read from the ladder of an uncropped blot) and check a claim in a cell line, with no installation.
+</p>
+
 ---
 
 ## Overview
@@ -597,7 +606,7 @@ places twice as much relative weight on MW ambiguity as on each annotation layer
 
 Marker, signalling, and family labels are biological or audit-context annotations. They do not constitute independent evidence that a candidate protein generated a band.
 
-Putting them directly into $p_j(q)$ would silently convert annotation status into a prior probability of protein identity. That would require a biological model and empirical calibration that the atlas does not currently provide.
+Putting them directly into $p_j(q)$ would silently convert annotation status into a prior probability of protein identity. That would require a biological model and empirical calibration that the atlas does not provide.
 
 The implemented approach therefore keeps two layers separate:
 
@@ -924,7 +933,7 @@ Every file added or changed in the revision is listed in [`REVISION_R1_CHANGES.m
 
 A complete user guide, covering every input, where to enter it, each tab, the evidence profile line by line and recommended workflows, is in [`docs/explorer/EXPLORER_USER_GUIDE.md`](docs/explorer/EXPLORER_USER_GUIDE.md).
 
-`docs/explorer/` contains a static, browser-only web interface: search by gene symbol, UniProt accession or protein name, query a claimed/observed molecular weight (with adjustable sigma and window), browse all 2-kDa neighbourhoods, for six species (plus a Swiss-Prot-only mouse dataset). Run locally with `cd docs/explorer && python3 -m http.server 8000` and open http://localhost:8000. It can be hosted with GitHub Pages (Settings > Pages > deploy from branch `master` (the default branch), folder `/docs`; the page would then be at `https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/` - this URL works only after the maintainers enable Pages). `node docs/explorer/test_explorer.js` verifies the in-browser mathematics against Python reference values.
+`docs/explorer/` contains a static, browser-only web interface: search by gene symbol, UniProt accession or protein name, query a claimed/observed molecular weight (with adjustable sigma and window), browse all 2-kDa neighbourhoods, for six species (plus a Swiss-Prot-only mouse dataset). It is published at https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/ and can also be run locally with `cd docs/explorer && python3 -m http.server 8000` (then open http://localhost:8000). `node docs/explorer/test_explorer.js` verifies the in-browser mathematics against Python reference values.
 
 ## The audit-burden score (as implemented)
 
@@ -955,8 +964,8 @@ python3 serve.py --host 127.0.0.1     # this machine only
 ```
 Open `http://<server-ip>:<port>/`. If the port is firewalled use an SSH tunnel: `ssh -L 8000:localhost:8000 user@server`, then open http://localhost:8000/. The same folder is what GitHub Pages serves.
 
-## Hosting free on GitHub Pages
-`docs/index.html` redirects to `docs/explorer/`, and `.github/workflows/pages.yml` deploys `docs/` automatically. After pushing to the default branch (`master`): repository **Settings > Pages > Build and deployment > Source: GitHub Actions** (or "Deploy from a branch", branch `master`, folder `/docs`). The site appears at `https://<user>.github.io/<repo>/` (expected: `https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/`).
+## The Explorer on GitHub Pages
+The Explorer is published at https://mrityunjayceglab.github.io/WBintegrityAtlas_ScientificReports/explorer/. `.github/workflows/pages.yml` redeploys the `docs/` folder whenever it changes on the default branch (`master`), and `docs/index.html` redirects the site root to `docs/explorer/`. A fork can publish its own copy by setting **Settings > Pages > Build and deployment > Source** to **GitHub Actions**.
 
 ## Source-ranking tool (exploratory)
 `python outdated/wb_rank_sources.py GAPDH --top 20` lists proteins most likely to be the true source of a band relabelled as the claimed protein, using a model fitted on publicly documented relabelling pairs (`revision_R1/inputs/public_cases/`). Leave-one-document-out validation (38 curated pairs, 16 documents): true source in the top 1% of ~20,000 proteins for 53% of pairs and in the top 5% for 79% (random 1% / 5%). The strongest feature is research attention (PubMed articles per gene). Prioritisation aid only.
