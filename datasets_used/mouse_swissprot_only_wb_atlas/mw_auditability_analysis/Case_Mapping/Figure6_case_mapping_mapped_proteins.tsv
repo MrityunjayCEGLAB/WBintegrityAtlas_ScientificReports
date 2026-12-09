@@ -1,13 +1,11 @@
-case	gene	display	role	protein_name	mw_kda	mw_effective_candidate_number	mw_auditability_score_0_100	contextual_audit_burden_index	contextual_audit_burden_score_0_100
-AP-1 / cell-cycle neighborhood	FOSL1	FOSL1 / Fra-1	source/context neighborhood	Fos-related antigen 1	29.79954447999998	888.5515276204802	32.03697244506453	0.912276545658312	91.2276545658312
-AP-1 / cell-cycle neighborhood	JUN	JUN / AP-1	construct context	Transcription factor Jun	35.94382837999999	1128.6061565572147	1.2672945006394598	0.9916484272154776	99.16484272154776
-AP-1 / cell-cycle neighborhood	CCNA2	CCNA2 / Cyclin A2	source/context neighborhood	Cyclin-A2	47.26912077999996	859.0842112893287	37.45494709917452	0.9035469926539323	90.35469926539324
-HSP25 / HSP27 neighborhood	HSPB1	HSPB1 / HSP27	HSP relabeling context	Heat shock protein beta-1	23.01384768	974.7901986055648	14.300662713637946	0.9555934510421034	95.55934510421034
-Loading-control context	GAPDH	GAPDH	common marker	Glyceraldehyde-3-phosphate dehydrogenase	35.81001317999999	1122.4359496786024	1.697477037553774	0.9906689585867645	99.06689585867645
-MEK3 / p44 MAPK neighborhood	MAP2K3	MAP2K3 / MEK3	claimed/target neighborhood	Dual specificity mitogen-activated protein kinase kinase 3	39.29638897999998	1053.9301548745514	7.208464132077664	0.9765715318052126	97.65715318052126
-MEK3 / p44 MAPK neighborhood	MAPK3	MAPK3 / ERK1-p44	source/family neighborhood	Mitogen-activated protein kinase 3	43.06649217999997	927.7512102059777	25.01453319381467	0.9332082117137419	93.32082117137419
-Yeast Pgk1 loading-control lane mislabeling	PGK1	Pgk1	reported loading-control lane mislabeling	Phosphoglycerate kinase 1	44.55046827999993	889.2077771728925	31.600976630624345	0.9136704962873926	91.36704962873927
-Yeast Rtn1-Cherry western-blot lane duplication	RTN1	Rtn1-Cherry	reported duplicated Rtn1 western-blot lanes	Reticulon-1	83.57246638000025	339.6565420584058	77.52586908499012	0.7947307934678536	79.47307934678535
-p38delta / beta-actin neighborhood	MAPK14	MAPK14 / p38alpha	family context	Mitogen-activated protein kinase 14	41.28724378000002	978.0655747649951	13.667015463318222	0.9633847746456016	96.33847746456016
-p38delta / beta-actin neighborhood	ACTB	ACTB / beta-actin	marker/source neighborhood	Actin, cytoplasmic 1	41.736734579999975	966.7738538657112	17.43401930008138	0.9543992097647707	95.43992097647707
-p38delta / beta-actin neighborhood	MAPK13	MAPK13 / p38delta	claimed/target neighborhood	Mitogen-activated protein kinase 13	42.07158368	956.9464674791346	20.94523892570631	0.9452532077986798	94.52532077986798
+case	gene	display	taxon	role	protein_name	mw_kda	mw_effective_candidate_number	mw_auditability_score_0_100	contextual_audit_burden_index	contextual_audit_burden_score_0_100
+AP-1 / cell-cycle neighborhood	FOSL1	FOSL1 / Fra-1	vertebrate	source/context neighborhood	Fos-related antigen 1	29.79954447999998	888.5515276204802	32.03697244506453	0.912276545658312	91.2276545658312
+AP-1 / cell-cycle neighborhood	JUN	JUN / AP-1	vertebrate	construct context	Transcription factor Jun	35.94382837999999	1128.6061565572147	1.2672945006394598	0.9916484272154776	99.16484272154776
+AP-1 / cell-cycle neighborhood	CCNA2	CCNA2 / Cyclin A2	vertebrate	source/context neighborhood	Cyclin-A2	47.26912077999996	859.0842112893287	37.45494709917452	0.9035469926539323	90.35469926539324
+HSP25 / HSP27 neighborhood	HSPB1	HSPB1 / HSP27	vertebrate	HSP relabeling context	Heat shock protein beta-1	23.01384768	974.7901986055648	14.300662713637946	0.9555934510421034	95.55934510421034
+Loading-control context	GAPDH	GAPDH	vertebrate	common marker	Glyceraldehyde-3-phosphate dehydrogenase	35.81001317999999	1122.4359496786024	1.697477037553774	0.9906689585867645	99.06689585867645
+MEK3 / p44 MAPK neighborhood	MAP2K3	MAP2K3 / MEK3	vertebrate	claimed/target neighborhood	Dual specificity mitogen-activated protein kinase kinase 3	39.29638897999998	1053.9301548745514	7.208464132077664	0.9765715318052126	97.65715318052126
+MEK3 / p44 MAPK neighborhood	MAPK3	MAPK3 / ERK1-p44	vertebrate	source/family neighborhood	Mitogen-activated protein kinase 3	43.06649217999997	927.7512102059777	25.01453319381467	0.9332082117137419	93.32082117137419
+p38delta / beta-actin neighborhood	MAPK14	MAPK14 / p38alpha	vertebrate	family context	Mitogen-activated protein kinase 14	41.28724378000002	978.0655747649951	13.667015463318222	0.9633847746456016	96.33847746456016
+p38delta / beta-actin neighborhood	ACTB	ACTB / beta-actin	vertebrate	marker/source neighborhood	Actin, cytoplasmic 1	41.736734579999975	966.7738538657112	17.43401930008138	0.9543992097647707	95.43992097647707
+p38delta / beta-actin neighborhood	MAPK13	MAPK13 / p38delta	vertebrate	claimed/target neighborhood	Mitogen-activated protein kinase 13	42.07158368	956.9464674791346	20.94523892570631	0.9452532077986798	94.52532077986798

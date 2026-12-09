@@ -220,36 +220,36 @@ def percentile_of_value(value: float, reference: np.ndarray) -> float:
 # Audit-relevant annotation context inherited from the full-report output
 
 CASE_PROTEINS = [
-    {"case": "p38delta / beta-actin neighborhood", "gene": "ACTB", "display": "ACTB / beta-actin", "role": "marker/source neighborhood"},
-    {"case": "p38delta / beta-actin neighborhood", "gene": "MAPK13", "display": "MAPK13 / p38delta", "role": "claimed/target neighborhood"},
-    {"case": "p38delta / beta-actin neighborhood", "gene": "MAPK14", "display": "MAPK14 / p38alpha", "role": "family context"},
-    {"case": "MEK3 / p44 MAPK neighborhood", "gene": "MAP2K3", "display": "MAP2K3 / MEK3", "role": "claimed/target neighborhood"},
-    {"case": "MEK3 / p44 MAPK neighborhood", "gene": "MAPK3", "display": "MAPK3 / ERK1-p44", "role": "source/family neighborhood"},
-    {"case": "AP-1 / cell-cycle neighborhood", "gene": "JUN", "display": "JUN / AP-1", "role": "construct context"},
-    {"case": "AP-1 / cell-cycle neighborhood", "gene": "FOSL1", "display": "FOSL1 / Fra-1", "role": "source/context neighborhood"},
-    {"case": "AP-1 / cell-cycle neighborhood", "gene": "CCNA2", "display": "CCNA2 / Cyclin A2", "role": "source/context neighborhood"},
-    {"case": "HSP25 / HSP27 neighborhood", "gene": "HSPB1", "display": "HSPB1 / HSP27", "role": "HSP relabeling context"},
-    {"case": "Loading-control context", "gene": "GAPDH", "display": "GAPDH", "role": "common marker"},
+    {"case": "p38delta / beta-actin neighborhood", "gene": "ACTB", "display": "ACTB / beta-actin", "taxon": "vertebrate", "role": "marker/source neighborhood"},
+    {"case": "p38delta / beta-actin neighborhood", "gene": "MAPK13", "display": "MAPK13 / p38delta", "taxon": "vertebrate", "role": "claimed/target neighborhood"},
+    {"case": "p38delta / beta-actin neighborhood", "gene": "MAPK14", "display": "MAPK14 / p38alpha", "taxon": "vertebrate", "role": "family context"},
+    {"case": "MEK3 / p44 MAPK neighborhood", "gene": "MAP2K3", "display": "MAP2K3 / MEK3", "taxon": "vertebrate", "role": "claimed/target neighborhood"},
+    {"case": "MEK3 / p44 MAPK neighborhood", "gene": "MAPK3", "display": "MAPK3 / ERK1-p44", "taxon": "vertebrate", "role": "source/family neighborhood"},
+    {"case": "AP-1 / cell-cycle neighborhood", "gene": "JUN", "display": "JUN / AP-1", "taxon": "vertebrate", "role": "construct context"},
+    {"case": "AP-1 / cell-cycle neighborhood", "gene": "FOSL1", "display": "FOSL1 / Fra-1", "taxon": "vertebrate", "role": "source/context neighborhood"},
+    {"case": "AP-1 / cell-cycle neighborhood", "gene": "CCNA2", "display": "CCNA2 / Cyclin A2", "taxon": "vertebrate", "role": "source/context neighborhood"},
+    {"case": "HSP25 / HSP27 neighborhood", "gene": "HSPB1", "display": "HSPB1 / HSP27", "taxon": "vertebrate", "role": "HSP relabeling context"},
+    {"case": "Loading-control context", "gene": "GAPDH", "display": "GAPDH", "taxon": "vertebrate", "role": "common marker"},
     # Drosophila melanogaster documented protein-identity cases
 
-    {"case": "Drosophila dPKB / Akt western-blot reuse", "gene": "AKT", "display": "dPKB / Akt", "role": "reported dPKB western-blot case"},
+    {"case": "Drosophila dPKB / Akt western-blot reuse", "gene": "AKT", "display": "dPKB / Akt", "taxon": "drosophila", "role": "reported dPKB western-blot case"},
 
-    {"case": "Drosophila dS6K western-blot reuse", "gene": "S6K", "display": "dS6K / S6K", "role": "reported dS6K western-blot case"},
+    {"case": "Drosophila dS6K western-blot reuse", "gene": "S6K", "display": "dS6K / S6K", "taxon": "drosophila", "role": "reported dS6K western-blot case"},
 
-    {"case": "Drosophila Mad phospho-western identity swap", "gene": "MAD", "display": "Mad / pMad", "role": "reported pMad blot-identity swap"},
+    {"case": "Drosophila Mad phospho-western identity swap", "gene": "MAD", "display": "Mad / pMad", "taxon": "drosophila", "role": "reported pMad blot-identity swap"},
 
-    {"case": "Drosophila Flag-Mad-AVA blot swap", "gene": "MAD", "display": "Flag-Mad-AVA", "role": "reported Flag-Mad-AVA blot swap"},
+    {"case": "Drosophila Flag-Mad-AVA blot swap", "gene": "MAD", "display": "Flag-Mad-AVA", "taxon": "drosophila", "role": "reported Flag-Mad-AVA blot swap"},
 
-    {"case": "Drosophila H3K9me3 western-blot orientation error", "gene": "H3", "display": "H3 / H3K9me3", "role": "reported H3K9me3 blot presentation error"},
+    {"case": "Drosophila H3K9me3 western-blot orientation error", "gene": "H3", "display": "H3 / H3K9me3", "taxon": "drosophila", "role": "reported H3K9me3 blot presentation error"},
 
 
     # Saccharomyces cerevisiae documented protein-identity cases
 
-    {"case": "Yeast Leu1p western-blot lane assembly", "gene": "LEU1", "display": "Leu1p", "role": "reported cut-and-reassembled western-blot case"},
+    {"case": "Yeast Leu1p western-blot lane assembly", "gene": "LEU1", "display": "Leu1p", "taxon": "yeast", "role": "reported cut-and-reassembled western-blot case"},
 
-    {"case": "Yeast Rtn1-Cherry western-blot lane duplication", "gene": "RTN1", "display": "Rtn1-Cherry", "role": "reported duplicated Rtn1 western-blot lanes"},
+    {"case": "Yeast Rtn1-Cherry western-blot lane duplication", "gene": "RTN1", "display": "Rtn1", "taxon": "yeast", "role": "reported duplicated Rtn1 western-blot lanes"},
 
-    {"case": "Yeast Pgk1 loading-control lane mislabeling", "gene": "PGK1", "display": "Pgk1", "role": "reported loading-control lane mislabeling"},
+    {"case": "Yeast Pgk1 loading-control lane mislabeling", "gene": "PGK1", "display": "Pgk1", "taxon": "yeast", "role": "reported loading-control lane mislabeling"},
 ]
 
 
@@ -1346,8 +1346,17 @@ def generate_case_mapping_outputs(
         return
     work = protein_df.copy()
     work["_gene_upper"] = work[gene_col].fillna("").astype(str).str.upper()
+    # Each documented example belongs to one group of organisms; a gene symbol shared with another group (for example
+    # yeast PGK1 and mammalian PGK1) is not a documented example in that proteome. The group is read from the
+    # UniProt entry-name suffix (_YEAST, _DROME; vertebrates otherwise).
+    taxon = "vertebrate"
+    if "entry_name" in work.columns:
+        suffix = work["entry_name"].dropna().astype(str).str.rsplit("_", n=1).str[-1].str.upper().mode()
+        taxon = {"YEAST": "yeast", "DROME": "drosophila"}.get(suffix.iloc[0] if len(suffix) else "", "vertebrate")
     rows = []
     for rec in CASE_PROTEINS:
+        if rec.get("taxon", taxon) != taxon:
+            continue
         hits = work[work["_gene_upper"] == rec["gene"].upper()].copy()
         if hits.empty:
             continue
@@ -1424,7 +1433,7 @@ def generate_case_mapping_outputs(
         bin_y = float(np.interp(row["mw_kda"], leg["bin_center_kda"], leg["protein_count"])) if len(leg) else 0
         axes[0].scatter(row["mw_kda"], bin_y, s=52)
         axes[0].annotate(row["gene"], (row["mw_kda"], bin_y), xytext=(3,5), textcoords="offset points", fontsize=7)
-    axes[0].set_title("A. Original 2 kDa bin representation")
+    axes[0].set_title("A. Fixed 2-kDa bins")
     axes[0].set_ylabel("Proteins per 2 kDa bin")
     axes[0].set_xlabel("MW (kDa)")
     _publication_axes(axes[0], xgrid=False, ygrid=True)
@@ -1439,7 +1448,7 @@ def generate_case_mapping_outputs(
     axes[1].set_ylabel("Effective candidate number")
     axes[1].set_xlabel("MW (kDa)")
     _publication_axes(axes[1], xgrid=False, ygrid=True)
-    fig.suptitle("Figure 6. Documented protein-identity examples mapped to WB-IntegrityAtlas", fontsize=13.5, fontweight="bold")
+    fig.suptitle("Documented protein-identity examples mapped to WB-IntegrityAtlas", fontsize=13.5, fontweight="bold")
     fig.tight_layout(rect=[0,0,1,0.96])
     save_figure(fig, out_dir / "Figure6_case_mapping_multipanel", dpi)
 
