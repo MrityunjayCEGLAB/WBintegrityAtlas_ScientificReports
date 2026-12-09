@@ -219,7 +219,7 @@ if __name__ == "__main__":
         for r_, lab in ((0, "A"), (NR, "B")): ax[r_, 0].text(-0.32, 1.12, lab, transform=ax[r_, 0].transAxes, fontsize=22, fontweight="bold", va="bottom")
         fig.tight_layout(h_pad=1.6, w_pad=1.2, rect=(0, 0.9 / (3.15 * 2 * NR + 0.9), 1, 1)); fig.subplots_adjust(hspace=0.55)
         fig.legend(hl, hn, loc="lower center", ncol=2, fontsize=11, frameon=False, handlelength=2.4)
-        fig.savefig(path, dpi=200); plt.close(fig); print("saved", path.name)
+        fig.savefig(path, dpi=300); plt.close(fig); print("saved", path.name)
     grid(DL, 5, IN / "Figure_S7_9_sample_check_by_cell_line.png", 17)
     grid(XL, 4, IN / "Figure_S7_10_sample_check_new_cases.png", 14)
 
