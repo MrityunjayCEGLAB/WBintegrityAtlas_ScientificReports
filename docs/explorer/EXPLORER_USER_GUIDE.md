@@ -318,9 +318,17 @@ This example uses image 09 of the test set, a Human Protein Atlas blot of pyruva
 2. In **Marker masses, top to bottom (kDa)**, type `250, 130, 95, 72, 55, 36, 28, 17, 11`.
 3. Click the nine marker bands from top to bottom, then the strong band in the sample lanes. (Instead of clicking, the positions can be pasted: the ladder lines `250 30.6`, `130 56.3`, `95 84.2`, `72 110.6`, `55 143.2`, `36 199.9`, `28 236`, `17 318.6`, `11 376` and the band distance `132.6`.)
 4. Press **Estimate mass**. The band is estimated at **60.0 kDa**, between the 72- and 55-kDa markers; the Human Protein Atlas reports 58 kDa and the sequence mass of PKM is 57.9 kDa. The straight line through all markers gives 70.9 kDa, and the tool warns about the difference: the point-to-point value is the one to use.
+
+   ![Ladder tool with the PKM blot: blue lines mark the clicked marker bands, the red dashed line the band of interest](../images/explorer_ladder_tool.png)
+
 5. Press **Use 60.0 kDa as the band mass**.
 6. In **Claimed protein**, type `PKM` and click the suggestion. **Layers at a glance** reads **Band position: consistent**.
 7. Now choose `GAPDH` as the claimed protein instead. The band mass stays at 60.0 kDa, and the profile reads **Band position: outside ±10%** and **Overall: contradicted**, because GAPDH runs at about 37 kDa (gel mass 37.0 kDa, theoretical 36.1 kDa). A figure that labelled this band as GAPDH would warrant a request for the specificity evidence listed under **What to ask for**.
+
+   ![Claimed protein PKM against the 60.0-kDa band: band position consistent](../images/explorer_claim_PKM.png)
+
+   ![Claimed protein GAPDH against the same band: band position outside ±10%, overall status contradicted](../images/explorer_claim_GAPDH.png)
+
 
 Clicks a few pixels away from these positions move the estimate by about 0.5 kDa per pixel (58.6–61.5 kDa for ±3 pixels), which does not change either conclusion. The other 13 images, with their marker masses and reference results, are listed in `revision_R1/public_data/ladder_test/README.md`.
 

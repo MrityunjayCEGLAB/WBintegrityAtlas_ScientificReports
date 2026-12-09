@@ -547,7 +547,7 @@ function runQuery() {
   if (state.claimI != null && state.claimI < P.mw.length) {                       // claimed protein against the band entered or estimated from the ladder
     var ci = state.claimI;
     $('qInterp').innerHTML += '<h2>Claimed protein against this band</h2><p>Band at <b>' + f1(q) + ' kDa</b>, claimed protein <b>' + esc(P.gene[ci] || P.acc[ci]) + '</b> ' +
-      '(theoretical mass ' + f1(P.mw[ci]) + ' kDa). The band-position test below compares the band with the positions at which this protein can run.</p>' +
+      '(' + (P.mwth ? (P.msrc && P.msrc[ci] === 1 ? 'measured' : 'predicted') + ' gel mass ' + f1(P.mw[ci]) + ' kDa, theoretical mass ' + f1(P.mwth[ci]) : 'theoretical mass ' + f1(P.mw[ci])) + ' kDa). The band-position test below compares the band with the positions at which this protein can run.</p>' +
       evidenceProfile(state.data, P, state.idx, state.lidx, state.bins, ci, q, '');
   }
   $('qOut').hidden = false;

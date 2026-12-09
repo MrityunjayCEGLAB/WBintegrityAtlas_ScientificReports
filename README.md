@@ -926,6 +926,10 @@ Every file added or changed in the revision is listed in [`REVISION_R1_CHANGES.m
 
 **Sample check.** For E-cadherin (CDH1) claimed in HeLa cells the RNA level is 0.5 nTPM, while the rest of the HeLa transcriptome predicts about 7.4 nTPM; the neural expected-expression check therefore flags the claim, and the optional protein-level check (ProCan) agrees. The tab then lists the proteins expressed in HeLa that could give a band at that mass.
 
+<p align="center"><img src="./docs/images/explorer_ladder_tool.png" width="560" alt="Ladder tool reading a band from an uncropped blot"></p>
+
+**Band mass from an uncropped blot.** The image of a blot is loaded in the browser (it is not uploaded), the marker bands are clicked from top to bottom (blue lines) and then the band (red dashed line); the band mass is interpolated between the neighbouring markers (60.0 kDa for this PKM blot) and can be tested against the claimed protein: PKM is consistent with this band, GAPDH is not.
+
 **Overall evidence status.** The Explorer combines the layers in a decision table: a claim is *contradicted* when the band lies outside the expected position of the claimed protein or the sample check flags it, *unverified* when the protein has no antibody supported for western blotting or no protein-level evidence, and *consistent* otherwise. Each benchmark is evaluated in its own way and reported separately: this status classed 66% of documented relabelling pairs and 74% of claims in cell lines that cannot express the protein as contradicted; applied to the same proteins in the other cell lines (comparison claims), the decision table queries 14% (`revision_R1/64_band_position_and_overall_status.py`, `36c_bootstrap_fixed_rules.py`).
 
 
