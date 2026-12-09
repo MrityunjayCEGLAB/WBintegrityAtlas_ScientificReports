@@ -553,7 +553,7 @@ Every threshold and decision rule that the Explorer applies (priority percentile
 | YCharOS, ENCODE, Protein Capture Reagents Program | independent antibody characterisations | evidence profile |
 | IEDB | linear B-cell epitopes | evidence profile |
 
-Versions, sizes and checksums are listed in the repository README and in Supplementary Table S3 of the manuscript (Additional file 6).
+Versions, sizes and checksums are listed in the repository README and in Supplementary Table S4 of the manuscript (Additional file 6).
 
 ---
 
