@@ -4,13 +4,13 @@ This file lists, folder by folder, every file that the revision added to or chan
 
 ## Unchanged
 
-- **Released tool code:** `wb_integrity_atlas_full_report.py`, `wb_integrity_atlas_externalized.py` and `wb_mw_auditability.py` are byte-identical to the first release, so every published number is reproduced exactly.
+- **Released tool code:** `wb_integrity_atlas_full_report.py`, `wb_integrity_atlas_externalized.py` and `wb_mw_auditability.py` compute exactly as in the first release; only docstrings, comments and messages were edited, and the case-mapping figure of `wb_mw_auditability.py` shows only the examples documented for the group of organisms of each proteome and has no figure number in its title. Run again on the released inputs, all three reproduce every atlas table byte for byte.
 - **Inputs and outputs:**
   - the human proteome `UP000005640_9606.fasta` and the other proteomes in `datasets_used/`;
   - the released configuration files in `configs/` (the defaults);
-  - all atlas tables, figures and PDF reports in `human_wb_atlas/`, `datasets_used/*_wb_atlas/`, `demo_full_output/` and `reference_full_output/`.
+  - all atlas tables and figures in `human_wb_atlas/`, `datasets_used/*_wb_atlas/`, `demo_full_output/` and `reference_full_output/`.
 
-  The one exception is `reported_malpractice_bins.csv` in those folders (see below).
+  The exceptions are `reported_malpractice_bins.csv`, the PDF reports (their documented-case tables) and the case-mapping figures (see below).
 - **Other root files:** `LICENSE` and `demo_human_subset.fasta`. The command summary and file list of the first release (`README_commands.txt`, `PACKAGE_MANIFEST.txt`) are unchanged but were moved to `outdated/` (see below).
 
 ## Repository root
@@ -47,7 +47,9 @@ The released files stay the defaults. Every entry was checked against the six pr
 
 | File | Status | What it is |
 |---|---|---|
-| `reported_malpractice_bins.csv` in `human_wb_atlas/`, `demo_full_output/`, `reference_full_output/`, `datasets_used/{mouse,cow,chicken,drosophila}_wb_atlas/` | regenerated | Rebuilt from the corrected case files with the released function `attach_malpractice_bins()`; the files for yeast are unchanged. The PDF reports in these folders were not regenerated. |
+| `reported_malpractice_bins.csv` in `human_wb_atlas/`, `demo_full_output/`, `reference_full_output/`, `datasets_used/{mouse,cow,chicken,drosophila}_wb_atlas/` | regenerated | Rebuilt from the case files checked against their sources, with the released function `attach_malpractice_bins()`; the files for yeast are unchanged. |
+| `western_blot_integrity_atlas_full_report_with_plots.pdf` and `western_blot_integrity_atlas_report.pdf` in the same folders and in `datasets_used/{yeast,mouse_swissprot_only}_wb_atlas/` | regenerated | Produced by `wb_integrity_atlas_full_report.py` from the same inputs; only the documented-case table differs from the first release (the human report is Additional file 5). |
+| `datasets_used/*_wb_atlas/mw_auditability_analysis/Case_Mapping/` | regenerated | Each proteome shows only the examples documented for its group of organisms (vertebrates, fruit fly, yeast); the yeast Rtn1 point is labelled Rtn1 because it is drawn at the mass of the untagged protein. All other auditability outputs are unchanged. |
 | `datasets_used/mouse_UP000000589_10090_swissprot_only.fasta`, `datasets_used/mouse_swissprot_only_wb_atlas/` | new | Mouse atlas built from reviewed (Swiss-Prot) entries only, with the released code (Reviewer 1). |
 
 ## `docs/`
@@ -58,6 +60,7 @@ The released files stay the defaults. Every entry was checked against the six pr
 | `docs/index.html`, `docs/.nojekyll` | new | Entry page for GitHub Pages, which redirects to the Explorer. |
 | `docs/images/framework_overview.png`, `reviewer_workflow.png` | new | Schematic overview of the framework and of the reviewer workflow, shown in the README. |
 | `docs/images/explorer_protein_view.png`, `explorer_band_check.png`, `explorer_sample_check.png` | new | Explorer screenshots shown in the README. |
+| `docs/images/explorer_ladder_tool.png`, `explorer_claim_PKM.png`, `explorer_claim_GAPDH.png` | new | The ladder tool on an uncropped blot (image 09 of `revision_R1/public_data/ladder_test/`) and the band tested against two claimed proteins; shown in the README and the user guide. |
 
 The full user guide is `docs/explorer/EXPLORER_USER_GUIDE.md`. The Explorer's five tabs:
 - **Look up a protein:** with its evidence profile.
